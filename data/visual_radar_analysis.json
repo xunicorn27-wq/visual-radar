@@ -20157,9 +20157,324 @@
           "label": "Rosalía 佩戴 Robert Wun 鸽形头饰的红毯造型"
         }
       }
+    },
+    {
+      "analyzedAt": "2026-11-24T01:24:30.000Z",
+      "chineseSummary": "Doha Pavilion 将一幅抽象绘画的数字切分过程转译为六面建筑外墙：条带被镜像与重复，形成接近伊斯兰几何图案的水平秩序。室内再以条带画、镜面与中央雕塑延长重复，让观者被纳入图像系统。",
+      "chineseTitle": "格哈德·里希特将“条带”算法置入多哈公共空间",
+      "contentHash": "sha1:6666a56615f5d34bcf357e5bbb7f8947846d1913",
+      "itemId": "visual-wallpaper-1cxzyfr",
+      "model": "codex-agent",
+      "primaryTopic": "exhibition",
+      "promptVersion": "visual-daily-v1",
+      "score": 96,
+      "scoreBreakdown": {
+        "informationSpecificity": 15,
+        "novelty": 19,
+        "professionalRelevance": 19,
+        "sourceQuality": 9,
+        "timeliness": 5,
+        "visualInspiration": 29
+      },
+      "selectionRationale": "正文交代了图像切分、立面重复、室内镜面及雕塑如何共同形成空间，方法与落地结果均可核对。",
+      "status": "success",
+      "trendKeywords": [
+        "算法图案",
+        "沉浸式空间",
+        "公共艺术"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.wallpaper.com/architecture/gerhard-richter-doha-pavilion",
+        "snapshotHash": "add63695b095e0b1d3dc850938cb6e6606185996067b1d1e81e6da2db1cda936",
+        "facts": [
+          {
+            "statement": "Doha Pavilion 是里希特的新永久场域特定建筑。",
+            "quote": "a new permanent site-specific structure"
+          },
+          {
+            "statement": "其图案来源于将图像持续切分得到的 8,192 条条带。",
+            "quote": "8,192 strips"
+          },
+          {
+            "statement": "室内设置了两面落地镜以延续重复主题。",
+            "quote": "two floor-to-ceiling mirrors"
+          }
+        ],
+        "visualMethod": "这是编辑分析：先把可计算的图案规则限定为立面语法，再让镜面和中心物件把同一规则推入人的移动路径，可避免空间装置只停留在表面装饰。",
+        "application": "为展陈先制作可镜像、可平铺的横向单元；将其限定在主界面，并用反射材质和一个中心体量让观者在行走中看到规则变体。",
+        "visualTags": [
+          "空间",
+          "构图",
+          "工艺"
+        ],
+        "limitation": "报道未公开外墙材料、单元尺寸与现场照明的技术规格。",
+        "assessment": {
+          "contentKind": "artwork",
+          "methodEvidence": "specific",
+          "rationale": "正文明确说明数字切分如何形成外墙图案，以及镜面、绘画和雕塑的空间关系。"
+        },
+        "event": {
+          "key": "gerhard-richter-doha-pavilion-2026",
+          "label": "格哈德·里希特 Doha Pavilion"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2026-11-24T01:24:30.000Z",
+      "chineseSummary": "Giovanelli 在 White Cube 新展中以肉类近景、电影化女性面孔和聚光帷幕切换“美”与不适。她从古典罩染与底色出发，又在新作加入厚质底料、点彩和厚涂，让画面的发光感变成可见的表面节奏。",
+      "chineseTitle": "Louise Giovanelli：把诱惑感与不安感并置的绘画光源",
+      "contentHash": "sha1:bd1e8b86b940e595d0c81f0e38711fc688e13534",
+      "itemId": "visual-another-magazine-n5pfzb",
+      "model": "codex-agent",
+      "primaryTopic": "creator",
+      "promptVersion": "visual-daily-v1",
+      "score": 94,
+      "scoreBreakdown": {
+        "informationSpecificity": 15,
+        "novelty": 18,
+        "professionalRelevance": 18,
+        "sourceQuality": 9,
+        "timeliness": 5,
+        "visualInspiration": 29
+      },
+      "selectionRationale": "访谈明确给出她对题材、光感来源和具体绘画肌理的取舍，能转译为表面与布光的创作实验。",
+      "status": "success",
+      "trendKeywords": [
+        "电影化绘画",
+        "表面肌理",
+        "反差叙事"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.anothermag.com/art-photography/17652/louise-giovanelli-in-the-light-of-false-suns-white-cube",
+        "snapshotHash": "bc9a40334a91e80653246e7e3a1a405411b6d1ef57cf20bde2aae6857d91e297",
+        "facts": [
+          {
+            "statement": "Giovanelli 希望把怪诞对象处理得仍具有美感。",
+            "quote": "grotesque and make it beautiful"
+          },
+          {
+            "statement": "她以古典罩染与底色方法获得绘画的发光感。",
+            "quote": "Old Master methods of glazing and underpainting"
+          },
+          {
+            "statement": "新作加入厚质底料、点彩和厚涂笔触。",
+            "quote": "thicker, textured gesso, pointillist techniques and impasto brushstrokes"
+          }
+        ],
+        "visualMethod": "这是编辑分析：将诱人的光泽与可感知的粗糙表面放在同一画面，可让美保持吸引力而不变成单一润饰；材质差异就是叙事节奏。",
+        "application": "做一组肖像或静物时，将主光保持柔和、局部加入颗粒底材或不规则高光；同一主题拍摄纯净版和带表面瑕疵版，再比较停留感。",
+        "visualTags": [
+          "材质",
+          "色彩",
+          "叙事"
+        ],
+        "limitation": "报道没有给出每件作品的颜料配方、尺寸或具体展场照明参数。",
+        "assessment": {
+          "contentKind": "artwork",
+          "methodEvidence": "specific",
+          "rationale": "艺术家直接说明了题材转向、古典罩染方法以及新增的表面处理。"
+        },
+        "event": {
+          "key": "louise-giovanelli-in-the-light-of-false-suns-2026",
+          "label": "Louise Giovanelli《In the Light of False Suns》"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2026-11-24T01:24:30.000Z",
+      "chineseSummary": "Casey Roarty 为 Chicken Shop Date、咖啡馆与唱片项目构建的视觉语言，先以克制的排版和构图建立可读性，再叠加手写字、插画与纹理，让品牌不陷入无个性的极简。",
+      "chineseTitle": "Casey Roarty：极简骨架里保留本地语气的品牌图形",
+      "contentHash": "sha1:2fe03158e05450a8a5dc215ed6aae4daf2cf54f3",
+      "itemId": "visual-its-nice-that-ojcvx5",
+      "model": "codex-agent",
+      "primaryTopic": "styling",
+      "promptVersion": "visual-daily-v1",
+      "score": 88,
+      "scoreBreakdown": {
+        "informationSpecificity": 14,
+        "novelty": 16,
+        "professionalRelevance": 19,
+        "sourceQuality": 8,
+        "timeliness": 5,
+        "visualInspiration": 26
+      },
+      "selectionRationale": "正文列出排版、构图、手写和纹理的具体组合，并说明其在实际节目焕新与系列海报中的应用。",
+      "status": "success",
+      "trendKeywords": [
+        "表达性极简",
+        "本地色彩",
+        "品牌系统"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.itsnicethat.com/articles/casey-roarty-graphic-design-discover-231126",
+        "snapshotHash": "0cd890a6bfbd939aa771d0ec38553bdc28522809ec5f88737f61072670917190",
+        "facts": [
+          {
+            "statement": "Roarty 把细致的字体与构图作为视觉基础。",
+            "quote": "considerate typography and composition"
+          },
+          {
+            "statement": "他的系统将手写字、插画和纹理并置。",
+            "quote": "hand-drawn lettering, illustration and textures"
+          },
+          {
+            "statement": "他为 Chicken Shop Date 完成过十周年品牌焕新。",
+            "quote": "tenth anniversary brand refresh"
+          }
+        ],
+        "visualMethod": "这是编辑分析：先将网格、层级和留白做成稳定骨架，再只为一个与场所相关的手工元素留出突破口，能兼得跨媒介一致性和人物感。",
+        "application": "为一个内容栏目先限定两种字体、一个网格和两种主色；再从拍摄地点或社区标识中提取一种手写笔触或纹理，仅用于标题与封面。",
+        "visualTags": [
+          "字体",
+          "色彩",
+          "构图"
+        ],
+        "limitation": "报道未披露该节目视觉系统的完整组件库、授权范围或效果数据。",
+        "assessment": {
+          "contentKind": "production_case",
+          "methodEvidence": "specific",
+          "rationale": "正文直接描述其字体、构图、手工元素和节目品牌焕新的项目事实。"
+        },
+        "event": {
+          "key": "casey-roarty-chicken-shop-date-final-series-2026",
+          "label": "Casey Roarty 为 Chicken Shop Date 最终季的视觉设计"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2026-11-24T01:24:30.000Z",
+      "chineseSummary": "摄影师 Rankin 在新书《CONTACT》中把二十多年积累的联络表、手写笔记、试验与废片一并公开。它把成片之外的选择链条纳入作品本身，也把明星肖像从最终一张改写为关系建立、尝试和编辑判断的可见档案。",
+      "chineseTitle": "Rankin《CONTACT》：把肖像摄影的试错过程变成出版叙事",
+      "contentHash": "sha1:ed728ecce8b25b71ffe5cd90d7c8d32f27b8f772",
+      "itemId": "visual-interview-magazine-11sgzto",
+      "model": "codex-agent",
+      "primaryTopic": "photography",
+      "promptVersion": "visual-daily-v1",
+      "score": 89,
+      "scoreBreakdown": {
+        "informationSpecificity": 14,
+        "novelty": 17,
+        "professionalRelevance": 18,
+        "sourceQuality": 8,
+        "timeliness": 5,
+        "visualInspiration": 27
+      },
+      "selectionRationale": "正文确认新书公开联络表、笔记、试验和废片，并明确以这些材料解释代表性肖像的产生过程。",
+      "status": "success",
+      "trendKeywords": [
+        "联系表",
+        "摄影档案",
+        "过程叙事"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.interviewmagazine.com/art/rankin-contact-photography-book-bjork-david-bowie",
+        "snapshotHash": "3db3f8093e0b3a004673c8777e02b35366604f1986ebd1443d3860bac2560422",
+        "facts": [
+          {
+            "statement": "《CONTACT》收录了 Rankin 二十多年积累的联络表。",
+            "quote": "contact sheets he’s collected for over two decades"
+          },
+          {
+            "statement": "书中还呈现手写笔记、试验和废片。",
+            "quote": "handwritten notes to the experiments and outtakes"
+          },
+          {
+            "statement": "Rankin 把肖像拍摄形容为坠入爱河。",
+            "quote": "making a portrait as falling in love"
+          }
+        ],
+        "visualMethod": "这是编辑分析：把联络表与最终图并排，不是降低成片的权威，而是让构图、表情和关系的选择依据变得可读，从而延长一次拍摄的内容生命周期。",
+        "application": "每次肖像拍摄保留一张无修缩略图联系表、一个布光草图和三条现场备注；发布主图时同步选择四至六格过程材料。",
+        "visualTags": [
+          "叙事",
+          "构图",
+          "工艺"
+        ],
+        "limitation": "报道只展示书中部分人物和材料，未提供全书编排、印刷及选图标准。",
+        "assessment": {
+          "contentKind": "artwork",
+          "methodEvidence": "specific",
+          "rationale": "报道明确说明书中收录的联系表、笔记、试验和废片及其关联的人像项目。"
+        },
+        "event": {
+          "key": "rankin-contact-photobook-2026",
+          "label": "Rankin《CONTACT》摄影书"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2026-11-24T01:24:30.000Z",
+      "chineseSummary": "Nan Goldin 于 Hayward Gallery 的英国大型回顾展，将摄影档案、1970 年代 Super 8、录音留言和访谈影像放在同一时间轴中，并以 Mica Levi 的音乐组织观看节奏。展览也呈现她从亲密人物记录延展到动物意识与生态危机的视线。",
+      "chineseTitle": "Nan Goldin 在伦敦以多媒介档案重组亲密与生态叙事",
+      "contentHash": "sha1:798f7ea9095a56a4ad666ad4a9fadde6b922753c",
+      "itemId": "visual-wallpaper-1oxsvoo",
+      "model": "codex-agent",
+      "primaryTopic": "exhibition",
+      "promptVersion": "visual-daily-v1",
+      "score": 93,
+      "scoreBreakdown": {
+        "informationSpecificity": 15,
+        "novelty": 18,
+        "professionalRelevance": 18,
+        "sourceQuality": 9,
+        "timeliness": 5,
+        "visualInspiration": 28
+      },
+      "selectionRationale": "报道具体说明展览的英国时间节点、档案媒介组合及影像处理方式，适合观察摄影展如何以时间性组织观看。",
+      "status": "success",
+      "trendKeywords": [
+        "摄影档案",
+        "多媒介装置",
+        "亲密叙事"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.wallpaper.com/art/exhibitions-shows/nan-goldin-is-back-in-london-and-a-powerful-force-at-the-hayward-gallery",
+        "snapshotHash": "8e3c0fc8952d40c60e123d01a3d560702f4a36c560eaa75f8b3a87375e7a0ca1",
+        "facts": [
+          {
+            "statement": "这是 Goldin 自 2002 年后首次在英国举行的大型回顾展。",
+            "quote": "first in the UK since 2002"
+          },
+          {
+            "statement": "作品将摄影档案与 Super 8 影像并置。",
+            "quote": "photography from Goldin’s archive playing alongside Super 8 footage"
+          },
+          {
+            "statement": "《Memory Lost》的图像呈现扭曲、模糊和高饱和色彩。",
+            "quote": "distorted, blurry, drenched in saturated colours"
+          }
+        ],
+        "visualMethod": "这是编辑分析：让不同年代、不同清晰度的素材在同一播放结构里相遇，能使档案不只作为证据，也作为感受时间与记忆断裂的视觉节奏。",
+        "application": "为一支短片或展墙选取静态照片、低清运动影像和声音文本；不要统一画质，而是以固定色块或章节标题标识来源与年代，再通过声音完成转场。",
+        "visualTags": [
+          "动态影像",
+          "色彩",
+          "叙事"
+        ],
+        "limitation": "报道没有完整列出展览所有作品、播放顺序或各段音画的时长。",
+        "assessment": {
+          "contentKind": "artwork",
+          "methodEvidence": "specific",
+          "rationale": "正文直接描述了展览中档案、Super 8、留言和访谈影像的组合，以及图像的处理特征。"
+        },
+        "event": {
+          "key": "nan-goldin-hayward-gallery-retrospective-2026",
+          "label": "Nan Goldin Hayward Gallery 回顾展"
+        }
+      }
     }
   ],
   "failures": [],
-  "generatedAt": "2026-11-22T01:23:08.000Z",
+  "generatedAt": "2026-11-24T01:24:30.000Z",
   "promptVersion": "visual-daily-v1"
 }
