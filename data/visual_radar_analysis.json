@@ -20472,9 +20472,324 @@
           "label": "Nan Goldin Hayward Gallery 回顾展"
         }
       }
+    },
+    {
+      "analyzedAt": "2026-11-26T01:26:00.000Z",
+      "chineseSummary": "NOWNESS 重访由 Soft Ware Productions 以 Super 8 和 16mm 拍摄的《Top Ten Designers in Paris》：它在访谈与亲密的秀场瞬间之间切换，重新显影 1979 年巴黎的动作、室内与服装材质。影片将时装史从造型清单转回身体语言和观看距离。",
+      "chineseTitle": "巴黎 1980 时装片：用近距离影像保存身体与空间的共同节奏",
+      "contentHash": "sha1:c42d86d4eccf758c32d1a2fae900248284151b32",
+      "itemId": "visual-nowness-108v9bb",
+      "model": "codex-agent",
+      "primaryTopic": "fashion_culture",
+      "promptVersion": "visual-daily-v1",
+      "score": 88,
+      "scoreBreakdown": {
+        "informationSpecificity": 14,
+        "novelty": 17,
+        "professionalRelevance": 18,
+        "sourceQuality": 8,
+        "timeliness": 3,
+        "visualInspiration": 28
+      },
+      "selectionRationale": "正文明确交代拍摄媒介、叙事结构和首映语境，能作为时装影像如何记录质感、动作与空间关系的具体参考。",
+      "status": "success",
+      "trendKeywords": [
+        "时装档案",
+        "胶片质感",
+        "身体语言"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.nowness.com/films/top-ten-designers-in-paris-1980/",
+        "snapshotHash": "88566c86208e6a2978b58d2ee6a16baf3644fa21ddc7097b82a67a2428001647",
+        "facts": [
+          {
+            "statement": "影片以 Super 8 与 16mm 胶片拍摄。",
+            "quote": "Shot on Super 8 and 16mm film"
+          },
+          {
+            "statement": "它把坦率访谈与亲密的秀场瞬间并置。",
+            "quote": "between candid interviews and intimate runway moments"
+          },
+          {
+            "statement": "影片放大了走秀呈现中的材质与动作。",
+            "quote": "Amplifying the textures and gestures of catwalk presentations"
+          }
+        ],
+        "visualMethod": "这是编辑分析：把全景的空间线索、近景的身体动作与访谈声部交替剪接，可以让服装不只作为静态造型，而成为被环境和节奏激活的材料。",
+        "application": "拍摄一组服装短片时，先记录场地全景和人物等待状态，再用短焦段捕捉手、褶皱与转身；剪辑中保留一两段未配乐的现场对话，形成观看距离的变化。",
+        "visualTags": [
+          "动态影像",
+          "材质",
+          "叙事"
+        ],
+        "limitation": "报道仅提供影片节选与简介，未公开完整片长、镜头清单或修复流程。",
+        "assessment": {
+          "contentKind": "artwork",
+          "methodEvidence": "specific",
+          "rationale": "正文明确给出胶片媒介、访谈与秀场并置的结构，以及对质感和动作的视觉强调。"
+        },
+        "event": {
+          "key": "top-ten-designers-in-paris-fashion-film-premiere-2026",
+          "label": "《Top Ten Designers in Paris》伦敦首映"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2026-11-26T01:26:00.000Z",
+      "chineseSummary": "沙迦建筑三年展聚集逾 40 位参与者，将影片、摄影与研究置于城市中心多处既有场地。Civil Architecture 以镀锌开孔钢地板与毛毡串联座椅、展台和标识，使展陈材料既承担导视，也组织停留与交流。",
+      "chineseTitle": "沙迦建筑三年展：把城市既有空间变成研究与聚集的展示语法",
+      "contentHash": "sha1:bb022dc4f6cab20d79f181885d965dbc2ac0cb29",
+      "itemId": "visual-wallpaper-w7lh9x",
+      "model": "codex-agent",
+      "primaryTopic": "exhibition",
+      "promptVersion": "visual-daily-v1",
+      "score": 95,
+      "scoreBreakdown": {
+        "informationSpecificity": 15,
+        "novelty": 18,
+        "professionalRelevance": 19,
+        "sourceQuality": 9,
+        "timeliness": 5,
+        "visualInspiration": 29
+      },
+      "selectionRationale": "报道清楚说明参展规模、既有建筑再利用和统一展陈材料，提供了可核对的空间叙事方法。",
+      "status": "success",
+      "trendKeywords": [
+        "再利用展陈",
+        "材料系统",
+        "城市叙事"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.wallpaper.com/architecture/architecture-events/sharjah-architecture-triennial-2026",
+        "snapshotHash": "c2105be5a81fe45a25d98923434ca8621a7e5fa54a325711a8e8bf1cc1ec5c6c",
+        "facts": [
+          {
+            "statement": "本届三年展有来自世界各地的四十多位参与者。",
+            "quote": "more than 40 participants from around the world"
+          },
+          {
+            "statement": "展陈使用标准开孔镀锌钢地板与毛毡。",
+            "quote": "standard open-mesh galvanised steel floor panels and felt"
+          },
+          {
+            "statement": "材料被用于座椅、桌子、展台和标识。",
+            "quote": "form seating, tables, plinths and signage"
+          }
+        ],
+        "visualMethod": "这是编辑分析：用一组可重复、可移动的工业材料跨场地连接家具、展台和导视，可让临时展陈在不掩盖既有建筑的前提下形成连续识别。",
+        "application": "为多场地项目先设定一套兼作座椅、台座和指示牌的模块；保留原建筑的墙面和动线，仅在转折点以同一种材料提示下一站。",
+        "visualTags": [
+          "空间",
+          "材质",
+          "构图"
+        ],
+        "limitation": "报道没有列出全部参与者、材料尺寸、施工预算或每个场地的平面图。",
+        "assessment": {
+          "contentKind": "artwork",
+          "methodEvidence": "specific",
+          "rationale": "正文具体说明了参展规模、既有空间的使用，以及统一材料如何转化为座椅、展台与标识。"
+        },
+        "event": {
+          "key": "sharjah-architecture-triennial-2026",
+          "label": "2026 沙迦建筑三年展"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2026-11-26T01:26:00.000Z",
+      "chineseSummary": "Yury Ostromentsky 的 Backslanted 不是单一字体，而是横跨风格、字重与倾角的实验系列。它以激进的反向倾斜回应失重感，并让无衬线、手写和黑体字在不同速度感之间切换，把难读性转化为视觉张力。",
+      "chineseTitle": "Backslanted：把反向倾斜变成情绪化的字体变量",
+      "contentHash": "sha1:011dae265181ec4959e66f24ca4992e9c03adf01",
+      "itemId": "visual-its-nice-that-1ovpln9",
+      "model": "codex-agent",
+      "primaryTopic": "styling",
+      "promptVersion": "visual-daily-v1",
+      "score": 94,
+      "scoreBreakdown": {
+        "informationSpecificity": 15,
+        "novelty": 19,
+        "professionalRelevance": 18,
+        "sourceQuality": 8,
+        "timeliness": 5,
+        "visualInspiration": 29
+      },
+      "selectionRationale": "正文明确指出系列的变量、反向倾斜的动机，以及不同字形如何被这一规则改变，方法具有直接的排版实验价值。",
+      "status": "success",
+      "trendKeywords": [
+        "实验字体",
+        "反向倾斜",
+        "情绪化排版"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.itsnicethat.com/articles/yury-ostromentsky-backslanted-graphic-design-project-251126",
+        "snapshotHash": "f26b3550dc79021470e73a02614a49ffcc2933c41ee90b5d23e4633a5c1f13bf",
+        "facts": [
+          {
+            "statement": "Backslanted 被定义为字体系列而非单一字体家族。",
+            "quote": "not a font family, but rather a font series"
+          },
+          {
+            "statement": "设计以强烈的反向倾斜作为情绪表达。",
+            "quote": "the aggressive backward slant is emotional"
+          },
+          {
+            "statement": "该系列涵盖图形风格、字体特征和语言。",
+            "quote": "added graphic styles, typographic features and languages"
+          }
+        ],
+        "visualMethod": "这是编辑分析：将倾斜方向设为唯一的强约束，再让字重、字形和替代字在该约束内变化，能把版式的情绪从装饰性处理变成可延展的系统。",
+        "application": "为一张海报先以常规字形建立信息层级，再只让主标题逐级增加反向倾角；保留正文水平，以测试表达性与可读性之间的边界。",
+        "visualTags": [
+          "字体",
+          "构图",
+          "叙事"
+        ],
+        "limitation": "报道未提供字体授权、完整字库、测试文本或不同倾角的可读性数据。",
+        "assessment": {
+          "contentKind": "artwork",
+          "methodEvidence": "specific",
+          "rationale": "正文直接描述了字体系列的变量、反向倾斜规则和其在不同字形中的应用。"
+        },
+        "event": {
+          "key": "yury-ostromentsky-backslanted-type-series-2026",
+          "label": "Yury Ostromentsky Backslanted 字体系列"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2026-11-26T01:26:00.000Z",
+      "chineseSummary": "摄影师 Prissilya Junewin 在自出版摄影书《第一次 First Time》中，记录自己首次独自到中国、及一年后与父母重返的经验。书以亲密肖像、日常片段和风景连接跨代记忆，并在上海以中国本地材料完成印制，让制作地点成为叙事的一部分。",
+      "chineseTitle": "《第一次》：以普通瞬间编排跨代迁徙中的“家”",
+      "contentHash": "sha1:2fa917a30c02da77f04ecbd11e8d07a45a54bae9",
+      "itemId": "visual-id-magazine-k0ykfp",
+      "model": "codex-agent",
+      "primaryTopic": "photography",
+      "promptVersion": "visual-daily-v1",
+      "score": 92,
+      "scoreBreakdown": {
+        "informationSpecificity": 15,
+        "novelty": 18,
+        "professionalRelevance": 18,
+        "sourceQuality": 8,
+        "timeliness": 5,
+        "visualInspiration": 28
+      },
+      "selectionRationale": "访谈具体说明两次旅程、图像取舍与印制地点，能支撑关于摄影书如何把个人路径转译为物质叙事的分析。",
+      "status": "success",
+      "trendKeywords": [
+        "摄影书",
+        "迁徙记忆",
+        "在地印制"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://i-d.co/article/prissilya-junewin-first-time-photo-book/",
+        "snapshotHash": "6c3412853a3ac4169e146aa60bbd58c78fd65cabd2200fa1520eaabcc6457c53",
+        "facts": [
+          {
+            "statement": "摄影书记录她先独自赴中国、后与父母重返的经历。",
+            "quote": "then again a year later with her parents"
+          },
+          {
+            "statement": "图像由亲密肖像、平凡而温柔的片段和风景组成。",
+            "quote": "intimate portraits, mundane yet tender moments"
+          },
+          {
+            "statement": "该书在上海印刷，并只使用中国本地材料。",
+            "quote": "printed the book in Shanghai using only materials from China"
+          }
+        ],
+        "visualMethod": "这是编辑分析：不依赖地标来证明地点，而以家人的身体、日常细节和风景并置，再把印制地纳入生产链，能让关于归属的抽象主题落在可触摸的观看与物件经验上。",
+        "application": "为一组家族项目同时拍摄人像、室内细节和行进中的风景；编排时按记忆的触发关系而非地理顺序排列，并优先寻找与主题相关的本地制作环节。",
+        "visualTags": [
+          "构图",
+          "叙事",
+          "工艺"
+        ],
+        "limitation": "报道未展示全书页序、纸张克重、装订方式或每张照片的具体拍摄时间。",
+        "assessment": {
+          "contentKind": "artwork",
+          "methodEvidence": "specific",
+          "rationale": "访谈明确交代了两次拍摄旅程、图像类型和上海本地化印制的制作决定。"
+        },
+        "event": {
+          "key": "prissilya-junewin-first-time-photobook-2026",
+          "label": "Prissilya Junewin《第一次 First Time》摄影书"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2026-11-26T01:26:00.000Z",
+      "chineseSummary": "Briah Artemis 的 SS27 系列从屠夫制服和“spill your guts”这一说法出发，将交叉绑带背心、保护性夹克和厚皮手套等工装线索，与大量流苏、透明塔夫绸的撕裂感并置。衣服以封闭结构和外溢装饰之间的张力，讨论情感防护。",
+      "chineseTitle": "Briah Artemis SS27：让流苏从工装结构中“溢出”",
+      "contentHash": "sha1:57f10d907c96d259b5a0b0611237d2ad58253c90",
+      "itemId": "visual-dazed-1wmnrqj",
+      "model": "codex-agent",
+      "primaryTopic": "fashion_culture",
+      "promptVersion": "visual-daily-v1",
+      "score": 91,
+      "scoreBreakdown": {
+        "informationSpecificity": 15,
+        "novelty": 18,
+        "professionalRelevance": 18,
+        "sourceQuality": 8,
+        "timeliness": 3,
+        "visualInspiration": 29
+      },
+      "selectionRationale": "设计师清楚说明灵感来源、服装部件与流苏的叙事功能，具备可核对的造型和材质方法。",
+      "status": "success",
+      "trendKeywords": [
+        "工装解构",
+        "流苏张力",
+        "情感盔甲"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.dazeddigital.com/fashion/article/71408/1/briah-artemis-taubman-ss27-new-york-designer-on-the-rise?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=new-york-designer-briah-artemis-is-spilling-her-guts",
+        "snapshotHash": "35843dabecfc1e4ff603c11dac642f43931252542255e6a217e2a1d4d9d84d8e",
+        "facts": [
+          {
+            "statement": "系列灵感来自一次造访肉铺的经历。",
+            "quote": "Inspired by a visit to the butchers"
+          },
+          {
+            "statement": "叠穿背心以交叉绑带形成工装感。",
+            "quote": "layered tank tops are criss-crossed with straps"
+          },
+          {
+            "statement": "设计师以大量流苏让实用服装产生张力。",
+            "quote": "heavy fringe throughout the collection"
+          }
+        ],
+        "visualMethod": "这是编辑分析：先用交叉绑带、夹克和手套建立受控的防护轮廓，再让流苏与透明撕裂面从边缘逸出，可把服装的结构功能转化成情绪冲突。",
+        "application": "做一组造型时先限定一个利落的工装廓形，再只在一个接缝、袖口或下摆加入会随动作摆动的软性材料；以静止与行走两种镜头比较其叙事差异。",
+        "visualTags": [
+          "构图",
+          "材质",
+          "动态影像"
+        ],
+        "limitation": "报道未公布完整款式表、材料配比、工艺图或该系列的实际量产信息。",
+        "assessment": {
+          "contentKind": "artwork",
+          "methodEvidence": "specific",
+          "rationale": "正文直接说明灵感、交叉绑带背心、保护性夹克、手套与流苏的并置关系。"
+        },
+        "event": {
+          "key": "briah-artemis-ss27-collection-2026",
+          "label": "Briah Artemis SS27 系列"
+        }
+      }
     }
   ],
   "failures": [],
-  "generatedAt": "2026-11-24T01:24:30.000Z",
+  "generatedAt": "2026-11-26T01:26:00.000Z",
   "promptVersion": "visual-daily-v1"
 }
