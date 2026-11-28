@@ -1954,28 +1954,28 @@
       ]
     },
     {
-      "analyzedAt": "2026-10-27T01:04:17.000Z",
-      "chineseSummary": "Aputure介绍Sidus Link Pro 2.2新增Layout View：用户把灯具按现场位置放进网格，通过空间关系控制设备；Pro和MAX还支持回放时的实时预览和布局内像素控制。它解决的是现场控制的可视化与选择效率，不等于画面质量自动提升。",
-      "chineseTitle": "Sidus Link Pro 2.2：用灯具布局视图减少现场控制错误",
+      "analyzedAt": "2026-11-28T01:28:22.000Z",
+      "chineseSummary": "Sidus Link Pro 2.2 的 Layout View 用与真实场景一致的网格放置灯具，并在 Pro 与 MAX 中提供预览与像素控制。",
+      "chineseTitle": "把灯位图变成实时控制界面",
       "contentHash": "sha1:109ff98bb966d398ad27eb6735e650a31b3b199b",
       "itemId": "visual-aputure-9aw6ku",
       "model": "codex-agent",
       "primaryTopic": "tool",
       "promptVersion": "visual-daily-v1",
-      "score": 70,
+      "score": 80,
       "scoreBreakdown": {
-        "informationSpecificity": 13,
-        "novelty": 12,
-        "professionalRelevance": 17,
+        "informationSpecificity": 14,
+        "novelty": 15,
+        "professionalRelevance": 18,
         "sourceQuality": 8,
         "timeliness": 0,
-        "visualInspiration": 20
+        "visualInspiration": 25
       },
-      "selectionRationale": "功能描述具体，适合有多灯具现场的团队评估，但属于厂商产品介绍。",
+      "selectionRationale": "工具把抽象设备列表转换为空间化控制面板，直接影响灯光团队的现场协作与 cue 编排方式。",
       "status": "success",
       "trendKeywords": [
         "灯光控制",
-        "空间布局",
+        "空间化界面",
         "实时预览"
       ],
       "editorial": {
@@ -1985,21 +1985,31 @@
         "snapshotHash": "5747685537b5b6070eeb2fc51849eedadc5dd5820da7bb229b9051dbe9d21955",
         "facts": [
           {
-            "statement": "Layout View让用户按灯具在现场的位置排列设备。",
+            "statement": "Layout View 允许把灯具放在与真实场景对应的网格位置。",
             "quote": "arrange their fixtures in a grid matching their physical set"
           },
           {
-            "statement": "Pro和MAX支持回放时的实时视觉预览。",
+            "statement": "Pro 与 MAX 版本支持 cue 播放时的实时视觉预览。",
             "quote": "realtime visual preview during cue playback"
           }
         ],
-        "visualMethod": "编辑分析：把设备列表转成现场平面关系，降低控制界面与实际布光空间之间的认知切换。",
-        "application": "创作建议：先用纸面或软件画出灯位网格，再比较列表控制与空间控制各自的误选次数；涉及像素和电气操作时按设备说明与现场安全规范执行。",
+        "visualMethod": "编辑分析：将灯具编号映射为平面位置，把灯光控制从列表检索变成空间构图预演，有利于在走位、分区和节奏之间快速切换。",
+        "application": "拍摄前可先按场地平面图标记主光、轮廓光和实景灯，再将每一组 cue 命名为镜头或情绪状态，作为现场沟通的共同视图。",
         "visualTags": [
+          "布光",
           "空间",
-          "布光"
+          "动态影像"
         ],
-        "limitation": "信息来自厂商产品页，未独立测试兼容设备、预览延迟或控制稳定性；不能把功能说明当作性能认证。"
+        "limitation": "该内容来自厂商，功能范围与性能尚未经过独立现场测试。",
+        "assessment": {
+          "contentKind": "vendor_case",
+          "methodEvidence": "specific",
+          "rationale": "正文具体说明了空间网格映射与 cue 播放时的实时预览功能。"
+        },
+        "event": {
+          "key": "sidus-link-pro-layout-view-2026",
+          "label": "Sidus Link Pro 2.2 Layout View"
+        }
       }
     },
     {
@@ -20787,9 +20797,245 @@
           "label": "Briah Artemis SS27 系列"
         }
       }
+    },
+    {
+      "analyzedAt": "2026-11-28T01:28:22.000Z",
+      "chineseSummary": "Somerset 的 sit, feast 将 20 位设计师的器物、晚餐与互动并置，让展览空间通过使用而非静置被激活。",
+      "chineseTitle": "把餐桌变成可参与的设计展场",
+      "contentHash": "sha1:b6d93277a15e06b348569e6d4f7aa20540b83538",
+      "itemId": "visual-wallpaper-1kxqsyy",
+      "model": "codex-agent",
+      "primaryTopic": "exhibition",
+      "promptVersion": "visual-daily-v1",
+      "score": 91,
+      "scoreBreakdown": {
+        "informationSpecificity": 15,
+        "novelty": 15,
+        "professionalRelevance": 19,
+        "sourceQuality": 9,
+        "timeliness": 5,
+        "visualInspiration": 28
+      },
+      "selectionRationale": "展览以具体的材料、器物和参与机制组织空间，提供可复用的空间叙事与陈列方法。",
+      "status": "success",
+      "trendKeywords": [
+        "参与式展陈",
+        "餐桌叙事",
+        "工艺材料"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.wallpaper.com/design-interiors/design-events/designer-supper-club-bruton-somerset",
+        "snapshotHash": "f4608794bc67b41afb02f0900ab1f2dcef687ede168ac830c3535a5b19c22097",
+        "facts": [
+          {
+            "statement": "该装置把设计展、快闪商店和晚餐聚会结合在同一张展示桌上。",
+            "quote": "Part design installation, part pop-up shop, and part dinner party"
+          },
+          {
+            "statement": "作品同时呈现回收巴斯石与英国橡木等地方材料。",
+            "quote": "reclaimed Bath stone and English oak"
+          }
+        ],
+        "visualMethod": "编辑分析：以桌面为统一构图底座，让不同尺度、材质和用途的器物在共享进食动作中形成可阅读的关系网。",
+        "application": "可尝试用一张长桌串联样品、道具与观众动作；将每件器物的触摸或使用方式编入展陈脚本。",
+        "visualTags": [
+          "空间",
+          "材质",
+          "叙事"
+        ],
+        "limitation": "正文说明了参展对象与材料，但未提供全部展品的尺寸、布置图或现场影像细节。",
+        "assessment": {
+          "contentKind": "artwork",
+          "methodEvidence": "specific",
+          "rationale": "正文明确说明以晚餐互动激活器物，并给出具体材料与制作方式。"
+        },
+        "event": {
+          "key": "sit-feast-somerset-2026",
+          "label": "sit, feast Somerset 展览"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2026-11-28T01:28:22.000Z",
+      "chineseSummary": "Base Design 在保留 Visa 既有字标与蓝黄资产的前提下，增加独立 V 符号、Visa Sans 与可伸缩的横向图形系统。",
+      "chineseTitle": "Visa 用符号、字体与进度条重建全球识别系统",
+      "contentHash": "sha1:08e5ecb3aa16c7a5236a49b9f518cb9db92cd3d8",
+      "itemId": "visual-its-nice-that-1t3elvz",
+      "model": "codex-agent",
+      "primaryTopic": "fashion_culture",
+      "promptVersion": "visual-daily-v1",
+      "score": 86,
+      "scoreBreakdown": {
+        "informationSpecificity": 15,
+        "novelty": 16,
+        "professionalRelevance": 19,
+        "sourceQuality": 9,
+        "timeliness": 0,
+        "visualInspiration": 27
+      },
+      "selectionRationale": "案例完整呈现了大规模品牌如何把既有资产拆解为符号、字型和动效布局规则，方法可迁移至复杂传播系统。",
+      "status": "success",
+      "trendKeywords": [
+        "品牌识别",
+        "可变字体",
+        "动态系统"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.itsnicethat.com/articles/base-design-visa-brand-refresh-graphic-design-project-241126",
+        "snapshotHash": "e12601256b79dfc8f6e38a7e57958d8e0eb270f30236e72d73e236c345430973",
+        "facts": [
+          {
+            "statement": "新版系统新增可独立使用的 V 符号。",
+            "quote": "a new standalone V symbol"
+          },
+          {
+            "statement": "项目开发了与字标关联的定制字体 Visa Sans。",
+            "quote": "Visa Sans, developed with Displaay Type Foundry"
+          }
+        ],
+        "visualMethod": "编辑分析：将母标志中的斜角与翼形特征拆成符号和字形规则，再以横向进度条承载色彩、文案与动效，形成可伸缩的版式语法。",
+        "application": "为既有品牌列出不可替换的识别资产，再设计一个可单独在图标、短动效和不同受众版式中工作的次级符号。",
+        "visualTags": [
+          "字体",
+          "构图",
+          "动态影像"
+        ],
+        "limitation": "报道展示了核心规则，但未公开完整规范、各语言字形测试或实际投放成效。",
+        "assessment": {
+          "contentKind": "production_case",
+          "methodEvidence": "specific",
+          "rationale": "正文具体交代了符号、定制字体和横向图形装置的构成与用途。"
+        },
+        "event": {
+          "key": "visa-global-identity-refresh-2026",
+          "label": "Visa 全球品牌识别更新"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2026-11-28T01:28:22.000Z",
+      "chineseSummary": "Pace Gallery Tokyo 将展出 Irving Penn 横跨时装、肖像与静物的作品，并特别呈现他与三宅一生长期往来的 1993 年作品。",
+      "chineseTitle": "东京 Irving Penn 展以时装与工艺摄影重读跨文化关系",
+      "contentHash": "sha1:001e7fd016af5054e2b95388f363e42f8bbdd500",
+      "itemId": "visual-fashionsnap-1607vm4",
+      "model": "codex-agent",
+      "primaryTopic": "photography",
+      "promptVersion": "visual-daily-v1",
+      "score": 87,
+      "scoreBreakdown": {
+        "informationSpecificity": 14,
+        "novelty": 15,
+        "professionalRelevance": 19,
+        "sourceQuality": 8,
+        "timeliness": 5,
+        "visualInspiration": 26
+      },
+      "selectionRationale": "展览以具体印相工艺和一件跨文化合作作品串联 Penn 的时尚摄影语言，具有明确的摄影与造型研究价值。",
+      "status": "success",
+      "trendKeywords": [
+        "时尚摄影",
+        "铂钯印相",
+        "跨文化合作"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.fashionsnap.com/article/2026-11-27/irving-penn-photo/",
+        "snapshotHash": "7b361905090aa725c97e76a363ad7c875a6e79a860435972918b38b0e3eafbf6",
+        "facts": [
+          {
+            "statement": "展览涵盖明胶银盐与铂钯等不同摄影印相技法。",
+            "quote": "ゼラチン・シルバー・プリントやプラチナ・パラジウム・プリント"
+          },
+          {
+            "statement": "展览将呈现 Penn 与三宅一生合作的 1993 年作品。",
+            "quote": "Young Woman in a Net(Miyake Design), New York"
+          }
+        ],
+        "visualMethod": "编辑分析：把时装、静物和肖像放回印相材料与跨文化合作的语境中阅读，可观察同一作者如何用工艺控制统一不同题材的画面密度。",
+        "application": "制作人像或服装系列时，可先设定一种主印相质感，再用服装网格、静物纹理和人物姿态建立重复的视觉节奏。",
+        "visualTags": [
+          "工艺",
+          "材质",
+          "构图"
+        ],
+        "limitation": "新闻稿式正文提供展览范围与日期，但未给出全部作品清单和现场安装方案。",
+        "assessment": {
+          "contentKind": "artwork",
+          "methodEvidence": "specific",
+          "rationale": "正文列明摄影印相工艺及与三宅一生合作的具体作品。"
+        },
+        "event": {
+          "key": "irving-penn-pace-tokyo-2027",
+          "label": "Irving Penn 东京 Pace 展"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2026-11-28T01:28:22.000Z",
+      "chineseSummary": "摄影师 Benedict Redgrove 与 INK 为《PlayStation: The First 30 Years》梳理三年档案，并以跨国拍摄和后期把游戏硬件转化为抽象图像。",
+      "chineseTitle": "用档案与静物摄影重塑 PlayStation 的技术史",
+      "contentHash": "sha1:da2c1a07f5948054433a74facb8fc653f3455fe6",
+      "itemId": "visual-wallpaper-btc1zc",
+      "model": "codex-agent",
+      "primaryTopic": "photography",
+      "promptVersion": "visual-daily-v1",
+      "score": 90,
+      "scoreBreakdown": {
+        "informationSpecificity": 14,
+        "novelty": 16,
+        "professionalRelevance": 18,
+        "sourceQuality": 9,
+        "timeliness": 5,
+        "visualInspiration": 28
+      },
+      "selectionRationale": "项目把产品原型、档案研究与高度控制的物摄影像放在同一叙事中，对品牌档案和科技物件摄影均有参考价值。",
+      "status": "success",
+      "trendKeywords": [
+        "档案摄影",
+        "产品静物",
+        "技术叙事"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.wallpaper.com/tech/sony-playstation-the-first-30-years-book-review",
+        "snapshotHash": "554b418e994f6a5ee1c1b7ac847e8f4e1ba9f02f80953a86cb606c367fc2cfc2",
+        "facts": [
+          {
+            "statement": "团队进行了为期三年的 Sony 档案研究。",
+            "quote": "three years of archive-diving"
+          },
+          {
+            "statement": "成书包含来自日本、美国和伦敦拍摄及后期流程的 250 张最终图像。",
+            "quote": "Japan, the US and London"
+          }
+        ],
+        "visualMethod": "编辑分析：以原型到成品的档案序列做时间骨架，再用大尺度、去语境化的静物摄影把量产硬件压缩为图像符号，形成技术史与当代视觉的对照。",
+        "application": "处理品牌档案时，可先按原型、迭代、成品建立序列，再为每一阶段拍摄统一角度与背景的物件肖像，保留一组差异化细节特写。",
+        "visualTags": [
+          "构图",
+          "材质",
+          "叙事"
+        ],
+        "limitation": "报道概述拍摄规模与图书内容，未公开完整的布光参数、后期流程或全部图像。",
+        "assessment": {
+          "contentKind": "artwork",
+          "methodEvidence": "specific",
+          "rationale": "正文提供了档案研究时长、跨国拍摄和成片数量等明确制作信息。"
+        },
+        "event": {
+          "key": "playstation-first-30-years-monograph-2026",
+          "label": "PlayStation: The First 30 Years 图书"
+        }
+      }
     }
   ],
   "failures": [],
-  "generatedAt": "2026-11-26T01:26:00.000Z",
+  "generatedAt": "2026-11-28T01:28:22.000Z",
   "promptVersion": "visual-daily-v1"
 }
