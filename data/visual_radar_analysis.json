@@ -555,32 +555,64 @@
       ]
     },
     {
-      "analyzedAt": "2026-07-16T11:04:35.299Z",
-      "chineseSummary": "摄影师 Tom Shaw 把商业外景视为不断解题：团队小、时间短、场地未知，因此器材必须覆盖强日光、狭窄空间和快速转场。他建议第一盏灯应达到约600至700瓦，确保画面构图不被太阳限制；随后配置可夹装的小灯，为背景、轮廓和局部制造动态层次。柔光箱、聚光附件、反光板与无线控制同样关键，现场应先找最佳机位、判断已有光线，再决定如何补光，而不是先摆器材。",
-      "chineseTitle": "小团队外景布光指南：先拥有能对抗太阳的大灯，再用小灯制造层次",
+      "analyzedAt": "2026-11-30T01:20:30.000Z",
+      "chineseSummary": "摄影指导 Tom Shaw 把每个场地视为待解的光线难题：在深色谷仓用蓝色服装拉开色彩对比，并以模拟窗光的斜向硬光切开背景；在高层空间则顺应过曝窗景，用主光与肩部轮廓光建立人物分离。重点是先读场地、再决定画面与灯位。",
+      "chineseTitle": "Tom Shaw 以反差、色块和动机光重组受限场地",
       "contentHash": "sha1:0b6dcf5e2ccbb8b01ba36a4b363595d601f33983",
       "itemId": "visual-aputure-1pbkrp0",
-      "model": "codex-agent-manual",
-      "primaryTopic": "photography",
+      "model": "codex-agent",
+      "primaryTopic": "tool",
       "promptVersion": "visual-daily-v1",
-      "score": 92,
+      "score": 84,
       "scoreBreakdown": {
         "informationSpecificity": 15,
-        "novelty": 17,
-        "professionalRelevance": 20,
-        "sourceQuality": 9,
-        "timeliness": 5,
-        "visualInspiration": 26
+        "novelty": 15,
+        "professionalRelevance": 19,
+        "sourceQuality": 8,
+        "timeliness": 0,
+        "visualInspiration": 27
       },
-      "selectionRationale": "方法清晰且能直接用于小型商业拍摄，可转化为团队自己的基础灯光清单和现场决策流程。",
+      "selectionRationale": "厂商案例给出谷仓、高层与夜景三类场地的具体布光问题、色彩选择与灯位策略。",
       "status": "success",
       "trendKeywords": [
-        "外景布光",
-        "小团队拍摄",
-        "对抗日光",
-        "灯光套装",
-        "现场决策"
-      ]
+        "动机光",
+        "人物分离",
+        "场地布光",
+        "色彩对比"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://aputure.com/en-US/articles/a-guide-to-videography-lighting-with-tom-shaw",
+        "snapshotHash": "a39030e62776624c8a1d307a0d7c91750927b5510d42d4cb0bf5ea19947c66d5",
+        "facts": [
+          {
+            "statement": "Shaw 以细微的硬光边缘让人物从背景中分离。",
+            "quote": "I always want my subject to pop off the back wall"
+          },
+          {
+            "statement": "他将每次拍摄视为需要找到缺失要素的谜题。",
+            "quote": "Every shoot is a puzzle"
+          }
+        ],
+        "visualMethod": "编辑分析：把环境限制转为画面条件，再用衣着色块、动机硬光和肩部轮廓光建立层次。",
+        "application": "抵达场地后先拍无补光参考帧，标出窗光、背景色和人物边缘最缺失的位置；随后只用主光与轮廓光测试分离度。",
+        "visualTags": [
+          "布光",
+          "色彩",
+          "构图"
+        ],
+        "limitation": "内容由厂商发布，所用灯具与效果尚未经过独立制作环境验证。",
+        "assessment": {
+          "contentKind": "vendor_case",
+          "methodEvidence": "specific",
+          "rationale": "正文逐一说明不同场地的曝光难题、灯位、服装色彩和人物分离策略。"
+        },
+        "event": {
+          "key": "tom-shaw-videography-lighting-guide-2026",
+          "label": "Tom Shaw 场地布光制作案例"
+        }
+      }
     },
     {
       "analyzedAt": "2026-11-08T09:23:30.000Z",
@@ -21033,9 +21065,310 @@
           "label": "PlayStation: The First 30 Years 图书"
         }
       }
+    },
+    {
+      "analyzedAt": "2026-11-30T01:20:30.000Z",
+      "chineseSummary": "摄影师 Sam Rock 将 2010 至 2025 年的十五年照片压缩进《The Waiting Room》，并在十天内凭直觉完成编辑。书中并置委托式画面、日常瞬间、肖像与风景，故意打乱时间；不规则边框、异尺度画面和留白让观看停在未被叙事填满的缝隙里。",
+      "chineseTitle": "Sam Rock 用留白与错序编辑日常摄影",
+      "contentHash": "sha1:98b3d322f9ca7204ca83e5c818580360c3268594",
+      "itemId": "visual-another-magazine-cwpbf5",
+      "model": "codex-agent",
+      "primaryTopic": "photography",
+      "promptVersion": "visual-daily-v1",
+      "score": 91,
+      "scoreBreakdown": {
+        "informationSpecificity": 15,
+        "novelty": 17,
+        "professionalRelevance": 19,
+        "sourceQuality": 9,
+        "timeliness": 3,
+        "visualInspiration": 28
+      },
+      "selectionRationale": "正文清楚交代照片时间跨度、紧凑编辑框架与页面组织方式，为摄影书的非线性叙事提供具体参考。",
+      "status": "success",
+      "trendKeywords": [
+        "摄影书",
+        "非线性编辑",
+        "留白",
+        "直觉叙事"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.anothermag.com/art-photography/17660/sam-rock-paragraph-the-waiting-room-photo-book-feature",
+        "snapshotHash": "5717a24459394bbd1eb8240b16fe81aa3e6af0c3f8282d6217d1171f317c37a0",
+        "facts": [
+          {
+            "statement": "《The Waiting Room》收录了 Rock 在 2010 至 2025 年间拍摄的十五年照片。",
+            "quote": "15 years of his photographs, taken between 2010 and 2025"
+          },
+          {
+            "statement": "书页采用整页、不规则边框与不成比例的图像尺度。",
+            "quote": "full pages, irregular borders, disproportionately scaled images"
+          }
+        ],
+        "visualMethod": "编辑分析：以错序照片、不同图像尺度和显著留白建立停顿，让观看过程本身成为叙事。",
+        "application": "编辑摄影作品时可先按情绪而非日期排出粗序列，再混用满版、窄边与留白跨页测试图像间关系。",
+        "visualTags": [
+          "构图",
+          "叙事"
+        ],
+        "limitation": "报道描述编辑策略与页面特征，未提供全书页码顺序或完整版式文件。",
+        "assessment": {
+          "contentKind": "artwork",
+          "methodEvidence": "specific",
+          "rationale": "正文给出了拍摄时间范围、十天编辑框架和具体页面组织方式。"
+        },
+        "event": {
+          "key": "sam-rock-waiting-room-monographs-2026",
+          "label": "Sam Rock《The Waiting Room》摄影书"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2026-11-30T01:20:30.000Z",
+      "chineseSummary": "Hayward Gallery 的 Nan Goldin 展览呈现她自 2019 年以来完成的四部影像作品。文章回溯《The Ballad of Sexual Dependency》如何从地下俱乐部里的现场幻灯，发展为把照片、影像、文字和配乐共同编排的形式；亲密影像的力量也来自展示顺序、声音与观看场域。",
+      "chineseTitle": "Nan Goldin 用幻灯与配乐延展亲密叙事",
+      "contentHash": "sha1:1738580dc12c2839efd8b965008e2da82324c771",
+      "itemId": "visual-another-magazine-mt0m97",
+      "model": "codex-agent",
+      "primaryTopic": "exhibition",
+      "promptVersion": "visual-daily-v1",
+      "score": 89,
+      "scoreBreakdown": {
+        "informationSpecificity": 14,
+        "novelty": 16,
+        "professionalRelevance": 19,
+        "sourceQuality": 9,
+        "timeliness": 3,
+        "visualInspiration": 28
+      },
+      "selectionRationale": "文章提供了展览的具体作品范围，并描述照片、文字、影像与配乐共同组织的观看结构。",
+      "status": "success",
+      "trendKeywords": [
+        "幻灯叙事",
+        "亲密影像",
+        "配乐",
+        "摄影展览"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.anothermag.com/art-photography/17661/nan-goldin-photography-artists-writers-legacy-hayward-gallery",
+        "snapshotHash": "d5d02aac20f64eaf5e9f5d55c6f87808280264daa723855f38314c1dd4bcc926",
+        "facts": [
+          {
+            "statement": "Hayward 展览呈现 Goldin 自 2019 年以来完成的四部影像作品。",
+            "quote": "presents four films made since 2019"
+          },
+          {
+            "statement": "《The Ballad of Sexual Dependency》混合影像、照片、文字与配乐。",
+            "quote": "montaging footage, images, verse and epic scores"
+          }
+        ],
+        "visualMethod": "编辑分析：把静态照片置入时间轴，并以文字和配乐改变图像间的情绪接力。",
+        "application": "为摄影系列制作短篇放映版时，可按情绪转折安排图像，并用文字或声音作为转场节拍。",
+        "visualTags": [
+          "动态影像",
+          "叙事",
+          "构图"
+        ],
+        "limitation": "报道未公开四部影片的完整片长、镜头顺序或配乐授权信息。",
+        "assessment": {
+          "contentKind": "artwork",
+          "methodEvidence": "specific",
+          "rationale": "正文明确说明四部新近影片及以照片、文字、影像和配乐进行蒙太奇的方法。"
+        },
+        "event": {
+          "key": "nan-goldin-you-never-did-anything-wrong-2026",
+          "label": "Nan Goldin Hayward Gallery 展览"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2026-11-30T01:20:30.000Z",
+      "chineseSummary": "Chanel 2026/27 早春系列将比亚里茨的海岸记忆延伸至悉尼 Barangaroo Reserve 的 The Cutaway：米色地毯模拟沙滩，镜面与古董家具呼应康朋街公寓。系列以宽松粗花呢、航海条纹、泳装层叠和随步伐变化的丝绸、拉菲草与亮片材质，把功能性衣着转译为流动的度假叙事。",
+      "chineseTitle": "香奈儿把海岸、沙岩与沙龙并置成游轮秀场",
+      "contentHash": "sha1:e5f95ef008551048c134b1c31ec70d5e0b35567f",
+      "itemId": "visual-w-korea-1aqgref",
+      "model": "codex-agent",
+      "primaryTopic": "fashion_culture",
+      "promptVersion": "visual-daily-v1",
+      "score": 93,
+      "scoreBreakdown": {
+        "informationSpecificity": 15,
+        "novelty": 17,
+        "professionalRelevance": 19,
+        "sourceQuality": 8,
+        "timeliness": 5,
+        "visualInspiration": 29
+      },
+      "selectionRationale": "报道提供秀场材质、场景布置和具体造型线索，展示地点叙事如何转化为服装结构与动态材质。",
+      "status": "success",
+      "trendKeywords": [
+        "海岸叙事",
+        "度假造型",
+        "材质动态",
+        "秀场空间"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.wkorea.com/2026/11/29/%eb%b9%84%ec%95%84%eb%a6%ac%ec%b8%a0-%ed%95%b4%eb%b3%80%ec%97%90%ec%84%9c-%eb%b0%9c%ea%b2%ac%ed%95%9c-%ec%83%a4%eb%84%ac-2026-27-%ed%81%ac%eb%a3%a8%ec%a6%88-%ec%bb%ac%eb%a0%89%ec%85%98/",
+        "snapshotHash": "c88bb6aac3d5189357697a0d3d5374360dfe7bb889800ba43233678df7d84466",
+        "facts": [
+          {
+            "statement": "秀场设在悉尼 Barangaroo Reserve 的 The Cutaway。",
+            "quote": "바랑가루 보호구역(Barangaroo Reserve)에 자리한 더 컷어웨이(The Cutaway)"
+          },
+          {
+            "statement": "双 C 标志被延伸为塑造服装结构与廓形的元素。",
+            "quote": "더블C 로고 역시 단순한 장식을 넘어 의상의 구조와 실루엣을 만드는 디자인 요소로 확장됐다"
+          }
+        ],
+        "visualMethod": "编辑分析：以沙色地面、石材环境与室内陈设建立材质调色板，再让标志和面料进入廓形与行走动作。",
+        "application": "为度假主题拍摄先选定场地材质与中性色，再让服装条纹、反光或纤维在静态与行走镜头中承担节奏。",
+        "visualTags": [
+          "材质",
+          "空间",
+          "动态影像",
+          "构图"
+        ],
+        "limitation": "报道未列出全部造型、面料成分或秀场灯光参数。",
+        "assessment": {
+          "contentKind": "artwork",
+          "methodEvidence": "specific",
+          "rationale": "正文列明秀场、空间布置、标志结构化使用和多种随动作变化的面料。"
+        },
+        "event": {
+          "key": "chanel-cruise-2026-27-sydney-show",
+          "label": "Chanel 2026/27 Cruise Sydney 秀场"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2026-11-30T01:20:30.000Z",
+      "chineseSummary": "AHLEM 在南青山开设亚洲首家旗舰店，把店铺做成亲密的居住式空间：柔和曲线来自野口勇的《Paris Abstraction》绘画，私密房间以白色绢布卷材制成可移动门，让光线被柔化后穿过。混凝土、金属和胡桃木被收束在低调的光感中，服务于眼镜试戴时的面部观看。",
+      "chineseTitle": "AHLEM 南青山旗舰店以曲线与绢光塑造“家”的尺度",
+      "contentHash": "sha1:0b472e9046e8881153fc3ca7e69bb32738dd5701",
+      "itemId": "visual-vogue-japan-1csjrw4",
+      "model": "codex-agent",
+      "primaryTopic": "exhibition",
+      "promptVersion": "visual-daily-v1",
+      "score": 89,
+      "scoreBreakdown": {
+        "informationSpecificity": 15,
+        "novelty": 16,
+        "professionalRelevance": 19,
+        "sourceQuality": 8,
+        "timeliness": 3,
+        "visualInspiration": 28
+      },
+      "selectionRationale": "案例明确说明曲线的艺术参照、协作方、可移动丝绸门与材料组合，具有可提炼的空间与光线设计方法。",
+      "status": "success",
+      "trendKeywords": [
+        "零售空间",
+        "柔光",
+        "曲线",
+        "材质叙事"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.vogue.co.jp/article/ahlem-aoyama-interview",
+        "snapshotHash": "6b3f3c88b24f5019b5deb19f2bbca4722ce9f3d81f378e5490b930ee7f9f82e3",
+        "facts": [
+          {
+            "statement": "室内曲线取材于野口勇 1927 至 1928 年的《Paris Abstraction》绘画。",
+            "quote": "イサム・ノグチが1927〜28年に描いた「Paris Abstraction」シリーズのドローイングに由来する"
+          },
+          {
+            "statement": "私密房间设置了由白色绢布卷材制成的可移动门。",
+            "quote": "白い絹の反物による可動式のドア"
+          }
+        ],
+        "visualMethod": "编辑分析：把艺术参照转译为可触曲线，再以半透丝绸过滤光线，让动线、私密性与试戴的面部光感共享语言。",
+        "application": "设计小型零售或展览空间时，可选线条参照生成柜体和隔断轮廓，再用半透织物可视化光线过渡。",
+        "visualTags": [
+          "空间",
+          "材质",
+          "构图"
+        ],
+        "limitation": "报道未提供完整平面图、照度数据或不同时间段的光线记录。",
+        "assessment": {
+          "contentKind": "production_case",
+          "methodEvidence": "specific",
+          "rationale": "正文说明曲线来源、丝绸可移动门、材料组合及其对光线和试戴体验的作用。"
+        },
+        "event": {
+          "key": "ahlem-aoyama-flagship-store-2026",
+          "label": "AHLEM 南青山旗舰店开幕"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2026-11-30T01:20:30.000Z",
+      "chineseSummary": "Bon Iver《22, A Million》十周年再版让 Eric Timothy Carlson 回看原作的符号系统：每首歌先拥有由图、词和笔记组成的资料矩阵，再从手绘草图中筛选、上墨并数字化为可变资产。再版将原本黑底白线的封面反转，回到更接近原始绘图过程的白底黑线状态。",
+      "chineseTitle": "Bon Iver 十周年再版回到符号系统的手绘原点",
+      "contentHash": "sha1:e67483a2cf0f2df2c413a03f46697abdf9684ca3",
+      "itemId": "visual-wallpaper-1fb5tf8",
+      "model": "codex-agent",
+      "primaryTopic": "fashion_culture",
+      "promptVersion": "visual-daily-v1",
+      "score": 90,
+      "scoreBreakdown": {
+        "informationSpecificity": 15,
+        "novelty": 17,
+        "professionalRelevance": 18,
+        "sourceQuality": 9,
+        "timeliness": 3,
+        "visualInspiration": 28
+      },
+      "selectionRationale": "文章披露以音乐信息矩阵驱动符号设计、从手绘到数字资产的流程，以及十周年再版的反转逻辑。",
+      "status": "success",
+      "trendKeywords": [
+        "符号系统",
+        "唱片视觉",
+        "手绘数字化",
+        "反转设计"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.wallpaper.com/art/music/bon-iver-22-a-million-album-artwork-tenth-anniversary",
+        "snapshotHash": "92e8bc1a203163f9678172494f3cfce87d629f9c6680d5d396ffe7611b6c6895",
+        "facts": [
+          {
+            "statement": "每首歌先被组织为包含信息的矩阵，再从中发展视觉资产。",
+            "quote": "each song had a matrix with information"
+          },
+          {
+            "statement": "Carlson 估计原作约九成五至九成八为手绘。",
+            "quote": "95, 98 per cent hand-drawn"
+          }
+        ],
+        "visualMethod": "编辑分析：先让声音、歌词、词语和草图共享信息矩阵，再把可重复的手绘符号提炼为数字资产。",
+        "application": "为音乐、展览或品牌项目建立符号系统时，可为每个主题填“声音／词语／形状／手势”矩阵，再数字化可跨媒介识别的元素。",
+        "visualTags": [
+          "字体",
+          "构图",
+          "叙事",
+          "工艺"
+        ],
+        "limitation": "报道未公开全部符号源文件、字体规则或最终制作规格。",
+        "assessment": {
+          "contentKind": "artwork",
+          "methodEvidence": "specific",
+          "rationale": "正文给出歌曲信息矩阵、手绘筛选与上墨、数字化资产和再版反转的完整方法链条。"
+        },
+        "event": {
+          "key": "bon-iver-22-a-million-tenth-anniversary-2026",
+          "label": "Bon Iver《22, A Million》十周年再版"
+        }
+      }
     }
   ],
   "failures": [],
-  "generatedAt": "2026-11-28T01:28:22.000Z",
+  "generatedAt": "2026-11-30T01:20:30.000Z",
   "promptVersion": "visual-daily-v1"
 }
