@@ -2,6 +2,1940 @@
   "issues": [
     {
       "featuredStoryIds": [
+        "visual-wallpaper-1a3kc09",
+        "visual-wallpaper-4oc9zz",
+        "visual-another-magazine-1vahhmo",
+        "visual-its-nice-that-10kknfj",
+        "visual-mplus-oltjda"
+      ],
+      "generatedAt": "2026-12-06T01:30:23.913Z",
+      "id": "2026-12-06",
+      "issueDate": "2026-12-06",
+      "metadata": {
+        "models": [
+          "codex-agent"
+        ],
+        "promptVersion": "visual-daily-v1",
+        "selectionPolicy": "editorial-v2"
+      },
+      "skipped": [
+        {
+          "itemId": "visual-tokyo-photo-museum-mwdkst",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-tokyo-photo-museum-1yjg1tz",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-tokyo-photo-museum-mwdksv",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-capture-one-11stwq",
+          "reason": "missing_evidence"
+        },
+        {
+          "itemId": "visual-capture-one-zqwgul",
+          "reason": "missing_evidence"
+        },
+        {
+          "itemId": "visual-capture-one-cy4011",
+          "reason": "missing_evidence"
+        },
+        {
+          "itemId": "visual-momu-d1krhr",
+          "reason": "missing_evidence"
+        },
+        {
+          "itemId": "visual-capture-one-j55qdy",
+          "reason": "missing_evidence"
+        },
+        {
+          "itemId": "visual-capture-one-x58e4c",
+          "reason": "missing_evidence"
+        },
+        {
+          "itemId": "visual-capture-one-1gfmz5y",
+          "reason": "missing_evidence"
+        },
+        {
+          "itemId": "visual-momu-10o5wcu",
+          "reason": "missing_evidence"
+        },
+        {
+          "itemId": "visual-momu-2zdio0",
+          "reason": "missing_evidence"
+        },
+        {
+          "itemId": "visual-momu-9v72fo",
+          "reason": "missing_evidence"
+        },
+        {
+          "itemId": "visual-momu-1kzwca3",
+          "reason": "missing_evidence"
+        },
+        {
+          "itemId": "visual-aputure-1liiqwi",
+          "reason": "missing_evidence"
+        },
+        {
+          "itemId": "visual-aputure-9aw6kw",
+          "reason": "missing_evidence"
+        },
+        {
+          "itemId": "visual-blackmagic-resolve-9aycvr",
+          "reason": "missing_evidence"
+        },
+        {
+          "itemId": "visual-palais-galliera-18peipw",
+          "reason": "missing_evidence"
+        },
+        {
+          "itemId": "visual-palais-galliera-19s48u9",
+          "reason": "missing_evidence"
+        },
+        {
+          "itemId": "visual-palais-galliera-1pi10sy",
+          "reason": "missing_evidence"
+        },
+        {
+          "itemId": "visual-palais-galliera-c68ljp",
+          "reason": "missing_evidence"
+        },
+        {
+          "itemId": "visual-palais-galliera-nsswhw",
+          "reason": "missing_evidence"
+        },
+        {
+          "itemId": "visual-palais-galliera-wulbnw",
+          "reason": "missing_evidence"
+        },
+        {
+          "itemId": "visual-profoto-1g2bnfi",
+          "reason": "missing_evidence"
+        },
+        {
+          "itemId": "visual-tokyo-photo-museum-mwdksr",
+          "reason": "missing_evidence"
+        },
+        {
+          "itemId": "visual-w-korea-1hy4ewj",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-vogue-japan-7je0o0",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-w-korea-1ldv47k",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-fashionsnap-1udzfil",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-another-magazine-1umatai",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-w-magazine-fhel0m",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-fashionsnap-o0xk7z",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-w-korea-1r9bkka",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-fashionsnap-b6xofm",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-wallpaper-iz8u1q",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-w-korea-1nalrih",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-fashionsnap-1gfowgu",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-vogue-korea-1qwvxa2",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-wallpaper-16iqhno",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-british-vogue-1054i37",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-british-vogue-1i42zbj",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-british-vogue-c4dg9q",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-british-vogue-1f7270q",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-british-vogue-1oyaws",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-british-vogue-1rnsa6x",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-british-vogue-bdszk2",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-wallpaper-1sljb7k",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-fashionsnap-1ppuxz",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-w-korea-1d1auwf",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-fashionsnap-lofes5",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-vogue-japan-jsumbf",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-w-korea-brrnoc",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-fashionsnap-23rfwy",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-vogue-japan-1h8l6u0",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-w-korea-gk0dq5",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-w-korea-hnma50",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-fashionsnap-ndniu7",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-vogue-korea-kowqod",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-vogue-korea-ttlrgq",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-vogue-japan-1di6i2k",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-vogue-korea-1qkhjvd",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-vogue-korea-1rb9oyl",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-w-magazine-1nfy0ax",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-vogue-runway-19y8aoy",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-id-magazine-14fzt8d",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-w-magazine-ko5k6z",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-w-magazine-yg2f88",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-id-magazine-1e2o66f",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-vogue-runway-1mnmxtu",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-w-magazine-avjy3p",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-w-magazine-1pjs1q3",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-vogue-runway-1qs1s91",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-id-magazine-1xuaszt",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-wallpaper-ypgwin",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-w-magazine-1ir80eq",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-w-magazine-1uut98a",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-vogue-runway-1qipmmq",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-vogue-runway-113nxx8",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-wallpaper-y8198h",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-another-magazine-1hrq4mx",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-wallpaper-rc8npl",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-vogue-singapore-1353v45",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-dazed-1dvukqb",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-interview-magazine-1uut0qs",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-interview-magazine-dpj8cx",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-dazed-1udzb30",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-dazed-301mn6",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-dazed-11d2fgk",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-another-magazine-dgudzr",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-id-magazine-zrjnda",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-vogue-japan-1u002qz",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-vogue-singapore-1f6v9px",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-vogue-singapore-126dsa4",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-dazed-d6xahx",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-dazed-1j2mrmf",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-vogue-singapore-n4u5sv",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-vogue-japan-169yi9e",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-dazed-14ju384",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-vogue-japan-xrwru7",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-vogue-korea-1gsh52f",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-vogue-japan-nnwmx6",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-vogue-korea-1qju4xs",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-vogue-singapore-1s6r21s",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-vogue-korea-13vg4tx",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-vogue-runway-14go0ei",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-vogue-runway-nhsooq",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-vogue-runway-1r4zvnm",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-id-magazine-wnq0y9",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-id-magazine-1009ylt",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-aperture-t9tpxj",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-interview-magazine-1qfehuo",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-interview-magazine-tz27jl",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-interview-magazine-1nbbw0a",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-another-magazine-1jj4yao",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-vogue-singapore-1wkob1n",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-another-magazine-vqxb7",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-another-magazine-1n31q9a",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-its-nice-that-1ysmwqp",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-vogue-singapore-16ogfjn",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-vogue-singapore-4yy0qo",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-interview-magazine-dy106c",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-nowness-aff07g",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-interview-magazine-1y3ttbl",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-interview-magazine-3tcovf",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-its-nice-that-xv9txl",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-another-magazine-12dsi74",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-its-nice-that-9eh5oz",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-its-nice-that-ozdqyw",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-its-nice-that-sd8fop",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-aperture-10ztmg5",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-id-magazine-109a5w1",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-its-nice-that-1n59r33",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-id-magazine-y3gx9m",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-nowness-yz4p10",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-photovogue-1qiv96b",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-photovogue-6cj5f3",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-nowness-14p492x",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-nowness-tqyxp7",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-aperture-ls7wao",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-nowness-19tpifa",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-aperture-1i0amzo",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-aperture-1n52kr9",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-photovogue-ss1bh8",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-capture-one-18b32qi",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-aperture-1rlvoes",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-mplus-uiewl4",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-aperture-xj7kuz",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-aperture-1udcorg",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-mplus-33v3bx",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-photovogue-71vjam",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-mplus-1r34e97",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-mplus-1lf6hki",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-mplus-1vxs5q0",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-mplus-d3ups4",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-photovogue-j10rz4",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-photovogue-1lvd6tk",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-capture-one-sm0w2l",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-momu-c4r8yx",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-british-vogue-gvh8bd",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-adobe-news-1u5mqx1",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-met-costume-institute-1bkyq9g",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-met-costume-institute-1bkyqa6",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-met-costume-institute-1bkyqa7",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-met-costume-institute-1bkyqac",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-met-costume-institute-1bkyqad",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-met-costume-institute-1bkyqae",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-met-costume-institute-1bkyqb0",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-met-costume-institute-1bkyqb3",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-palais-galliera-f6j6fx",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-palais-galliera-yo6w40",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-profoto-1iptq17",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-profoto-1mo2upq",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-profoto-1pt009h",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-profoto-1rgnft8",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-vam-fashion-18kl84x",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-vam-fashion-1bx7qmg",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-vam-fashion-1c06diz",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-vam-fashion-1irkudl",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-vam-fashion-1m70fqw",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-vam-fashion-1q602vx",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-vam-fashion-geuvo8",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-vam-fashion-lgmd33",
+          "reason": "missing_analysis"
+        },
+        {
+          "itemId": "visual-dazed-d1695a",
+          "reason": "previous_event"
+        },
+        {
+          "itemId": "visual-its-nice-that-4lfnos",
+          "reason": "previous_event"
+        },
+        {
+          "itemId": "visual-photovogue-1khvmva",
+          "reason": "previous_event"
+        },
+        {
+          "itemId": "visual-nowness-1t208z7",
+          "reason": "previous_event"
+        },
+        {
+          "itemId": "visual-nowness-1ffaktn",
+          "reason": "previous_event"
+        },
+        {
+          "itemId": "visual-nowness-108v9bb",
+          "reason": "previous_event"
+        },
+        {
+          "itemId": "visual-aputure-1nkrvc3",
+          "reason": "previous_event"
+        },
+        {
+          "itemId": "visual-aputure-1pbkrp0",
+          "reason": "previous_event"
+        },
+        {
+          "itemId": "visual-profoto-bfsgzp",
+          "reason": "previous_event"
+        },
+        {
+          "itemId": "visual-profoto-bp8uzn",
+          "reason": "previous_event"
+        },
+        {
+          "itemId": "visual-momu-9ejkja",
+          "reason": "previous_event"
+        },
+        {
+          "itemId": "visual-photovogue-1fojfjd",
+          "reason": "previous_event"
+        },
+        {
+          "itemId": "visual-aputure-1qqxao4",
+          "reason": "previous_event"
+        },
+        {
+          "itemId": "visual-aputure-9aw6ku",
+          "reason": "previous_event"
+        },
+        {
+          "itemId": "visual-profoto-g67l",
+          "reason": "previous_event"
+        },
+        {
+          "itemId": "visual-aputure-1oy0tth",
+          "reason": "previous_event"
+        },
+        {
+          "itemId": "visual-momu-4wk4kk",
+          "reason": "previous_event"
+        },
+        {
+          "itemId": "visual-aputure-9aw6kv",
+          "reason": "previous_event"
+        },
+        {
+          "itemId": "visual-runway-hrfmq9",
+          "reason": "previous_event"
+        },
+        {
+          "itemId": "visual-icp-18un0bc",
+          "reason": "previous_event"
+        },
+        {
+          "itemId": "visual-icp-w21kp2",
+          "reason": "previous_event"
+        },
+        {
+          "itemId": "visual-icp-16hyhui",
+          "reason": "previous_event"
+        },
+        {
+          "itemId": "visual-mplus-187hfwh",
+          "reason": "previous_event"
+        }
+      ],
+      "stats": {
+        "bySource": {
+          "Wallpaper*": 2,
+          "AnOther": 1,
+          "It's Nice That": 1,
+          "M+": 1
+        },
+        "byTopic": {
+          "fashion_culture": 1,
+          "exhibition": 2,
+          "styling": 1,
+          "creator": 1
+        },
+        "storyCount": 5
+      },
+      "stories": [
+        {
+          "analysis": {
+            "analyzedAt": "2026-12-06T01:26:45.000Z",
+            "chineseSummary": "Jonathan Anderson 将 Dior 2027 早秋秀置于都柏林三一学院老图书馆：历史空间基本不改动，灯光改用低热 LED 保护书籍与木作；同时以研究文件夹、爱尔兰粗花呢、亚麻与蕾丝把地方工艺写入系列。场地保护限制因此成为叙事和制作逻辑。",
+            "chineseTitle": "Dior 在都柏林用低干预场地与地方工艺组织回归秀",
+            "contentHash": "sha1:565918e59f17ac60f879f11d6daa56b80f91e322",
+            "itemId": "visual-wallpaper-4oc9zz",
+            "model": "codex-agent",
+            "primaryTopic": "fashion_culture",
+            "promptVersion": "visual-daily-v1",
+            "score": 93,
+            "scoreBreakdown": {
+              "informationSpecificity": 15,
+              "novelty": 18,
+              "professionalRelevance": 19,
+              "sourceQuality": 9,
+              "timeliness": 3,
+              "visualInspiration": 29
+            },
+            "selectionRationale": "报道同时交代场地保护、灯光约束、研究材料和工艺协作，提供了从展演空间到服装细节的完整方法依据。",
+            "status": "success",
+            "trendKeywords": [
+              "场地特定性",
+              "爱尔兰工艺",
+              "时装叙事",
+              "低干预布展"
+            ],
+            "editorial": {
+              "version": "evidence-v1",
+              "status": "verified",
+              "sourceUrl": "https://www.wallpaper.com/fashion-beauty/dior-pre-fall-2027-dublin-trinity-college-jonathan-anderson-review",
+              "snapshotHash": "5097337284158b858b6bda4efa3165c9b8570715c7ea109f077fd7b8c2941759",
+              "facts": [
+                {
+                  "statement": "为保护历史建筑，现场改变仅限于临时移除部分窗户以接入线缆。",
+                  "quote": "the only change to the space was the temporary removal of some of the library’s windows"
+                },
+                {
+                  "statement": "为保护书籍和木制内饰，所有灯光必须使用低热 LED。",
+                  "quote": "all lighting had to be low-heat LED"
+                }
+              ],
+              "visualMethod": "编辑分析：先让历史空间保持主角位置，再用低热、低侵入的技术条件控制观看氛围；系列的材料采样则把地方工艺转为服装细节。",
+              "application": "在受保护或强叙事场地拍摄与办秀时，可先列出不可改变的空间条件，再从当地材料、档案和工艺中提取少量可重复的视觉线索。",
+              "visualTags": [
+                "空间",
+                "材质",
+                "工艺",
+                "叙事"
+              ],
+              "limitation": "正文未公开完整灯光图、材料打样流程或各工艺合作的制作参数。",
+              "assessment": {
+                "contentKind": "production_case",
+                "methodEvidence": "specific",
+                "rationale": "原文具体说明了历史空间保护约束、灯光方式与本地材料工艺的协作。"
+              },
+              "event": {
+                "key": "dior-pre-fall-2027-trinity-college-dublin",
+                "label": "Dior 2027 早秋都柏林三一学院发布"
+              }
+            }
+          },
+          "item": {
+            "capturedAt": "2026-12-06T01:24:41.801Z",
+            "hashtags": [],
+            "id": "visual-wallpaper-4oc9zz",
+            "keywords": [
+              "styling",
+              "exhibition",
+              "fashion_culture"
+            ],
+            "lang": "en",
+            "market": "EU",
+            "mediaUrls": [],
+            "metrics": {
+              "comments": null,
+              "growthPct": null,
+              "inStock": null,
+              "isNew": null,
+              "likes": null,
+              "postCount": null,
+              "previousPrice": null,
+              "price": null,
+              "rankChange": null,
+              "saves": null,
+              "searchIndex": null,
+              "shares": null
+            },
+            "postedAt": "2026-12-04T18:19:39.000Z",
+            "provenance": {
+              "authenticity": "live",
+              "collector": "visual-radar-rss",
+              "evidenceUrl": "https://www.wallpaper.com/rss",
+              "fetchedAt": "2026-12-06T01:24:41.801Z",
+              "label": "真实采集",
+              "notes": "来自 Visual Radar 官方 Feed 或公开栏目页采集器。",
+              "snapshotId": null,
+              "sourceRecordId": "https://www.wallpaper.com/fashion-beauty/dior-pre-fall-2027-dublin-trinity-college-jonathan-anderson-review"
+            },
+            "signalType": "inspiration_signal",
+            "source": "website",
+            "sourceAccount": "Wallpaper*",
+            "sourceType": "inspiration",
+            "sourceUrl": "https://www.wallpaper.com/fashion-beauty/dior-pre-fall-2027-dublin-trinity-college-jonathan-anderson-review",
+            "text": "An ode to Ireland’s rich history of craft, the County Derry-born designer said that the Pre-Fall 2027 show at the university’s Old Library was an opportunity to bring Dior ‘to the city where my career in fashion began’",
+            "thumbnailUrl": "https://cdn.mos.cms.futurecdn.net/v6HTVBYLkw6w4uQgCx3WB6-1920-80.jpg",
+            "title": "Jonathan Anderson brings it home with a heartfelt Dior show at Dublin’s Trinity College",
+            "contentHash": "sha1:565918e59f17ac60f879f11d6daa56b80f91e322",
+            "dedupKey": "www.wallpaper.com/fashion-beauty/dior-pre-fall-2027-dublin-trinity-college-jonathan-anderson-review",
+            "interpretation": null,
+            "schemaVersion": "1",
+            "tier": null,
+            "viviaScore": null,
+            "sourceEvidence": {
+              "status": "ready",
+              "url": "https://www.wallpaper.com/fashion-beauty/dior-pre-fall-2027-dublin-trinity-college-jonathan-anderson-review",
+              "fetchedAt": "2026-12-06T01:25:15.292Z",
+              "snapshotHash": "5097337284158b858b6bda4efa3165c9b8570715c7ea109f077fd7b8c2941759",
+              "characters": 6753
+            }
+          },
+          "window": "72h"
+        },
+        {
+          "analysis": {
+            "analyzedAt": "2026-12-06T01:26:45.000Z",
+            "chineseSummary": "哥本哈根 Paper Island 新开的 KAI 由隈研吾建筑都市设计事务所设计，将室内外水池、桑拿、文化活动和港湾游泳连接起来。五座砖塔、多层水池与面向港口的露天空间，让公共浴场同时成为基础设施、健康场所和社区文化节点。",
+            "chineseTitle": "KAI 水文化馆以五座砖塔组织城市水岸体验",
+            "contentHash": "sha1:e09185fa84afe31397eace57a50051b7a2a2e66d",
+            "itemId": "visual-wallpaper-1a3kc09",
+            "model": "codex-agent",
+            "primaryTopic": "exhibition",
+            "promptVersion": "visual-daily-v1",
+            "score": 92,
+            "scoreBreakdown": {
+              "informationSpecificity": 15,
+              "novelty": 17,
+              "professionalRelevance": 19,
+              "sourceQuality": 9,
+              "timeliness": 5,
+              "visualInspiration": 27
+            },
+            "selectionRationale": "报道提供了空间尺度、功能构成、材料形态和公共性目标，能够支持对水岸空间和体验叙事的具体分析。",
+            "status": "success",
+            "trendKeywords": [
+              "水岸公共空间",
+              "砖塔",
+              "健康建筑",
+              "体验设计"
+            ],
+            "editorial": {
+              "version": "evidence-v1",
+              "status": "verified",
+              "sourceUrl": "https://www.wallpaper.com/architecture/kai-copenhagen-bathhouse-kengo-kuma-denmark",
+              "snapshotHash": "e03e356251086372233cf6350d23b1675d072a80e4dc3a1aeb574978faedf09a",
+              "facts": [
+                {
+                  "statement": "KAI 面积为 5,800 平方米，设有三间桑拿、蒸汽浴与分布在多层的十个水池。",
+                  "quote": "three saunas, a heated stone, a steam bath and ten pools"
+                },
+                {
+                  "statement": "建筑由五座砖塔组成，并在其中一座设置面向社区团体的文化塔。",
+                  "quote": "The centre consists of five brick towers"
+                }
+              ],
+              "visualMethod": "编辑分析：以重复的砖塔建立远观识别度，再用跨层水体、开放视线和不同温度的停留点，把单一建筑转成连续的感官路径。",
+              "application": "策划水、香氛或疗愈主题的空间拍摄时，可用一个重复体量作为主构图，再在每个节点切换温度、材质和人与水的距离。",
+              "visualTags": [
+                "空间",
+                "材质",
+                "构图",
+                "叙事"
+              ],
+              "limitation": "报道未提供完整平面图、材料节点或实际运营后的客流体验数据。",
+              "assessment": {
+                "contentKind": "production_case",
+                "methodEvidence": "specific",
+                "rationale": "原文明确描述了建筑体量、水池与桑拿配置、文化空间及其公共使用方式。"
+              },
+              "event": {
+                "key": "kai-copenhagen-water-culture-house-2026",
+                "label": "哥本哈根 KAI 水文化馆开幕"
+              }
+            }
+          },
+          "item": {
+            "capturedAt": "2026-12-06T01:24:41.801Z",
+            "hashtags": [],
+            "id": "visual-wallpaper-1a3kc09",
+            "keywords": [
+              "styling",
+              "exhibition",
+              "fashion_culture"
+            ],
+            "lang": "en",
+            "market": "EU",
+            "mediaUrls": [],
+            "metrics": {
+              "comments": null,
+              "growthPct": null,
+              "inStock": null,
+              "isNew": null,
+              "likes": null,
+              "postCount": null,
+              "previousPrice": null,
+              "price": null,
+              "rankChange": null,
+              "saves": null,
+              "searchIndex": null,
+              "shares": null
+            },
+            "postedAt": "2026-12-05T05:00:00.000Z",
+            "provenance": {
+              "authenticity": "live",
+              "collector": "visual-radar-rss",
+              "evidenceUrl": "https://www.wallpaper.com/rss",
+              "fetchedAt": "2026-12-06T01:24:41.801Z",
+              "label": "真实采集",
+              "notes": "来自 Visual Radar 官方 Feed 或公开栏目页采集器。",
+              "snapshotId": null,
+              "sourceRecordId": "https://www.wallpaper.com/architecture/kai-copenhagen-bathhouse-kengo-kuma-denmark"
+            },
+            "signalType": "inspiration_signal",
+            "source": "website",
+            "sourceAccount": "Wallpaper*",
+            "sourceType": "inspiration",
+            "sourceUrl": "https://www.wallpaper.com/architecture/kai-copenhagen-bathhouse-kengo-kuma-denmark",
+            "text": "Water Culture House KAI, a new Copenhagen bathhouse designed by Kengo Kuma, launches with a bang in the Danish capital",
+            "thumbnailUrl": "https://cdn.mos.cms.futurecdn.net/kDRT2kuam7K2E4jpKdETHd-1920-80.jpg",
+            "title": "Dive into a Copenhagen bathhouse, where high architectural drama meets soothing waters",
+            "contentHash": "sha1:e09185fa84afe31397eace57a50051b7a2a2e66d",
+            "dedupKey": "www.wallpaper.com/architecture/kai-copenhagen-bathhouse-kengo-kuma-denmark",
+            "interpretation": null,
+            "schemaVersion": "1",
+            "tier": null,
+            "viviaScore": null,
+            "sourceEvidence": {
+              "status": "ready",
+              "url": "https://www.wallpaper.com/architecture/kai-copenhagen-bathhouse-kengo-kuma-denmark",
+              "fetchedAt": "2026-12-06T01:25:15.292Z",
+              "snapshotHash": "e03e356251086372233cf6350d23b1675d072a80e4dc3a1aeb574978faedf09a",
+              "characters": 3834
+            }
+          },
+          "window": "24h"
+        },
+        {
+          "analysis": {
+            "analyzedAt": "2026-12-06T01:26:45.000Z",
+            "chineseSummary": "Phoebe Pendergast 的 2027 春夏系列从《爱丽丝梦游仙境》中坠入兔子洞的瞬间切入，把规整的预科气质与扭曲的奇幻感放在同一身体上。彼得潘领、白色领巾、天鹅绒与雪纺，连同背带、搭扣和魔术贴，共同把“介于童年与成年之间”的情绪转为可穿的层次。",
+            "chineseTitle": "Phoebe Pendergast 用服装层次把童年与异世界的边界穿在身上",
+            "contentHash": "sha1:34151c60f4b42bd35b49bcaa4bf50d78db44d62c",
+            "itemId": "visual-another-magazine-1vahhmo",
+            "model": "codex-agent",
+            "primaryTopic": "styling",
+            "promptVersion": "visual-daily-v1",
+            "score": 88,
+            "scoreBreakdown": {
+              "informationSpecificity": 15,
+              "novelty": 16,
+              "professionalRelevance": 18,
+              "sourceQuality": 8,
+              "timeliness": 3,
+              "visualInspiration": 28
+            },
+            "selectionRationale": "文章把灵感文本、面料、紧固件、造型和拍摄场景逐一对应，提供了从概念到服装与图像的完整叙事线索。",
+            "status": "success",
+            "trendKeywords": [
+              "暗黑童话",
+              "服装层次",
+              "材质对照",
+              "时装叙事"
+            ],
+            "editorial": {
+              "version": "evidence-v1",
+              "status": "verified",
+              "sourceUrl": "https://www.anothermag.com/fashion-beauty/17674/phoebe-pendergast-fashion-designer-interview-alice-in-wonderland",
+              "snapshotHash": "a46e09d24d9c04a1bbe446e1d913ce9307742d7a762f4a59890ca8c04fd8381b",
+              "facts": [
+                {
+                  "statement": "设计师以现实世界与地下世界混合变形的坠落瞬间作为本季核心。",
+                  "quote": "the real world and the underworld mix and morph into each other"
+                },
+                {
+                  "statement": "系列将背带、后背绑带、搭扣和魔术贴穿插进花朵、褶裥与雪纺之中。",
+                  "quote": "Harnesses, back straps, buckles and Velcro"
+                }
+              ],
+              "visualMethod": "编辑分析：用规整领部与深色天鹅绒建立现实侧，再让半透明雪纺、褶裥和外露紧固件侵入轮廓，使叙事通过材质与穿着结构发生。",
+              "application": "制作带有角色感的造型时，可先设定一组秩序感单品，再加入一组可见的束缚或连接件，并让两者在一处半透明层次中相遇。",
+              "visualTags": [
+                "材质",
+                "构图",
+                "叙事",
+                "工艺"
+              ],
+              "limitation": "正文没有提供纸样、面料克重、服装工艺图或造型预算。",
+              "assessment": {
+                "contentKind": "production_case",
+                "methodEvidence": "specific",
+                "rationale": "原文具体说明了文本灵感如何对应到面料、紧固件、层次和拍摄角色设定。"
+              },
+              "event": {
+                "key": "phoebe-pendergast-ss2027-rabbit-hole",
+                "label": "Phoebe Pendergast 2027 春夏兔子洞系列"
+              }
+            }
+          },
+          "item": {
+            "capturedAt": "2026-12-06T01:24:41.801Z",
+            "hashtags": [],
+            "id": "visual-another-magazine-1vahhmo",
+            "keywords": [
+              "styling",
+              "photography",
+              "magazine"
+            ],
+            "lang": "en",
+            "market": "EU",
+            "mediaUrls": [],
+            "metrics": {
+              "comments": null,
+              "growthPct": null,
+              "inStock": null,
+              "isNew": null,
+              "likes": null,
+              "postCount": null,
+              "previousPrice": null,
+              "price": null,
+              "rankChange": null,
+              "saves": null,
+              "searchIndex": null,
+              "shares": null
+            },
+            "postedAt": "2026-12-04T10:00:00.000Z",
+            "provenance": {
+              "authenticity": "live",
+              "collector": "visual-radar-rss",
+              "evidenceUrl": "https://www.anothermag.com/feed",
+              "fetchedAt": "2026-12-06T01:24:41.801Z",
+              "label": "真实采集",
+              "notes": "来自 Visual Radar 官方 Feed 或公开栏目页采集器。",
+              "snapshotId": null,
+              "sourceRecordId": "https://www.anothermag.com/fashion-beauty/17674/phoebe-pendergast-fashion-designer-interview-alice-in-wonderland"
+            },
+            "signalType": "inspiration_signal",
+            "source": "website",
+            "sourceAccount": "AnOther",
+            "sourceType": "inspiration",
+            "sourceUrl": "https://www.anothermag.com/fashion-beauty/17674/phoebe-pendergast-fashion-designer-interview-alice-in-wonderland",
+            "text": "Drawing on the darker undercurrents of Alice’s Adventures in Wonderland, the Australian designer explores the uneasy territory between childhood and adulthood in her Spring/Summer 2027 collection",
+            "thumbnailUrl": "https://images-prod.anothermag.com/2731/0-0-2731-1820/azure/another-prod/480/0/480755.jpg",
+            "title": "Down the Rabbit Hole with Phoebe Pendergast",
+            "contentHash": "sha1:34151c60f4b42bd35b49bcaa4bf50d78db44d62c",
+            "dedupKey": "www.anothermag.com/fashion-beauty/17674/phoebe-pendergast-fashion-designer-interview-alice-in-wonderland",
+            "interpretation": null,
+            "schemaVersion": "1",
+            "tier": null,
+            "viviaScore": null,
+            "sourceEvidence": {
+              "status": "ready",
+              "url": "https://www.anothermag.com/fashion-beauty/17674/phoebe-pendergast-fashion-designer-interview-alice-in-wonderland",
+              "fetchedAt": "2026-12-06T01:25:15.292Z",
+              "snapshotHash": "a46e09d24d9c04a1bbe446e1d913ce9307742d7a762f4a59890ca8c04fd8381b",
+              "characters": 4857
+            }
+          },
+          "window": "72h"
+        },
+        {
+          "analysis": {
+            "analyzedAt": "2026-12-06T01:26:45.000Z",
+            "chineseSummary": "平面设计师 Estefan Richter 从车票、路牌、时钟和建筑轮廓中寻找会消逝的日常物件，再以几何、粗体与带玩笑感的图形语言重新设计。被数字化取代的交通卡尤其显示出：功能性物件也能承载时间感和个人记忆。",
+            "chineseTitle": "Estefan Richter 把日常遗留物转成几何图形档案",
+            "contentHash": "sha1:4edab8d20ceb8fde20943912d157d435722e2f33",
+            "itemId": "visual-its-nice-that-10kknfj",
+            "model": "codex-agent",
+            "primaryTopic": "creator",
+            "promptVersion": "visual-daily-v1",
+            "score": 86,
+            "scoreBreakdown": {
+              "informationSpecificity": 14,
+              "novelty": 17,
+              "professionalRelevance": 17,
+              "sourceQuality": 8,
+              "timeliness": 3,
+              "visualInspiration": 27
+            },
+            "selectionRationale": "正文明确记录了对象选择、几何语言及两个具体项目，能转化为平面与品牌视觉中的采样方法。",
+            "status": "success",
+            "trendKeywords": [
+              "日常档案",
+              "几何图形",
+              "交通卡",
+              "平面设计"
+            ],
+            "editorial": {
+              "version": "evidence-v1",
+              "status": "verified",
+              "sourceUrl": "https://www.itsnicethat.com/articles/estefan-richter-graphic-design-discover-031226",
+              "snapshotHash": "949b163a5b23c250a7a8afc13e4123af9a75ce6a2cec36599a58b376b72c65be",
+              "facts": [
+                {
+                  "statement": "Richter 尝试在日常物件彻底消失前，对其进行捕捉、再诠释和再设计。",
+                  "quote": "capture, reinterpret and redesign them before they’re completely phased out"
+                },
+                {
+                  "statement": "他的项目会组合镜子、灯、道路标识和篮球框等城市物件。",
+                  "quote": "mirrors, lights, road signage and a basketball hoop"
+                }
+              ],
+              "visualMethod": "编辑分析：把低注意力的城市物件拆成基础形状与符号，再通过并置和尺度变化让功能性图像获得情绪与记忆密度。",
+              "application": "为一本小志或品牌识别收集一组正在消失的票据、标识和包装，将其轮廓统一到两三种几何规则后，再用单色与粗字体建立系列感。",
+              "visualTags": [
+                "构图",
+                "字体",
+                "叙事"
+              ],
+              "limitation": "报道没有公开完整字体规范、色彩系统或各项目的商业交付边界。",
+              "assessment": {
+                "contentKind": "artwork",
+                "methodEvidence": "specific",
+                "rationale": "原文明确给出创作者的对象采样逻辑、图形处理特征及具体项目中的物件组合。"
+              },
+              "event": {
+                "key": "estefan-richter-everyday-geometry-2026",
+                "label": "Estefan Richter 日常物件几何设计报道"
+              }
+            }
+          },
+          "item": {
+            "capturedAt": "2026-12-06T01:24:41.801Z",
+            "hashtags": [],
+            "id": "visual-its-nice-that-10kknfj",
+            "keywords": [
+              "creator",
+              "photography",
+              "fashion_culture"
+            ],
+            "lang": "en",
+            "market": "EU",
+            "mediaUrls": [],
+            "metrics": {
+              "comments": null,
+              "growthPct": null,
+              "inStock": null,
+              "isNew": null,
+              "likes": null,
+              "postCount": null,
+              "previousPrice": null,
+              "price": null,
+              "rankChange": null,
+              "saves": null,
+              "searchIndex": null,
+              "shares": null
+            },
+            "postedAt": "2026-12-03T09:00:00.000Z",
+            "provenance": {
+              "authenticity": "live",
+              "collector": "visual-radar-rss",
+              "evidenceUrl": "https://feeds2.feedburner.com/itsnicethat/SlXC",
+              "fetchedAt": "2026-12-06T01:24:41.801Z",
+              "label": "真实采集",
+              "notes": "来自 Visual Radar 官方 Feed 或公开栏目页采集器。",
+              "snapshotId": null,
+              "sourceRecordId": "https://www.itsnicethat.com/articles/estefan-richter-graphic-design-discover-031226"
+            },
+            "signalType": "inspiration_signal",
+            "source": "website",
+            "sourceAccount": "It's Nice That",
+            "sourceType": "inspiration",
+            "sourceUrl": "https://www.itsnicethat.com/articles/estefan-richter-graphic-design-discover-031226",
+            "text": "This graphic designer’s work is all about the transience of everyday objects. He attempts to capture, reinterpret and redesign them before they’re completely phased out.",
+            "thumbnailUrl": "https://m.itsnicethat.com/original_images/estefan-richter-graphic-design-itsnicethat0_ClockDesigns-ezgif.com-video-t.gif?class=w1440",
+            "title": "Estefan Richter’s geometric experimentations are graphic odes to MetroCards, clocks and missing your cat",
+            "contentHash": "sha1:4edab8d20ceb8fde20943912d157d435722e2f33",
+            "dedupKey": "www.itsnicethat.com/articles/estefan-richter-graphic-design-discover-031226",
+            "interpretation": null,
+            "schemaVersion": "1",
+            "tier": null,
+            "viviaScore": null,
+            "sourceEvidence": {
+              "status": "ready",
+              "url": "https://www.itsnicethat.com/articles/estefan-richter-graphic-design-discover-031226",
+              "fetchedAt": "2026-12-06T01:25:15.292Z",
+              "snapshotHash": "949b163a5b23c250a7a8afc13e4123af9a75ce6a2cec36599a58b376b72c65be",
+              "characters": 3700
+            }
+          },
+          "window": "72h"
+        },
+        {
+          "analysis": {
+            "analyzedAt": "2026-12-06T01:26:45.000Z",
+            "chineseSummary": "M+ 的研究回望 1979 至 1990 年代华南设计教育：广美与其延展网络把跨境交流、有限的专业期刊和跨学科训练连接起来。文章指向一种可借鉴的知识生产方式——把档案、访谈和项目记录并置，反推构图、空间与材料意识如何进入教学。",
+            "chineseTitle": "华南设计教育如何从跨境资料网络生长出来",
+            "contentHash": "sha1:d5fe6048d3a38fe155df4e179a904c052219ce1c",
+            "itemId": "visual-mplus-oltjda",
+            "model": "codex-agent",
+            "primaryTopic": "exhibition",
+            "promptVersion": "visual-daily-v1",
+            "score": 84,
+            "scoreBreakdown": {
+              "informationSpecificity": 15,
+              "novelty": 15,
+              "professionalRelevance": 17,
+              "sourceQuality": 9,
+              "timeliness": 3,
+              "visualInspiration": 25
+            },
+            "selectionRationale": "正文给出跨境交流、教学转译和研究材料的具体关系，适合作为设计研究与视觉教育叙事的可靠案例。",
+            "status": "success",
+            "trendKeywords": [
+              "设计教育",
+              "跨境交流",
+              "档案研究",
+              "方法转译"
+            ],
+            "editorial": {
+              "version": "evidence-v1",
+              "status": "verified",
+              "sourceUrl": "https://www.mplus.org.hk/en/magazine/design-education-and-culture-in-south-china",
+              "snapshotHash": "87ef86b964f072f012ec4cb876004711a269ccbf7c707fc24acc62858a56fed0",
+              "facts": [
+                {
+                  "statement": "研究将 1979 至 1990 年代的教学变化、跨境交流与设计实践放入同一网络考察。",
+                  "quote": "pedagogical shifts, cross-border exchanges, and emerging design practices intersected"
+                },
+                {
+                  "statement": "研究使用机构档案、访谈和项目记录追溯这些关系形成的条件。",
+                  "quote": "Drawing on institutional archives, interviews, and project records"
+                }
+              ],
+              "visualMethod": "编辑分析：以档案图像、口述片段和教学实例并置，建立从资料媒介到构图、空间与材料训练的可见链路。",
+              "application": "为品牌或院校制作研究型视觉叙事时，可用一组历史图像、一则口述和一个项目样本组成三段式证据结构，再把抽象方法落到当下作品。",
+              "visualTags": [
+                "叙事",
+                "构图",
+                "空间"
+              ],
+              "limitation": "文章是历史研究，不提供可直接复刻的单一视觉项目制作流程。",
+              "assessment": {
+                "contentKind": "production_case",
+                "methodEvidence": "specific",
+                "rationale": "原文明确说明研究材料、跨机构学习及其如何转化为教学与设计实践。"
+              },
+              "event": {
+                "key": "mplus-south-china-design-education-2026",
+                "label": "M+ 华南设计教育研究发表"
+              }
+            }
+          },
+          "item": {
+            "capturedAt": "2026-12-06T01:24:41.801Z",
+            "hashtags": [],
+            "id": "visual-mplus-oltjda",
+            "keywords": [
+              "exhibition",
+              "fashion_culture",
+              "photography"
+            ],
+            "lang": "en",
+            "market": "HK",
+            "mediaUrls": [],
+            "metrics": {
+              "comments": null,
+              "growthPct": null,
+              "inStock": null,
+              "isNew": null,
+              "likes": null,
+              "postCount": null,
+              "previousPrice": null,
+              "price": null,
+              "rankChange": null,
+              "saves": null,
+              "searchIndex": null,
+              "shares": null
+            },
+            "postedAt": "2026-12-04T09:52:31.592Z",
+            "provenance": {
+              "authenticity": "live",
+              "collector": "visual-radar-html",
+              "evidenceUrl": "https://www.mplus.org.hk/en/magazine/",
+              "fetchedAt": "2026-12-06T01:24:41.801Z",
+              "label": "真实采集",
+              "notes": "来自 Visual Radar 官方 Feed 或公开栏目页采集器。",
+              "snapshotId": null,
+              "sourceRecordId": "https://www.mplus.org.hk/en/magazine/design-education-and-culture-in-south-china"
+            },
+            "signalType": "inspiration_signal",
+            "source": "website",
+            "sourceAccount": "M+",
+            "sourceType": "inspiration",
+            "sourceUrl": "https://www.mplus.org.hk/en/magazine/design-education-and-culture-in-south-china",
+            "text": "How did design education emerge in the Chinese Mainland?",
+            "thumbnailUrl": "https://www.mplus.org.hk/api/images/15360/width-1200|format-jpeg/",
+            "title": "Design Education and Culture in South China, 1979–1990s | M+ / Design Trust Fellowship | M+ Museum",
+            "contentHash": "sha1:d5fe6048d3a38fe155df4e179a904c052219ce1c",
+            "dedupKey": "www.mplus.org.hk/en/magazine/design-education-and-culture-in-south-china",
+            "interpretation": null,
+            "schemaVersion": "1",
+            "tier": null,
+            "viviaScore": null,
+            "sourceEvidence": {
+              "status": "ready",
+              "url": "https://www.mplus.org.hk/en/magazine/design-education-and-culture-in-south-china",
+              "fetchedAt": "2026-12-06T01:25:15.292Z",
+              "snapshotHash": "87ef86b964f072f012ec4cb876004711a269ccbf7c707fc24acc62858a56fed0",
+              "characters": 14766
+            }
+          },
+          "window": "72h"
+        }
+      ],
+      "title": "Visual Radar Daily — 2026.12.06",
+      "eventGroups": [
+        {
+          "key": "zburator-romanian-folklore-hair-series-2026",
+          "label": "Zburător 罗马尼亚民俗发型影像系列发布",
+          "representative": {
+            "itemId": "visual-dazed-d1695a",
+            "sourceUrl": "https://www.dazeddigital.com/beauty/article/71463/1/photos-hair-art-dark-magic-romanian-folklore-evanie-frausto-catinca-negut?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=these-photos-explore-the-dark-magic-of-romanian-folklore",
+            "title": "罗马尼亚民俗将头发转化为悬置的身体叙事",
+            "source": "Dazed",
+            "issueId": "2026-12-04"
+          },
+          "related": [
+            {
+              "itemId": "visual-dazed-d1695a",
+              "sourceUrl": "https://www.dazeddigital.com/beauty/article/71463/1/photos-hair-art-dark-magic-romanian-folklore-evanie-frausto-catinca-negut?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=these-photos-explore-the-dark-magic-of-romanian-folklore",
+              "title": "罗马尼亚民俗将头发转化为悬置的身体叙事",
+              "source": "Dazed"
+            }
+          ],
+          "disposition": "previous"
+        },
+        {
+          "key": "weekend-type-central-avenue-next-2026",
+          "label": "Weekend Type Central Avenue Next 再版",
+          "representative": {
+            "itemId": "visual-its-nice-that-4lfnos",
+            "sourceUrl": "https://www.itsnicethat.com/articles/weekend-type-central-avenue-next-typography-graphic-design-project-031226",
+            "title": "Central Avenue Next 把历史路牌改造成可扩展字体系统",
+            "source": "It's Nice That",
+            "issueId": "2026-12-04"
+          },
+          "related": [
+            {
+              "itemId": "visual-its-nice-that-4lfnos",
+              "sourceUrl": "https://www.itsnicethat.com/articles/weekend-type-central-avenue-next-typography-graphic-design-project-031226",
+              "title": "Central Avenue Next 把历史路牌改造成可扩展字体系统",
+              "source": "It's Nice That"
+            }
+          ],
+          "disposition": "previous"
+        },
+        {
+          "key": "carranca-ode-maltoni-urias-2025",
+          "label": "Ode 与 Maltoni《CARRANCA》摄影系列",
+          "representative": {
+            "itemId": "visual-photovogue-1khvmva",
+            "sourceUrl": "https://www.vogue.com/article/carranca",
+            "title": "以 Afro-surrealism 重组祖先图像与流行音乐",
+            "source": "PhotoVogue",
+            "issueId": "2026-11-20"
+          },
+          "related": [
+            {
+              "itemId": "visual-photovogue-1khvmva",
+              "sourceUrl": "https://www.vogue.com/article/carranca",
+              "title": "以 Afro-surrealism 重组祖先图像与流行音乐",
+              "source": "PhotoVogue"
+            }
+          ],
+          "disposition": "previous"
+        },
+        {
+          "key": "takuya-nakamura-live-performance-film-2026",
+          "label": "Takuya Nakamura 现场表演短片发布",
+          "representative": {
+            "itemId": "visual-nowness-1t208z7",
+            "sourceUrl": "https://www.nowness.com/films/takuya-nakamura-a-live-performance-ryan-ashley-james/",
+            "title": "即兴爵士表演用远近机位和分布式收音塑造房间感",
+            "source": "NOWNESS",
+            "issueId": "2026-12-04"
+          },
+          "related": [
+            {
+              "itemId": "visual-nowness-1t208z7",
+              "sourceUrl": "https://www.nowness.com/films/takuya-nakamura-a-live-performance-ryan-ashley-james/",
+              "title": "即兴爵士表演用远近机位和分布式收音塑造房间感",
+              "source": "NOWNESS"
+            }
+          ],
+          "disposition": "previous"
+        },
+        {
+          "key": "nowness-nidal-organic-architecture-film-2026",
+          "label": "NOWNESS《Nidal》有机建筑短片发布",
+          "representative": {
+            "itemId": "visual-nowness-1ffaktn",
+            "sourceUrl": "https://www.nowness.com/films/nidal-pol-agusti-javier-senosiain-conjunto-satelite-mexico/",
+            "title": "《Nidal》以 16 毫米胶片连接有机建筑与雕塑",
+            "source": "NOWNESS",
+            "issueId": "2026-12-04"
+          },
+          "related": [
+            {
+              "itemId": "visual-nowness-1ffaktn",
+              "sourceUrl": "https://www.nowness.com/films/nidal-pol-agusti-javier-senosiain-conjunto-satelite-mexico/",
+              "title": "《Nidal》以 16 毫米胶片连接有机建筑与雕塑",
+              "source": "NOWNESS"
+            }
+          ],
+          "disposition": "previous"
+        },
+        {
+          "key": "top-ten-designers-in-paris-fashion-film-premiere-2026",
+          "label": "《Top Ten Designers in Paris》伦敦首映",
+          "representative": {
+            "itemId": "visual-nowness-108v9bb",
+            "sourceUrl": "https://www.nowness.com/films/top-ten-designers-in-paris-1980/",
+            "title": "巴黎 1980 时装片：用近距离影像保存身体与空间的共同节奏",
+            "source": "NOWNESS",
+            "issueId": "2026-11-26"
+          },
+          "related": [
+            {
+              "itemId": "visual-nowness-108v9bb",
+              "sourceUrl": "https://www.nowness.com/films/top-ten-designers-in-paris-1980/",
+              "title": "巴黎 1980 时装片：用近距离影像保存身体与空间的共同节奏",
+              "source": "NOWNESS"
+            }
+          ],
+          "disposition": "previous"
+        },
+        {
+          "key": "aputure-wheel-of-lights-ibc-2026",
+          "label": "Aputure IBC 2026《Wheel of Lights》直播灯光案例",
+          "representative": {
+            "itemId": "visual-aputure-1nkrvc3",
+            "sourceUrl": "https://aputure.com/en-US/articles/how-we-built-a-broadcast-studio-the-wheel-of-lights",
+            "title": "《Wheel of Lights》：用灯具本体做成可被触发的节目道具",
+            "source": "Aputure Blog",
+            "issueId": "2026-11-22"
+          },
+          "related": [
+            {
+              "itemId": "visual-aputure-1nkrvc3",
+              "sourceUrl": "https://aputure.com/en-US/articles/how-we-built-a-broadcast-studio-the-wheel-of-lights",
+              "title": "《Wheel of Lights》：用灯具本体做成可被触发的节目道具",
+              "source": "Aputure Blog"
+            }
+          ],
+          "disposition": "previous"
+        },
+        {
+          "key": "aputure.com/en-US/articles/a-guide-to-videography-lighting-with-tom-shaw",
+          "label": "小团队外景布光指南：先拥有能对抗太阳的大灯，再用小灯制造层次",
+          "representative": {
+            "itemId": "visual-aputure-1pbkrp0",
+            "sourceUrl": "https://aputure.com/en-US/articles/a-guide-to-videography-lighting-with-tom-shaw",
+            "title": "小团队外景布光指南：先拥有能对抗太阳的大灯，再用小灯制造层次",
+            "source": "Aputure Blog",
+            "issueId": "2026-07-16"
+          },
+          "related": [
+            {
+              "itemId": "visual-aputure-1pbkrp0",
+              "sourceUrl": "https://aputure.com/en-US/articles/a-guide-to-videography-lighting-with-tom-shaw",
+              "title": "Tom Shaw 以反差、色块和动机光重组受限场地",
+              "source": "Aputure Blog"
+            }
+          ],
+          "disposition": "previous"
+        },
+        {
+          "key": "alexvi-gq-china-cover-lighting",
+          "label": "Alexvi GQ China cover lighting",
+          "representative": {
+            "itemId": "visual-profoto-bfsgzp",
+            "sourceUrl": "https://www.profoto.com/gb/en/still-photography/profoto-stories/alexvi-reveals-how-he-created-a-cover-for-gq-magazine/",
+            "title": "俯拍群像：把摄影师和反光板做成“夹层”",
+            "source": "Profoto Stories",
+            "issueId": "2026-11-06"
+          },
+          "related": [
+            {
+              "itemId": "visual-profoto-bfsgzp",
+              "sourceUrl": "https://www.profoto.com/gb/en/still-photography/profoto-stories/alexvi-reveals-how-he-created-a-cover-for-gq-magazine/",
+              "title": "俯拍群像：把摄影师和反光板做成“夹层”",
+              "source": "Profoto Stories"
+            }
+          ],
+          "disposition": "previous"
+        },
+        {
+          "key": "www.profoto.com/gb/en/still-photography/profoto-stories/share-the-light-spotlight-drew-forsyth-changing-perspectives",
+          "label": "Drew Forsyth 用柔光处理挑战环境中的女性肖像",
+          "representative": {
+            "itemId": "visual-profoto-bp8uzn",
+            "sourceUrl": "https://www.profoto.com/gb/en/still-photography/profoto-stories/share-the-light-spotlight-drew-forsyth-changing-perspectives/",
+            "title": "Drew Forsyth 用柔光处理挑战环境中的女性肖像",
+            "source": "Profoto Stories",
+            "issueId": "2026-07-17"
+          },
+          "related": [
+            {
+              "itemId": "visual-profoto-bp8uzn",
+              "sourceUrl": "https://www.profoto.com/gb/en/still-photography/profoto-stories/share-the-light-spotlight-drew-forsyth-changing-perspectives/",
+              "title": "在车库里用边缘光塑造劳动者肖像",
+              "source": "Profoto Stories"
+            }
+          ],
+          "disposition": "previous"
+        },
+        {
+          "key": "momu-chintz-craftsmanship-controversy-2026",
+          "label": "MoMu的Chintz研究：把馆藏纹样与当代手工制作并置",
+          "representative": {
+            "itemId": "visual-momu-9ejkja",
+            "sourceUrl": "https://www.momu.be/en/exhibitions/chintz-craftsmanship-controversy",
+            "title": "MoMu的Chintz研究：把馆藏纹样与当代手工制作并置",
+            "source": "MoMu Antwerp",
+            "issueId": "2026-10-27"
+          },
+          "related": [
+            {
+              "itemId": "visual-momu-9ejkja",
+              "sourceUrl": "https://www.momu.be/en/exhibitions/chintz-craftsmanship-controversy",
+              "title": "MoMu的Chintz研究：把馆藏纹样与当代手工制作并置",
+              "source": "MoMu Antwerp"
+            }
+          ],
+          "disposition": "previous"
+        },
+        {
+          "key": "francesca-allen-hair-publication-2026",
+          "label": "Francesca Allen《Hair》摄影出版",
+          "representative": {
+            "itemId": "visual-photovogue-1fojfjd",
+            "sourceUrl": "https://www.vogue.com/article/inside-francesca-allens-new-publication-hair",
+            "title": "从酒店房间到测发舞台：Francesca Allen 把长发竞赛编辑成摄影出版",
+            "source": "PhotoVogue",
+            "issueId": "2026-11-06"
+          },
+          "related": [
+            {
+              "itemId": "visual-photovogue-1fojfjd",
+              "sourceUrl": "https://www.vogue.com/article/inside-francesca-allens-new-publication-hair",
+              "title": "从酒店房间到测发舞台：Francesca Allen 把长发竞赛编辑成摄影出版",
+              "source": "PhotoVogue"
+            }
+          ],
+          "disposition": "previous"
+        },
+        {
+          "key": "aputure.com/en-US/articles/why-aputure-chose-to-narrow-the-beam-on-the-storm",
+          "label": "为什么 STORM 主动缩窄光束：亮度、柔光附件与人像肤质之间的取舍",
+          "representative": {
+            "itemId": "visual-aputure-1qqxao4",
+            "sourceUrl": "https://aputure.com/en-US/articles/why-aputure-chose-to-narrow-the-beam-on-the-storm",
+            "title": "为什么 STORM 主动缩窄光束：亮度、柔光附件与人像肤质之间的取舍",
+            "source": "Aputure Blog",
+            "issueId": "2026-07-16"
+          },
+          "related": [
+            {
+              "itemId": "visual-aputure-1qqxao4",
+              "sourceUrl": "https://aputure.com/en-US/articles/why-aputure-chose-to-narrow-the-beam-on-the-storm",
+              "title": "用 57–58° 原生泛光角测试修饰器效率",
+              "source": "Aputure Blog"
+            }
+          ],
+          "disposition": "previous"
+        },
+        {
+          "key": "aputure.com/en-US/articles/whats-new-in-sidus-link-pro-2-2",
+          "label": "Sidus Link Pro 2.2：用灯具布局视图减少现场控制错误",
+          "representative": {
+            "itemId": "visual-aputure-9aw6ku",
+            "sourceUrl": "https://aputure.com/en-US/articles/whats-new-in-sidus-link-pro-2-2",
+            "title": "Sidus Link Pro 2.2：用灯具布局视图减少现场控制错误",
+            "source": "Aputure Blog",
+            "issueId": "2026-07-17"
+          },
+          "related": [
+            {
+              "itemId": "visual-aputure-9aw6ku",
+              "sourceUrl": "https://aputure.com/en-US/articles/whats-new-in-sidus-link-pro-2-2",
+              "title": "把灯位图变成实时控制界面",
+              "source": "Aputure Blog"
+            }
+          ],
+          "disposition": "previous"
+        },
+        {
+          "key": "www.profoto.com/gb/en/still-photography/profoto-stories/tina-eisen-six-setups-creative-portraits",
+          "label": "Tina Eisen 的六组创意肖像布光",
+          "representative": {
+            "itemId": "visual-profoto-g67l",
+            "sourceUrl": "https://www.profoto.com/gb/en/still-photography/profoto-stories/tina-eisen-six-setups-creative-portraits/",
+            "title": "Tina Eisen 的六组创意肖像布光",
+            "source": "Profoto Stories",
+            "issueId": "2026-10-21"
+          },
+          "related": [
+            {
+              "itemId": "visual-profoto-g67l",
+              "sourceUrl": "https://www.profoto.com/gb/en/still-photography/profoto-stories/tina-eisen-six-setups-creative-portraits/",
+              "title": "双灯在阴天与黄昏中重塑人像的层次",
+              "source": "Profoto Stories"
+            }
+          ],
+          "disposition": "previous"
+        },
+        {
+          "key": "aputure.com/en-US/articles/whats-new-in-sidus-link-pro-2-4-2",
+          "label": "Sidus Link Pro 2.4.2 强化像素级灯光工具",
+          "representative": {
+            "itemId": "visual-aputure-1oy0tth",
+            "sourceUrl": "https://aputure.com/en-US/articles/whats-new-in-sidus-link-pro-2-4-2",
+            "title": "Sidus Link Pro 2.4.2 强化像素级灯光工具",
+            "source": "Aputure Blog",
+            "issueId": "2026-10-23"
+          },
+          "related": [
+            {
+              "itemId": "visual-aputure-1oy0tth",
+              "sourceUrl": "https://aputure.com/en-US/articles/whats-new-in-sidus-link-pro-2-4-2",
+              "title": "用像素选择与连续渐变编排多灯色彩",
+              "source": "Aputure Blog"
+            }
+          ],
+          "disposition": "previous"
+        },
+        {
+          "key": "www.momu.be/en/exhibitions/azzedine-alaia",
+          "label": "MoMu 从纸样、剪裁与收藏重访 Azzedine Alaïa",
+          "representative": {
+            "itemId": "visual-momu-4wk4kk",
+            "sourceUrl": "https://www.momu.be/en/exhibitions/azzedine-alaia",
+            "title": "MoMu 从纸样、剪裁与收藏重访 Azzedine Alaïa",
+            "source": "MoMu Antwerp",
+            "issueId": "2026-08-06"
+          },
+          "related": [
+            {
+              "itemId": "visual-momu-4wk4kk",
+              "sourceUrl": "https://www.momu.be/en/exhibitions/azzedine-alaia",
+              "title": "MoMu重访Alaïa收藏：已刊内容，本次未见可核对的新进展",
+              "source": "MoMu Antwerp"
+            }
+          ],
+          "disposition": "previous"
+        },
+        {
+          "key": "aputure.com/en-US/articles/whats-new-in-sidus-link-pro-2-3",
+          "label": "在开拍前完成虚拟布光：Sidus Link Pro 的3D灯光预演工具",
+          "representative": {
+            "itemId": "visual-aputure-9aw6kv",
+            "sourceUrl": "https://aputure.com/en-US/articles/whats-new-in-sidus-link-pro-2-3",
+            "title": "在开拍前完成虚拟布光：Sidus Link Pro 的3D灯光预演工具",
+            "source": "Aputure Blog",
+            "issueId": "2026-07-16"
+          },
+          "related": [
+            {
+              "itemId": "visual-aputure-9aw6kv",
+              "sourceUrl": "https://aputure.com/en-US/articles/whats-new-in-sidus-link-pro-2-3",
+              "title": "把灯光预演接入三维空间规划",
+              "source": "Aputure Blog"
+            }
+          ],
+          "disposition": "previous"
+        },
+        {
+          "key": "runwayml.com/research/introducing-gwm-worlds-2",
+          "label": "Runway GWM Worlds 2：以持续状态与事件提示控制交互影像",
+          "representative": {
+            "itemId": "visual-runway-hrfmq9",
+            "sourceUrl": "https://runwayml.com/research/introducing-gwm-worlds-2",
+            "title": "Runway GWM Worlds 2：以持续状态与事件提示控制交互影像",
+            "source": "Runway Research",
+            "issueId": "2026-10-21"
+          },
+          "related": [
+            {
+              "itemId": "visual-runway-hrfmq9",
+              "sourceUrl": "https://runwayml.com/research/introducing-gwm-worlds-2",
+              "title": "Runway GWM Worlds 2：以持续状态与事件提示控制交互影像",
+              "source": "Runway Research"
+            }
+          ],
+          "disposition": "previous"
+        },
+        {
+          "key": "icp-japanese-women-photographers-happy-here",
+          "label": "日本女性摄影群展：以跨代作品和摄影书扩展历史视野",
+          "representative": {
+            "itemId": "visual-icp-18un0bc",
+            "sourceUrl": "https://www.icp.org/exhibitions/im-so-happy-you-are-here-japanese-women-photographers-1950s-now",
+            "title": "日本女性摄影群展：以跨代作品和摄影书扩展历史视野",
+            "source": "International Center of Photography",
+            "issueId": "2026-10-30"
+          },
+          "related": [
+            {
+              "itemId": "visual-icp-18un0bc",
+              "sourceUrl": "https://www.icp.org/exhibitions/im-so-happy-you-are-here-japanese-women-photographers-1950s-now",
+              "title": "日本女性摄影群展：以跨代作品和摄影书扩展历史视野",
+              "source": "International Center of Photography"
+            }
+          ],
+          "disposition": "previous"
+        },
+        {
+          "key": "icp-laia-abril-institutional-failure",
+          "label": "ICP展览以图像、证词与档案讨论针对女性的暴力",
+          "representative": {
+            "itemId": "visual-icp-w21kp2",
+            "sourceUrl": "https://www.icp.org/exhibitions/laia-abril-rape-and-institutional-failure",
+            "title": "ICP展览以图像、证词与档案讨论针对女性的暴力",
+            "source": "International Center of Photography",
+            "issueId": "2026-10-30"
+          },
+          "related": [
+            {
+              "itemId": "visual-icp-w21kp2",
+              "sourceUrl": "https://www.icp.org/exhibitions/laia-abril-rape-and-institutional-failure",
+              "title": "ICP展览以图像、证词与档案讨论针对女性的暴力",
+              "source": "International Center of Photography"
+            }
+          ],
+          "disposition": "previous"
+        },
+        {
+          "key": "icp-melissa-ann-pinney-schools-incubator",
+          "label": "ICP的长期校园肖像：Melissa Ann Pinney与成长中的学生",
+          "representative": {
+            "itemId": "visual-icp-16hyhui",
+            "sourceUrl": "https://www.icp.org/exhibitions/icp-incubator-space-melissa-ann-pinney-what%E2%80%99s-ms-pinney-doing-here",
+            "title": "ICP的长期校园肖像：Melissa Ann Pinney与成长中的学生",
+            "source": "International Center of Photography",
+            "issueId": "2026-10-27"
+          },
+          "related": [
+            {
+              "itemId": "visual-icp-16hyhui",
+              "sourceUrl": "https://www.icp.org/exhibitions/icp-incubator-space-melissa-ann-pinney-what%E2%80%99s-ms-pinney-doing-here",
+              "title": "ICP的长期校园肖像：Melissa Ann Pinney与成长中的学生",
+              "source": "International Center of Photography"
+            }
+          ],
+          "disposition": "previous"
+        },
+        {
+          "key": "www.mplus.org.hk/en/magazine/introducing-pioneering-visions",
+          "label": "M+ Pioneering Visions：连接展览、影像与研究的跨媒介计划",
+          "representative": {
+            "itemId": "visual-mplus-187hfwh",
+            "sourceUrl": "https://www.mplus.org.hk/en/magazine/introducing-pioneering-visions",
+            "title": "M+ Pioneering Visions：连接展览、影像与研究的跨媒介计划",
+            "source": "M+",
+            "issueId": "2026-10-21"
+          },
+          "related": [
+            {
+              "itemId": "visual-mplus-187hfwh",
+              "sourceUrl": "https://www.mplus.org.hk/en/magazine/introducing-pioneering-visions",
+              "title": "M+ Pioneering Visions：连接展览、影像与研究的跨媒介计划",
+              "source": "M+"
+            }
+          ],
+          "disposition": "previous"
+        }
+      ]
+    },
+    {
+      "featuredStoryIds": [
         "visual-dazed-d1695a",
         "visual-its-nice-that-4lfnos",
         "visual-wallpaper-ic9271",
