@@ -23532,9 +23532,334 @@
           "label": "Blair Bunting Profoto Pro-B3 Arizona shoot"
         }
       }
+    },
+    {
+      "analyzedAt": "2026-12-18T01:23:30.000Z",
+      "chineseSummary": "摄影师 Rachele Daminelli 记录安第斯女性从土地采集植物、矿物和羊毛，并将其转化为衣物与地毯的过程。她进入天然染色工作坊，跟随洗纱、纺纱、染色及纹样释义的完整链路。这个案例的价值在于：材质不只是画面表皮，取材与制作步骤本身可以成为影像叙事的结构。",
+      "chineseTitle": "安第斯织造：让取材、染色与纹样共用一条叙事线",
+      "contentHash": "sha1:e2dd00d8092f5f972a09f294ef33672c9a7eaafe",
+      "itemId": "visual-photovogue-kgw0en",
+      "model": "codex-agent",
+      "primaryTopic": "photography",
+      "promptVersion": "visual-daily-v1",
+      "score": 86,
+      "scoreBreakdown": {
+        "informationSpecificity": 14,
+        "novelty": 16,
+        "professionalRelevance": 18,
+        "sourceQuality": 8,
+        "timeliness": 3,
+        "visualInspiration": 27
+      },
+      "selectionRationale": "正文具体记录了自然材料、天然染色和洗纱至染色的工艺链，也说明纹样的文化含义；适合作为把材料过程转译为摄影叙事的可靠参考。",
+      "status": "success",
+      "trendKeywords": [
+        "天然染色",
+        "纺织叙事",
+        "材料溯源",
+        "工艺摄影"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.vogue.com/article/cosmovision-andina-by-rachele-daminelli",
+        "snapshotHash": "c9d0194c765a4ece239f27d95a09c919433bdfb713de33d2c688b314eee9331c",
+        "facts": [
+          {
+            "statement": "当地女性从土地中采集植物、矿物和羊毛，再制作衣物与地毯。",
+            "quote": "gather plants, minerals and wool"
+          },
+          {
+            "statement": "摄影师参与了使用本地植物与材料的天然染色工作坊。",
+            "quote": "natural dye workshop using local plants"
+          },
+          {
+            "statement": "她跟随记录了洗纱、纺纱和染色的完整过程。",
+            "quote": "washing the yarn, spinning it and dyeing it"
+          }
+        ],
+        "visualMethod": "编辑分析：将采集、处理、染色和成品并列为连续镜头，使土地、材料与纹样互相解释，而非只把织物当作静态道具。",
+        "application": "可围绕一种本地材料拍摄四组画面：原料环境、手部处理、颜色变化与成品细节；用相近机位和色温把过程编成一条可读链路。",
+        "visualTags": [
+          "材质",
+          "工艺",
+          "叙事",
+          "色彩"
+        ],
+        "limitation": "报道以摄影项目和社区访问为主，未提供所有天然染料的配方或完整制作参数。",
+        "assessment": {
+          "contentKind": "artwork",
+          "methodEvidence": "specific",
+          "rationale": "正文直接说明原料来源、天然染色活动及洗纱、纺纱、染色的具体步骤。"
+        },
+        "event": {
+          "key": "rachele-daminelli-cosmovision-andina-2026",
+          "label": "Rachele Daminelli Cosmovision Andina"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2026-12-18T01:23:30.000Z",
+      "chineseSummary": "Burberry 在上海西岸穹顶艺术中心将 170 年档案展置入剧场结构：入口以木质立面和乡村街景建立前奏，内部再依导演室、侧台、天幕、道具间、乐池与舞台组织藏品。服装、工厂工艺、品牌符号与表演造型因此不再按年代陈列，而被编排为一段可行走的舞台叙事。",
+      "chineseTitle": "Burberry 上海展：用戏剧后台重组品牌档案",
+      "contentHash": "sha1:627a799b4176656c1d7595e293c75f4709e8375a",
+      "itemId": "visual-wallpaper-7l88ng",
+      "model": "codex-agent",
+      "primaryTopic": "exhibition",
+      "promptVersion": "visual-daily-v1",
+      "score": 94,
+      "scoreBreakdown": {
+        "informationSpecificity": 15,
+        "novelty": 18,
+        "professionalRelevance": 19,
+        "sourceQuality": 8,
+        "timeliness": 5,
+        "visualInspiration": 29
+      },
+      "selectionRationale": "正文明确交代入口场景、剧场分区、档案类型与终场装置，展示了如何以单一空间隐喻统筹遗产、产品和现场体验。",
+      "status": "success",
+      "trendKeywords": [
+        "品牌档案",
+        "沉浸展陈",
+        "剧场空间",
+        "空间叙事"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.wallpaper.com/fashion-beauty/fashion-beauty-events/burberry-ever-forward-the-archive-on-stage-exhibition-shanghai",
+        "snapshotHash": "f98720c30e2d0e80783029633227ca696932159001b5e35aef883e6b77107d95",
+        "facts": [
+          {
+            "statement": "展览以木质立面唤起伦敦环球剧场，并设置英式街景式入口。",
+            "quote": "a wooden façade designed to evoke the Globe Theatre"
+          },
+          {
+            "statement": "内部每个房间都以剧场元素为关联，包括侧台、乐池和舞台。",
+            "quote": "Every room is connected to the theatre"
+          },
+          {
+            "statement": "终场用分层圆形剧场陈列造型，并以弧形屏幕呈现风雪与雨景。",
+            "quote": "on a dramatic tiered amphitheatre"
+          }
+        ],
+        "visualMethod": "编辑分析：先用入口的外立面完成世界观切换，再把档案按剧场职能分配为后台、天幕、道具和演出高潮，使动线同时承担信息层级与情绪节奏。",
+        "application": "做小型展陈时，可先选一个易辨识的表演空间隐喻，再把资料分为前奏、制作过程、物件库和高潮四段；每段只保留一种主材质或主光型。",
+        "visualTags": [
+          "空间",
+          "叙事",
+          "构图",
+          "材质"
+        ],
+        "limitation": "报道提供策展概念与主要区域描述，未公开完整平面图、灯光图或所有档案清单。",
+        "assessment": {
+          "contentKind": "artwork",
+          "methodEvidence": "specific",
+          "rationale": "原文具体说明了入口场景、剧场分区及终场的阶梯式陈列和动态屏幕。"
+        },
+        "event": {
+          "key": "burberry-ever-forward-shanghai-2026",
+          "label": "Burberry Ever Forward: The Archive on Stage"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2026-12-18T01:23:30.000Z",
+      "chineseSummary": "Pierre Yovanovitch 为巴塞尔剧院《露琪亚·迪·拉默莫尔》设计的舞台，以巨型鸽舍回应女主角对自由与束缚的冲突。雾、人工月光与鸟舍共同建立梦境般的第一幕；到第三幕，干净的鸽舍被替换为荒凉景观，让空间随人物心理一同失序。",
+      "chineseTitle": "鸟舍舞台：用“庇护”反转为“囚禁”",
+      "contentHash": "sha1:985be063f47f27f0f6e3ade438df881ac32a6f7e",
+      "itemId": "visual-wallpaper-1yblur0",
+      "model": "codex-agent",
+      "primaryTopic": "exhibition",
+      "promptVersion": "visual-daily-v1",
+      "score": 90,
+      "scoreBreakdown": {
+        "informationSpecificity": 14,
+        "novelty": 17,
+        "professionalRelevance": 18,
+        "sourceQuality": 8,
+        "timeliness": 5,
+        "visualInspiration": 28
+      },
+      "selectionRationale": "原文直接说明了鸽舍隐喻、人工月光、雾和第三幕的场景替换，提供了用空间状态承接人物弧线的具体舞台方法。",
+      "status": "success",
+      "trendKeywords": [
+        "舞台设计",
+        "空间隐喻",
+        "人工月光",
+        "叙事转场"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.wallpaper.com/design-interiors/pierre-yovanovitch-lucia-di-lammermoor-theater-basel-2027",
+        "snapshotHash": "48f2884c5484360def4933f86d068fe2369df393a6100a8df82ff220c604007b",
+        "facts": [
+          {
+            "statement": "舞台在雾和人工月光下呈现一座鸽舍结构。",
+            "quote": "spotlighted under an artificial moonlight glow"
+          },
+          {
+            "statement": "设计师以大型鸽舍象征囚禁与对自由的渴望。",
+            "quote": "a metaphor for confinement and longing for freedom"
+          },
+          {
+            "statement": "第三幕将原本整洁的鸽舍替换为荒凉景观。",
+            "quote": "replaces the pristine dovecote with a desolate landscape"
+          }
+        ],
+        "visualMethod": "编辑分析：以单一建筑隐喻承载角色关系，再让同一符号从完整、可居的形态变为荒凉残景，令叙事转折在空间中可见。",
+        "application": "可为短片或橱窗先选一个同时具有保护与限制意味的结构，再为后段准备其破损、抽空或失色版本；用低位侧光把两种状态连接起来。",
+        "visualTags": [
+          "空间",
+          "叙事",
+          "布光",
+          "构图"
+        ],
+        "limitation": "报道为舞台概念介绍，未给出装置尺寸、换景机械或灯光技术参数。",
+        "assessment": {
+          "contentKind": "production_case",
+          "methodEvidence": "specific",
+          "rationale": "正文明确说明了鸟舍隐喻、人工月光及第三幕的换景策略。"
+        },
+        "event": {
+          "key": "pierre-yovanovitch-lucia-di-lammermoor-basel-2027",
+          "label": "Pierre Yovanovitch Lucia di Lammermoor Basel"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2026-12-18T01:23:30.000Z",
+      "chineseSummary": "空间计算应用 Museas 在 Vision Pro 中放入约 200 幅绘画和 40 多件可旋转的三维文物，并以多语音频导览支持近距离观看。它将部分绘画发展为可步入的沉浸画布，又为作品配置可昼夜切换的虚拟展厅。这个项目提供了一种思路：数字展览不必复制白盒子，而可把观看距离、触摸许可和环境氛围变成内容的一部分。",
+      "chineseTitle": "Museas：把“可接近”设计为可触摸、可进入的看展界面",
+      "contentHash": "sha1:70dc7ff4b4834b4c76f084bacd2131c2250e663d",
+      "itemId": "visual-dazed-19rqg9e",
+      "model": "codex-agent",
+      "primaryTopic": "tool",
+      "promptVersion": "visual-daily-v1",
+      "score": 86,
+      "scoreBreakdown": {
+        "informationSpecificity": 14,
+        "novelty": 18,
+        "professionalRelevance": 17,
+        "sourceQuality": 7,
+        "timeliness": 3,
+        "visualInspiration": 27
+      },
+      "selectionRationale": "正文清楚描述了三维文物交互、沉浸画布与可切换环境，并说明筛选适合立体化作品的方式，属于有具体体验设计方法的文化工具案例。",
+      "status": "success",
+      "trendKeywords": [
+        "空间计算",
+        "虚拟展览",
+        "沉浸画布",
+        "数字策展"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.dazeddigital.com/art-photography/article/71543/1/inside-museas-the-one-man-museum-apple-just-named-its-app-of-the-year?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=inside-museas-the-one-man-virtual-art-museum",
+        "snapshotHash": "a0e0f476c58cc1800ff87aaf7354dfe2aaa9b04d9b8210f0e88d0acb8be14c41",
+        "facts": [
+          {
+            "statement": "应用收录约 200 幅绘画和超过 40 件可拿起查看的三维文物。",
+            "quote": "roughly 200 paintings and more than 40 artifacts"
+          },
+          {
+            "statement": "部分作品可通过“沉浸画布”进入画面内部观看。",
+            "quote": "plunges you inside the world of a painting"
+          },
+          {
+            "statement": "系统提供七种可切换昼夜的沉浸式展厅场景。",
+            "quote": "Seven immersive scenes serve as Museas gallery walls"
+          }
+        ],
+        "visualMethod": "编辑分析：将同一件作品拆为近看、可操作的物件层与可进入的环境层，再以昼夜变化调整背景氛围，使界面从展示容器变成观看方法。",
+        "application": "制作数字展览原型时，可先为少量作品各定义一个动作和一个环境变量，例如旋转文物、走入画面或切换昼夜；不要为每件作品强行加入同一种沉浸效果。",
+        "visualTags": [
+          "空间",
+          "动态影像",
+          "叙事",
+          "构图"
+        ],
+        "limitation": "报道以产品访谈为主，未披露三维资产制作流程、授权范围或不同设备上的完整体验表现。",
+        "assessment": {
+          "contentKind": "production_case",
+          "methodEvidence": "specific",
+          "rationale": "正文具体描述了三维文物交互、沉浸画布和七种可变展厅环境。"
+        },
+        "event": {
+          "key": "museas-spatial-art-museum-2026",
+          "label": "Museas spatial art museum"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2026-12-18T01:23:30.000Z",
+      "chineseSummary": "服装设计师 Jacqueline West 为《沙丘：第三部》延续“现代＋中世纪”的世界观，但随着叙事转暗再走向救赎，将视觉参照由中世纪推向文艺复兴，并并置宗教图像、部族服饰和 Balenciaga 式立体轮廓。新版蒸馏服则从外露管线和多层结构转向贴体的成型亚克力部件，令功能设定与角色身体语言同时更新。",
+      "chineseTitle": "《沙丘3》造型：把未来衣装的时间轴向过去打开",
+      "contentHash": "sha1:660f69a4b265277182f12275e985e9d5943ec8ba",
+      "itemId": "visual-vogue-japan-11hxd9j",
+      "model": "codex-agent",
+      "primaryTopic": "styling",
+      "promptVersion": "visual-daily-v1",
+      "score": 92,
+      "scoreBreakdown": {
+        "informationSpecificity": 15,
+        "novelty": 17,
+        "professionalRelevance": 19,
+        "sourceQuality": 8,
+        "timeliness": 5,
+        "visualInspiration": 28
+      },
+      "selectionRationale": "采访提供了清楚的世界观规则、叙事阶段对应的时代转向，以及新版蒸馏服从结构到材料的具体变化，具备影视、造型与概念设计参考价值。",
+      "status": "success",
+      "trendKeywords": [
+        "影视造型",
+        "世界观设计",
+        "未来服装",
+        "轮廓叙事"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.vogue.co.jp/article/dune-part-three-costumes-jacqueline-west-interview",
+        "snapshotHash": "90aa0ce35f22afeb5c7cabaafd0015f80c7a4555d46a358eae4d0afe65676b4e",
+        "facts": [
+          {
+            "statement": "设计师以“现代”与“中世纪”的结合建立系列视觉世界。",
+            "quote": "「モダン」と「メディーバル(中世の)」を掛け合わせた"
+          },
+          {
+            "statement": "第三部因叙事变化，将服装参照从中世纪欧洲转向文艺复兴。",
+            "quote": "中世ヨーロッパからルネサンス的なものへと切り替える必要"
+          },
+          {
+            "statement": "新版蒸馏服采用贴合身体的成型亚克力部件。",
+            "quote": "成形したアクリルパーツが体にぴったりと沿うデザイン"
+          }
+        ],
+        "visualMethod": "编辑分析：先为整套世界观设定跨时代的基础语法，再随人物和剧情阶段改变历史参照与轮廓；功能服装的结构更新应同时推动身体姿态和角色阅读。",
+        "application": "为叙事造型项目建立两列参考：一列是不可变的世界规则，另一列是角色阶段的时代、材质和贴体程度；每次角色转折只调整后一列中的两项。",
+        "visualTags": [
+          "材质",
+          "构图",
+          "叙事",
+          "工艺"
+        ],
+        "limitation": "文章为上映前的服装设计访谈，未包含全部角色的最终成衣细节和完整制作工艺。",
+        "assessment": {
+          "contentKind": "production_case",
+          "methodEvidence": "specific",
+          "rationale": "正文直接描述了时间参照转换与新版蒸馏服的结构材料变化。"
+        },
+        "event": {
+          "key": "dune-part-three-costume-design-2026",
+          "label": "Dune Part Three costume design"
+        }
+      }
     }
   ],
   "failures": [],
-  "generatedAt": "2026-12-16T01:25:30.000Z",
+  "generatedAt": "2026-12-18T01:23:30.000Z",
   "promptVersion": "visual-daily-v1"
 }
