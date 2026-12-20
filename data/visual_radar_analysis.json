@@ -23857,9 +23857,302 @@
           "label": "Dune Part Three costume design"
         }
       }
+    },
+    {
+      "analyzedAt": "2026-12-20T01:21:00.000Z",
+      "chineseSummary": "Perez 以自身经验建立跨性别拉丁裔社群档案，把亲密关系与被摄者的安全感置于镜头叙事的中心。",
+      "chineseTitle": "Vilerx Perez：从共同信任出发的跨性别拉丁裔影像档案",
+      "contentHash": "sha1:7ead24c839ae158dcefbd63f8c436c9f815d0208",
+      "itemId": "visual-photovogue-18dv49c",
+      "model": "codex-agent",
+      "primaryTopic": "photography",
+      "promptVersion": "visual-daily-v1",
+      "score": 81,
+      "scoreBreakdown": {
+        "informationSpecificity": 13,
+        "novelty": 16,
+        "professionalRelevance": 17,
+        "sourceQuality": 9,
+        "timeliness": 3,
+        "visualInspiration": 23
+      },
+      "selectionRationale": "正文说明了摄影关系、取景关注点及档案的社群立场，可作为伦理肖像与长期叙事的具体参考。",
+      "status": "success",
+      "trendKeywords": [
+        "社群档案",
+        "伦理肖像",
+        "亲密叙事"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.vogue.com/article/reclamation-by-vilerx-perez",
+        "snapshotHash": "cca4602ade33219564570ebd57728629ab4448b4d4c040714e1d6cc0881b3866",
+        "facts": [
+          {
+            "statement": "Perez 说明其拍摄建立在共同信任而非旁观之上。",
+            "quote": "I photograph from a place of shared trust, not observation."
+          },
+          {
+            "statement": "她关注手、门槛和让人物感到安全的关系瞬间。",
+            "quote": "a hand, a threshold, two people who feel safe with each other"
+          }
+        ],
+        "visualMethod": "以共同身份和先建立信任的拍摄关系，转向安静、未设防的局部动作与空间门槛，形成由人物主导的肖像叙事。",
+        "application": "可先与被摄者共同确定叙事边界，再用手部、门口和相互靠近的细节取代说明性全景；这是编辑建议。",
+        "visualTags": [
+          "构图",
+          "叙事"
+        ],
+        "limitation": "正文阐述创作立场与取景关注点，未披露完整拍摄流程、灯光或后期参数。",
+        "assessment": {
+          "contentKind": "artwork",
+          "methodEvidence": "specific",
+          "rationale": "正文直接说明拍摄关系及反复出现的取景对象，具备可辨认的叙事方法。"
+        },
+        "event": {
+          "key": "vilerx-perez-reclamation-2026",
+          "label": "Vilerx Perez《Reclamation》影像档案"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2026-12-20T01:21:00.000Z",
+      "chineseSummary": "Uniform Object 的纽约空间以多层威尼斯灰泥和深灰蓝色谱系，把珠宝陈列从冷峻外观转为安静、可驻留的体验。",
+      "chineseTitle": "Uniform Object：以六层威尼斯灰泥塑造可停留的深色空间",
+      "contentHash": "sha1:d608ee8e3ab3f225c6cab497509c23a9a94e2f3c",
+      "itemId": "visual-interview-magazine-s41smv",
+      "model": "codex-agent",
+      "primaryTopic": "styling",
+      "promptVersion": "visual-daily-v1",
+      "score": 85,
+      "scoreBreakdown": {
+        "informationSpecificity": 14,
+        "novelty": 17,
+        "professionalRelevance": 18,
+        "sourceQuality": 9,
+        "timeliness": 3,
+        "visualInspiration": 24
+      },
+      "selectionRationale": "文章提供材料层数、色彩在不同空间中的变化及氛围目标，能转化为零售、展陈与造型背景的空间方法。",
+      "status": "success",
+      "trendKeywords": [
+        "威尼斯灰泥",
+        "深色空间",
+        "珠宝展陈"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.interviewmagazine.com/art/david-farrugia-eginald-sylvester-ii-brutalism",
+        "snapshotHash": "30522599c514e94a0234a83c6bd3cda7c9300e2e949b60b3a9f8626e782d4f82",
+        "facts": [
+          {
+            "statement": "空间的威尼斯灰泥经过六层处理后显现出不同颜色。",
+            "quote": "after six layers, it becomes this different color"
+          },
+          {
+            "statement": "同一材料在后室与画廊因邻接色而呈现绿或深蓝。",
+            "quote": "In the back room it almost looks green."
+          }
+        ],
+        "visualMethod": "以多层威尼斯灰泥建立近黑色底面，再利用相邻色和不同房间改变深色的读法，使粗粝外观与静谧停留感并存。",
+        "application": "可为小型陈列先做多层低饱和试样，并在各区用邻接材质校准综合色相；这是编辑建议。",
+        "visualTags": [
+          "材质",
+          "色彩",
+          "空间"
+        ],
+        "limitation": "文章未给出灰泥配方、施工团队、照明参数或完整空间平面。",
+        "assessment": {
+          "contentKind": "production_case",
+          "methodEvidence": "specific",
+          "rationale": "正文提供明确的材料层数、色彩变化条件和空间体验目标。"
+        },
+        "event": {
+          "key": "uniform-object-79-grand-2026",
+          "label": "Uniform Object 79 Grand 纽约空间"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2026-12-20T01:21:00.000Z",
+      "chineseSummary": "森星从南极之旅开始摄影，在首次个展中以 43mm 固定镜头、关闭背屏和身体移动，把观察转为对光、色彩与记忆的缓慢选择。",
+      "chineseTitle": "森星《秘色》：用固定焦段与关屏取景练习观看",
+      "contentHash": "sha1:633711fc1123b0edb4e5649defe3ce01295a142f",
+      "itemId": "visual-vogue-japan-bgzd36",
+      "model": "codex-agent",
+      "primaryTopic": "photography",
+      "promptVersion": "visual-daily-v1",
+      "score": 86,
+      "scoreBreakdown": {
+        "informationSpecificity": 14,
+        "novelty": 16,
+        "professionalRelevance": 18,
+        "sourceQuality": 9,
+        "timeliness": 5,
+        "visualInspiration": 24
+      },
+      "selectionRationale": "采访明确给出焦段、不可换镜头、移动身体和关闭背屏的限制设置，适合转化为观察训练与旅行影像的工作法。",
+      "status": "success",
+      "trendKeywords": [
+        "固定焦段",
+        "取景器摄影",
+        "旅行影像"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.vogue.co.jp/article/hikari-mori-first-photo-exhibition-hisoku",
+        "snapshotHash": "de02dfbdc103dc8b52b34d5a1b1ba9e32929a77c2dd6d82006d9e23c78843484",
+        "facts": [
+          {
+            "statement": "她选择 43mm 是因为接近自己的观看感受。",
+            "quote": "43mmという焦点距離が好きだったのは、自分の目で見ている景色に近かったから。"
+          },
+          {
+            "statement": "她关闭背面显示器，只通过取景器拍摄。",
+            "quote": "背面のモニターはオフにして、ファインダーだけを覗くようにしているんですよ。"
+          }
+        ],
+        "visualMethod": "用固定 43mm 焦段和关闭背屏的限制，把构图判断留在取景器与身体移动的当下，再从已拍影像中回看并选择叙事。",
+        "application": "可在一次拍摄中固定单一焦段并关闭回放，以走近或退后来完成构图，拍摄后再独立进行编辑选择；这是编辑建议。",
+        "visualTags": [
+          "构图",
+          "叙事",
+          "色彩"
+        ],
+        "limitation": "这是创作者对个人练习的访谈，未展示整套展览的编辑顺序或技术曝光数据。",
+        "assessment": {
+          "contentKind": "artwork",
+          "methodEvidence": "specific",
+          "rationale": "原文明确描述镜头选择、关闭背屏与身体移动带来的拍摄限制。"
+        },
+        "event": {
+          "key": "hikari-mori-hisoku-2026",
+          "label": "森星《秘色：The Silence of Light》摄影展"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2026-12-20T01:21:00.000Z",
+      "chineseSummary": "Akkersdijk 从三维针织出发，把纺织品视为设计起点，并通过数字化定制与按需生产推动材料、产品与供应链的联动。",
+      "chineseTitle": "Borre Akkersdijk：把纹理、结构与功能织进材料本身",
+      "contentHash": "sha1:cdd0c1c7a1225b6287d84965fe82cfebd0019f8d",
+      "itemId": "visual-wallpaper-vu37dj",
+      "model": "codex-agent",
+      "primaryTopic": "fashion_culture",
+      "promptVersion": "visual-daily-v1",
+      "score": 86,
+      "scoreBreakdown": {
+        "informationSpecificity": 14,
+        "novelty": 17,
+        "professionalRelevance": 18,
+        "sourceQuality": 9,
+        "timeliness": 5,
+        "visualInspiration": 23
+      },
+      "selectionRationale": "文章清楚交代三维针织、材料内建功能、数字定制与按需生产的关联，对服装、软装和跨材质原型都有参考价值。",
+      "status": "success",
+      "trendKeywords": [
+        "三维针织",
+        "材料即设计",
+        "按需生产"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.wallpaper.com/design-interiors/borre-akkersdijk-profile",
+        "snapshotHash": "da3c10d79f4fcd4120e9e9ca33ddb816f458f50d798e7b56ba325f8b0861af54",
+        "facts": [
+          {
+            "statement": "他曾实验三维针织面料。",
+            "quote": "three-dimensional knitted fabrics"
+          },
+          {
+            "statement": "其方法把纹理、结构与功能直接构建进材料。",
+            "quote": "texture, structure and function could be built directly into a material"
+          }
+        ],
+        "visualMethod": "从纤维和针织结构出发，把表面触感、三维结构和功能同时作为材料设计变量，而非在成品上附加装饰。",
+        "application": "可在服装或空间软装原型阶段先定义触感、结构和功能三项约束，再选择织法或材料组合；这是编辑建议。",
+        "visualTags": [
+          "材质",
+          "工艺"
+        ],
+        "limitation": "报道为人物与企业实践介绍，未提供可复刻的机台参数、纱线规格或数字工具细节。",
+        "assessment": {
+          "contentKind": "vendor_case",
+          "methodEvidence": "specific",
+          "rationale": "正文具体说明三维针织、材料内建结构功能及定制生产方法，但包含企业案例范围。"
+        },
+        "event": {
+          "key": "borre-akkersdijk-textile-practice-2026",
+          "label": "Borre Akkersdijk 纺织材料实践"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2026-12-20T01:21:00.000Z",
+      "chineseSummary": "化妆师 Jeff Goodwin 回顾《蓝丝绒》的幕后影像：用跨年代美术逻辑、反复测试和三种蓝色混调，让角色妆发服务于人物而非单纯美化。",
+      "chineseTitle": "《蓝丝绒》幕后宝丽来：用混合年代与定制色妆塑造悬置感",
+      "contentHash": "sha1:c3d808596ec2b95090cd75cfb1e3c872e2162621",
+      "itemId": "visual-another-magazine-bepjn",
+      "model": "codex-agent",
+      "primaryTopic": "styling",
+      "promptVersion": "visual-daily-v1",
+      "score": 87,
+      "scoreBreakdown": {
+        "informationSpecificity": 15,
+        "novelty": 18,
+        "professionalRelevance": 18,
+        "sourceQuality": 10,
+        "timeliness": 3,
+        "visualInspiration": 23
+      },
+      "selectionRationale": "口述材料包含跨年代造型策略、角色测试和具体混色方法，适合影视造型与编辑拍摄参考。",
+      "status": "success",
+      "trendKeywords": [
+        "影视造型",
+        "年代混搭",
+        "色妆设计"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.anothermag.com/design-living/17690/david-lynch-blue-velvet-unseen-behind-the-scenes-photos-make-up-jeff-goodwin",
+        "snapshotHash": "5481620333fedccfa48e916d93e8a5cb38a58ce611368f2a2dc89ae563fe18eb",
+        "facts": [
+          {
+            "statement": "团队为 Laura Dern 做了比其他人更多的妆容测试。",
+            "quote": "We did more tests with Laura than anybody else"
+          },
+          {
+            "statement": "Dorothy 的强烈蓝色眼影由三种蓝色混合而成。",
+            "quote": "mix three different blues"
+          }
+        ],
+        "visualMethod": "把 1950 至 1980 年代的妆发、服装与布景并置，再以反复角色测试和三色混调，让人物造型成为不稳定时代感的一部分。",
+        "application": "可先按角色而非单张照片建立年代元素矩阵，再为关键色做小样混调与镜头测试；这是编辑建议。",
+        "visualTags": [
+          "色彩",
+          "叙事",
+          "工艺"
+        ],
+        "limitation": "文章是对历史电影制作的回顾，未提供完整配方、灯光条件或当时所有镜头的连续性资料。",
+        "assessment": {
+          "contentKind": "production_case",
+          "methodEvidence": "specific",
+          "rationale": "口述资料给出角色测试、跨年代美术策略和具体三色混调方法。"
+        },
+        "event": {
+          "key": "blue-velvet-polaroids-makeup-2026",
+          "label": "《蓝丝绒》幕后宝丽来与角色造型回顾"
+        }
+      }
     }
   ],
   "failures": [],
-  "generatedAt": "2026-12-18T01:23:30.000Z",
+  "generatedAt": "2026-12-20T01:21:00.000Z",
   "promptVersion": "visual-daily-v1"
 }
