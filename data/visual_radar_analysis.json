@@ -24150,9 +24150,304 @@
           "label": "《蓝丝绒》幕后宝丽来与角色造型回顾"
         }
       }
+    },
+    {
+      "analyzedAt": "2026-12-22T01:23:00.000Z",
+      "chineseSummary": "Dazed 观察到，品牌正把手绘、逐格动画与幕后制作重新置于前台；它们既传递工艺价值，也暴露出前台“反 AI”与后台提效之间的张力。",
+      "chineseTitle": "反 AI 时代的“可见劳动”：工艺如何成为视觉信号",
+      "contentHash": "sha1:883bef0c889de6f4aa88cb6aef0352f917071900",
+      "itemId": "visual-dazed-1epsjqm",
+      "model": "codex-agent",
+      "primaryTopic": "fashion_culture",
+      "promptVersion": "visual-daily-v1",
+      "score": 86,
+      "scoreBreakdown": {
+        "informationSpecificity": 13,
+        "novelty": 17,
+        "professionalRelevance": 18,
+        "sourceQuality": 8,
+        "timeliness": 5,
+        "visualInspiration": 25
+      },
+      "selectionRationale": "文章为趋势观察而非单一制作案例，但以手绘、逐格动画及创作者劳动处境提供了可讨论的具体背景。",
+      "status": "success",
+      "trendKeywords": [
+        "可见劳动",
+        "手工叙事",
+        "反AI美学"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.dazeddigital.com/fashion/article/71571/1/has-effort-signalling-become-the-new-clout-chasing-craft-marketing-ai?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=effort-signalling-in-the-age-of-ai-craft-is-the-new-clout",
+        "snapshotHash": "eacc697c222d614b5581ceb25fb69b31adb3235b33d565968650b42543ad49fa",
+        "facts": [
+          {
+            "statement": "Loewe 委托插画师 Joanna Blémont 制作品牌 180 周年动画。",
+            "quote": "an animated film marking the brand’s 180th anniversary"
+          },
+          {
+            "statement": "Chloé 的 TikTok 广告采用逐格动画制作。",
+            "quote": "made using stop-motion animation"
+          }
+        ],
+        "visualMethod": "把手绘笔触、逐格动画和创作过程置于成片叙事中，使制作痕迹本身成为品牌影像的阅读线索。",
+        "application": "可在短片或社媒拍摄中保留草图、材质测试和逐帧制作片段，作为成片节奏的一部分；这是编辑建议。",
+        "visualTags": [
+          "动态影像",
+          "工艺",
+          "叙事"
+        ],
+        "limitation": "文章是趋势评论，未提供任一项目的完整制作预算、镜头表或 AI 使用范围。",
+        "assessment": {
+          "contentKind": "trend_roundup",
+          "methodEvidence": "general",
+          "rationale": "原文以多个品牌例子说明趋势，但没有完整拆解单个项目的制作流程。"
+        },
+        "event": {
+          "key": "effort-signalling-craft-ai-2026",
+          "label": "AI 语境下的可见工艺趋势"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2026-12-22T01:23:00.000Z",
+      "chineseSummary": "Wallpaper* 汇集 2026 年的家具实验：从可展开成客房的木箱，到为吸音重绘的日式茶室，再到以减少边角料为目标的椅子原型。",
+      "chineseTitle": "2026 家具回顾：把经典类型压缩、展开或重编",
+      "contentHash": "sha1:414b5964e1cca7920cc69df1eac1880aa261bea7",
+      "itemId": "visual-wallpaper-1kiywc",
+      "model": "codex-agent",
+      "primaryTopic": "styling",
+      "promptVersion": "visual-daily-v1",
+      "score": 85,
+      "scoreBreakdown": {
+        "informationSpecificity": 14,
+        "novelty": 16,
+        "professionalRelevance": 17,
+        "sourceQuality": 9,
+        "timeliness": 5,
+        "visualInspiration": 24
+      },
+      "selectionRationale": "年度汇总包含明确材料和空间策略，可用于检索参考，但不是单一项目的深入制作报道。",
+      "status": "success",
+      "trendKeywords": [
+        "可变家具",
+        "材料效率",
+        "听觉空间"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.wallpaper.com/design-interiors/furniture/best-furniture-of-2026",
+        "snapshotHash": "ae026dd3729a4b7fa9d15c36bfc778d46a8f89710aeaa134d58c65892f76bb19",
+        "facts": [
+          {
+            "statement": "Bienvenue 木箱可展开为带床、被褥、枕头和隐私屏的客房。",
+            "quote": "unfolds into a ‘guest room’"
+          },
+          {
+            "statement": "Max Lamb 的椅子原型以尽量减少车间边角料为目标。",
+            "quote": "as little waste as possible"
+          }
+        ],
+        "visualMethod": "用折叠、抽拉与材料嵌套重写家具的占地方式，并在原型阶段把切割余料作为形式约束。",
+        "application": "可先把收纳、展开和使用后的复位画成同一组动作图，再以板材排版测试材料损耗；这是编辑建议。",
+        "visualTags": [
+          "空间",
+          "材质",
+          "工艺"
+        ],
+        "limitation": "报道为八个项目的年度汇总，缺少每件家具的尺寸、连接节点和耐久测试。",
+        "assessment": {
+          "contentKind": "product_roundup",
+          "methodEvidence": "specific",
+          "rationale": "原文给出若干项目的明确结构和材料策略，但属于多项目汇总。"
+        },
+        "event": {
+          "key": "wallpaper-furniture-review-2026",
+          "label": "Wallpaper* 2026 家具设计回顾"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2026-12-22T01:23:00.000Z",
+      "chineseSummary": "JW Anderson 纽约店以连续小房间、深色人字拼木地板和绒面墙板组织动线，并将 Shaker 挂钩逻辑变成可移动的服装与艺术品陈列系统。",
+      "chineseTitle": "JW Anderson 纽约首店：把陈列系统做成可替换的收藏墙",
+      "contentHash": "sha1:1eabdb621ba81df1c4b07d14fad727d87284a9fe",
+      "itemId": "visual-wallpaper-16klr9h",
+      "model": "codex-agent",
+      "primaryTopic": "styling",
+      "promptVersion": "visual-daily-v1",
+      "score": 88,
+      "scoreBreakdown": {
+        "informationSpecificity": 14,
+        "novelty": 17,
+        "professionalRelevance": 18,
+        "sourceQuality": 9,
+        "timeliness": 5,
+        "visualInspiration": 25
+      },
+      "selectionRationale": "报道清楚描述空间分区、材质、挂接方式和可替换展陈机制，对零售与小型展览都具可迁移性。",
+      "status": "success",
+      "trendKeywords": [
+        "可变陈列",
+        "零售空间",
+        "Shaker设计"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.wallpaper.com/fashion-beauty/jw-anderson-store-new-york",
+        "snapshotHash": "e06f7bdbaa16b77f0766fc7ef7767f2988d949d990c48d4cb75b7a55629a50db",
+        "facts": [
+          {
+            "statement": "服装架以斜角固定在墙板顶部，使衣物自然垂挂。",
+            "quote": "fixed at an angle to allow the clothes to drape freely"
+          },
+          {
+            "statement": "墙面固定件可移动或替换，用于轮换展出产品与艺术品。",
+            "quote": "can be moved or swapped out"
+          }
+        ],
+        "visualMethod": "以连续小房间维持亲密尺度，用地板和软包墙面统一基调，再以可换位的高位挂轨承载服装、镜子、画作与家具。",
+        "application": "可在快闪陈列中先设定统一的低饱和背景，再设计一条可复用挂接轨道，让商品与道具随主题轮换；这是编辑建议。",
+        "visualTags": [
+          "空间",
+          "材质",
+          "构图"
+        ],
+        "limitation": "原文没有提供平面尺寸、承重标准或完整照明设计。",
+        "assessment": {
+          "contentKind": "production_case",
+          "methodEvidence": "specific",
+          "rationale": "正文直接交代了房间组织、斜挂衣架及可替换固定件的具体做法。"
+        },
+        "event": {
+          "key": "jw-anderson-new-york-store-2026",
+          "label": "JW Anderson 纽约首店空间设计"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2026-12-22T01:23:00.000Z",
+      "chineseSummary": "建筑师 Shonan Trehan 将 Goa 山坡住宅拆为顺坡的亭状体量，以承重红土石墙、轻型薄壳屋顶和种植台地连接室内外的聚会动线。",
+      "chineseTitle": "Goa 山地住宅：让屋顶、台地与雨水共同塑形",
+      "contentHash": "sha1:93653baa9fdedca38d24452ed084ef8cbd017558",
+      "itemId": "visual-wallpaper-un2dc6",
+      "model": "codex-agent",
+      "primaryTopic": "exhibition",
+      "promptVersion": "visual-daily-v1",
+      "score": 90,
+      "scoreBreakdown": {
+        "informationSpecificity": 15,
+        "novelty": 17,
+        "professionalRelevance": 18,
+        "sourceQuality": 9,
+        "timeliness": 5,
+        "visualInspiration": 26
+      },
+      "selectionRationale": "正文提供地形、结构、屋顶性能与再利用家具材料等多重可核对细节，是完整的空间制作案例。",
+      "status": "success",
+      "trendKeywords": [
+        "顺地形建筑",
+        "轻型屋顶",
+        "在地工艺"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.wallpaper.com/architecture/residential/goa-holiday-home-shonan-trehan-india",
+        "snapshotHash": "19ccc429bb69aed3ee4430c0540d5fce20f796012d18e71420b32d78e77979bc",
+        "facts": [
+          {
+            "statement": "建筑由承重红土石砌墙、薄型铁水泥壳屋顶与格状金属结构组成。",
+            "quote": "load-bearing laterite stone masonry walls with thin ferrocement shell roofs"
+          },
+          {
+            "statement": "屋顶设计同时考量水流、遮阴及野生动物的活动。",
+            "quote": "Water flow, shade and how the wildlife behaves"
+          }
+        ],
+        "visualMethod": "把建筑拆成顺坡排列的亭状体量，以种植台地和连续步道连接；轻薄屋顶随水流、遮阴和植被关系调整轮廓。",
+        "application": "可在坡地空间提案中先把排水、遮阴与人的行走轨迹叠在同一地形图上，再确定体量与屋顶的分段；这是编辑建议。",
+        "visualTags": [
+          "空间",
+          "材质",
+          "工艺"
+        ],
+        "limitation": "报道未提供结构计算、当地审批条件、施工周期或成本。",
+        "assessment": {
+          "contentKind": "production_case",
+          "methodEvidence": "specific",
+          "rationale": "正文明确描述结构材料、地形组织和屋顶性能的设计依据。"
+        },
+        "event": {
+          "key": "coconutty-goa-house-2026",
+          "label": "Shonan Trehan 的 Coconutty Goa 山地住宅"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2026-12-22T01:23:00.000Z",
+      "chineseSummary": "新加坡珠宝工作室 Lechelle Petite 将三重县 Akoya 珍珠、玉髓与兰花的花瓣曲线、对称纹样和色彩逻辑结合，建立可在东西方语境间转换的系列。",
+      "chineseTitle": "Lechelle Petite：从兰花结构而非花形提炼珠宝语言",
+      "contentHash": "sha1:ea5e4432fbe189eb8ad66cbff23e4a58a8ecc141",
+      "itemId": "visual-vogue-singapore-1461fbz",
+      "model": "codex-agent",
+      "primaryTopic": "styling",
+      "promptVersion": "visual-daily-v1",
+      "score": 80,
+      "scoreBreakdown": {
+        "informationSpecificity": 13,
+        "novelty": 16,
+        "professionalRelevance": 17,
+        "sourceQuality": 8,
+        "timeliness": 3,
+        "visualInspiration": 23
+      },
+      "selectionRationale": "创始人具体说明了从植物局部特征抽取设计语言的方式，并交代材料来源与系列背景；但报道主要为品牌人物介绍。",
+      "status": "success",
+      "trendKeywords": [
+        "植物抽象",
+        "珠宝叙事",
+        "东亚材料"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://vogue.sg/lechelle-petite-singapore-jewellery-design/",
+        "snapshotHash": "24bb14782d421abe83f1e3d52a0988954a9540990044fc8e0aa939f15e68ce09",
+        "facts": [
+          {
+            "statement": "Pétale d’Or 系列以日本三重县 Akoya 珍珠为核心材料。",
+            "quote": "Akoya pearls from Japan&rsquo;s Mie Prefecture"
+          },
+          {
+            "statement": "设计取自兰花花瓣曲线、色彩可能性和对称纹样，而非直接复制花形。",
+            "quote": "rather than simply reproduce the appearance of a flower"
+          }
+        ],
+        "visualMethod": "先拆分植物的曲线、色彩与对称性，再将这些抽象关系转译为宝石与珍珠的组合，避免把自然主题做成写实图案。",
+        "application": "可为饰品或造型板先分别收集一个自然对象的轮廓、配色和重复结构，再选择其中一项主导最终形式；这是编辑建议。",
+        "visualTags": [
+          "构图",
+          "色彩",
+          "材质"
+        ],
+        "limitation": "文章未说明镶嵌工艺、宝石切割参数或系列的完整设计迭代。",
+        "assessment": {
+          "contentKind": "vendor_case",
+          "methodEvidence": "specific",
+          "rationale": "正文说明材料产地及从植物结构抽象到珠宝语言的方法，但属于品牌案例报道。"
+        },
+        "event": {
+          "key": "lechelle-petite-petale-dor-2026",
+          "label": "Lechelle Petite Pétale d’Or 珠宝系列"
+        }
+      }
     }
   ],
   "failures": [],
-  "generatedAt": "2026-12-20T01:21:00.000Z",
+  "generatedAt": "2026-12-22T01:23:00.000Z",
   "promptVersion": "visual-daily-v1"
 }
