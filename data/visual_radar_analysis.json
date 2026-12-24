@@ -24445,9 +24445,304 @@
           "label": "Lechelle Petite Pétale d’Or 珠宝系列"
         }
       }
+    },
+    {
+      "analyzedAt": "2026-12-24T01:27:04.734960+00:00",
+      "chineseSummary": "中野加奈子的展览以丝带、绳索为主题，剥离其包装与服饰用途，用白陶突出其形态。",
+      "chineseTitle": "BIRBIRA：把丝带从装饰转译为白陶形体",
+      "contentHash": "sha1:ecb37e921b14c741c256ae9984acc2c6a5a62189",
+      "itemId": "visual-fashionsnap-qi0k1u",
+      "model": "codex-agent",
+      "primaryTopic": "exhibition",
+      "promptVersion": "visual-daily-v1",
+      "score": 84,
+      "scoreBreakdown": {
+        "informationSpecificity": 14,
+        "novelty": 16,
+        "professionalRelevance": 17,
+        "sourceQuality": 8,
+        "timeliness": 5,
+        "visualInspiration": 24
+      },
+      "selectionRationale": "正文提供可核对的具体视觉材料、制作或叙事方法，适合作为专业参考。",
+      "status": "success",
+      "trendKeywords": [
+        "材质",
+        "工艺",
+        "构图"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.fashionsnap.com/article/2026-12-23/birbira/",
+        "snapshotHash": "ad04f9b2629ac91b1ac8050d17abdaff3a099605133af4243e2f6e558429f20b",
+        "facts": [
+          {
+            "statement": "展览以丝带、细绳和绳索为对象。",
+            "quote": "リボンや紐、ロープに着目"
+          },
+          {
+            "statement": "艺术家用白陶表现丝带本身的美感。",
+            "quote": "白色の陶で表現した"
+          }
+        ],
+        "visualMethod": "将柔软、依附性的材料形态转译为单色陶器，使日常配件成为主体。",
+        "application": "可选一种辅料，以单色硬质模型重新呈现其曲线并拍摄对比；这是编辑建议。",
+        "visualTags": [
+          "材质",
+          "工艺",
+          "构图"
+        ],
+        "limitation": "报道未说明具体成型和烧制步骤。",
+        "assessment": {
+          "contentKind": "artwork",
+          "methodEvidence": "specific",
+          "rationale": "正文明确描述材料、制作方式或视觉叙事的具体关系。"
+        },
+        "event": {
+          "key": "birbira-what-is-this-2026",
+          "label": "BIRBIRA WHAT IS THIS 展览"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2026-12-24T01:27:04.734960+00:00",
+      "chineseSummary": "Tuckey Design Studio 的 Wiltshire 住宅获 2026 RIBA 年度住宅奖；项目采用夯土墙、土制螺旋楼梯与抛光土质地面。",
+      "chineseTitle": "夯土住宅：材料贯穿墙面、楼梯与地面",
+      "contentHash": "sha1:06996b7826956bf37601d18fdccdbb07329ac975",
+      "itemId": "visual-wallpaper-1k0zk6",
+      "model": "codex-agent",
+      "primaryTopic": "creator",
+      "promptVersion": "visual-daily-v1",
+      "score": 84,
+      "scoreBreakdown": {
+        "informationSpecificity": 14,
+        "novelty": 16,
+        "professionalRelevance": 17,
+        "sourceQuality": 8,
+        "timeliness": 5,
+        "visualInspiration": 24
+      },
+      "selectionRationale": "正文提供可核对的具体视觉材料、制作或叙事方法，适合作为专业参考。",
+      "status": "success",
+      "trendKeywords": [
+        "材质",
+        "空间",
+        "叙事"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.wallpaper.com/architecture/residential/2026-riba-house-of-the-year-winner-tuckey-design-studio-rammed-earth-house",
+        "snapshotHash": "c430ad475b7c96744301c2a3eee54dcbc4d1881288efda427e6903ec1a02454c",
+        "facts": [
+          {
+            "statement": "住宅以厚土墙围合，未使用水泥。",
+            "quote": "the house uses no cement"
+          },
+          {
+            "statement": "螺旋楼梯和地面也使用土材。",
+            "quote": "the floors are polished earth"
+          }
+        ],
+        "visualMethod": "同一土材从外围墙体延伸到楼梯与地面，形成连贯的触感与色调。",
+        "application": "可在空间摄影中围绕单一材料安排近景纹理与远景空间的镜头序列；这是编辑建议。",
+        "visualTags": [
+          "材质",
+          "空间",
+          "叙事"
+        ],
+        "limitation": "报道未提供施工配比及完整性能数据。",
+        "assessment": {
+          "contentKind": "production_case",
+          "methodEvidence": "specific",
+          "rationale": "正文明确描述材料、制作方式或视觉叙事的具体关系。"
+        },
+        "event": {
+          "key": "tuckey-rammed-earth-house-riba-2026",
+          "label": "RIBA 年度住宅夯土住宅"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2026-12-24T01:27:04.734960+00:00",
+      "chineseSummary": "陶艺家 Hanna Fastrich 将手工焊接钢材与锥形陶制灯罩结合，利用陶材透光性制作 Conic 01。",
+      "chineseTitle": "Hanna Fastrich：陶与焊接钢材共同塑造灯具",
+      "contentHash": "sha1:5ed9cc2c51ac06a13f365415a1708815a11f63b8",
+      "itemId": "visual-wallpaper-1vv79lb",
+      "model": "codex-agent",
+      "primaryTopic": "creator",
+      "promptVersion": "visual-daily-v1",
+      "score": 84,
+      "scoreBreakdown": {
+        "informationSpecificity": 14,
+        "novelty": 16,
+        "professionalRelevance": 17,
+        "sourceQuality": 8,
+        "timeliness": 5,
+        "visualInspiration": 24
+      },
+      "selectionRationale": "正文提供可核对的具体视觉材料、制作或叙事方法，适合作为专业参考。",
+      "status": "success",
+      "trendKeywords": [
+        "材质",
+        "布光",
+        "工艺"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.wallpaper.com/design-interiors/hanna-fastrich-emerging-designer-profile",
+        "snapshotHash": "01df04895ce2f4091d0bbc49bb606306988f09eb363560afd6a088f8d0bf33a8",
+        "facts": [
+          {
+            "statement": "Conic 01 结合手焊钢材和锥形陶灯罩。",
+            "quote": "hand-welded steel with a conic ceramic shade"
+          },
+          {
+            "statement": "创作者将陶器的自然透光性用于灯具。",
+            "quote": "material’s natural translucency"
+          }
+        ],
+        "visualMethod": "把陶的透光特征与钢材结构并置，以材料差异形成灯具形态。",
+        "application": "可用不同厚度陶片与金属框架做小样，比较背光后的明暗层次；这是编辑建议。",
+        "visualTags": [
+          "材质",
+          "布光",
+          "工艺"
+        ],
+        "limitation": "文章没有提供灯罩厚度或光源参数。",
+        "assessment": {
+          "contentKind": "production_case",
+          "methodEvidence": "specific",
+          "rationale": "正文明确描述材料、制作方式或视觉叙事的具体关系。"
+        },
+        "event": {
+          "key": "hanna-fastrich-conic-01-2026",
+          "label": "Hanna Fastrich Conic 01 灯具"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2026-12-24T01:27:04.734960+00:00",
+      "chineseSummary": "设计师为 Charli xcx 舞台表演手工制作造型：裙子以蕾丝和再生尼龙针织，外套的羽毛效果由折叠皮革三角片构成。",
+      "chineseTitle": "Sofia Castellon：用针织与皮革构建舞台造型",
+      "contentHash": "sha1:737b1de7daacd5406f7e45832c99f4f809cb6094",
+      "itemId": "visual-dazed-lvaoqc",
+      "model": "codex-agent",
+      "primaryTopic": "styling",
+      "promptVersion": "visual-daily-v1",
+      "score": 84,
+      "scoreBreakdown": {
+        "informationSpecificity": 14,
+        "novelty": 16,
+        "professionalRelevance": 17,
+        "sourceQuality": 8,
+        "timeliness": 5,
+        "visualInspiration": 24
+      },
+      "selectionRationale": "正文提供可核对的具体视觉材料、制作或叙事方法，适合作为专业参考。",
+      "status": "success",
+      "trendKeywords": [
+        "材质",
+        "工艺",
+        "动态影像"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.dazeddigital.com/fashion/article/71594/1/charli-xcx-saturday-night-live-snl-house-sofia-castellon-designer-on-the-rise?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=sofia-castellon-is-the-designer-behind-charli-xcx-s-viral-snl-look",
+        "snapshotHash": "9158e643b8839ff229a84f6bb8229ea1f2d56a4cb3903bcf2095c182051d0df2",
+        "facts": [
+          {
+            "statement": "裙子结合莱卡蕾丝与再生尼龙。",
+            "quote": "knitting together Lycra lace with recycled nylon"
+          },
+          {
+            "statement": "外套使用手折皮革三角片针织而成。",
+            "quote": "leather triangles hand-folded and knitted together"
+          }
+        ],
+        "visualMethod": "以针织连接透明蕾丝与再生纤维，再用重复皮革单元模拟羽毛质感，强化舞台动作。",
+        "application": "可用小尺寸皮革边角料做重复折片样本，测试动态拍摄中的纹理；这是编辑建议。",
+        "visualTags": [
+          "材质",
+          "工艺",
+          "动态影像"
+        ],
+        "limitation": "文章未提供机器编程参数或完整纸样。",
+        "assessment": {
+          "contentKind": "production_case",
+          "methodEvidence": "specific",
+          "rationale": "正文明确描述材料、制作方式或视觉叙事的具体关系。"
+        },
+        "event": {
+          "key": "sofia-castellon-charli-snl-2026",
+          "label": "Sofia Castellon SNL 舞台造型"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2026-12-24T01:27:04.734960+00:00",
+      "chineseSummary": "品牌节日广告将富裕家庭形象与真实猪只并置，延续 The One Percent 系列对财富与权力的讽刺。",
+      "chineseTitle": "Matières Fécales：以节日家庭场景讽刺权力",
+      "contentHash": "sha1:fd7f0ef3da3db4fa6072f4eeedb7224a9306cc02",
+      "itemId": "visual-dazed-1fyplt5",
+      "model": "codex-agent",
+      "primaryTopic": "fashion_culture",
+      "promptVersion": "visual-daily-v1",
+      "score": 84,
+      "scoreBreakdown": {
+        "informationSpecificity": 14,
+        "novelty": 16,
+        "professionalRelevance": 17,
+        "sourceQuality": 8,
+        "timeliness": 5,
+        "visualInspiration": 24
+      },
+      "selectionRationale": "正文提供可核对的具体视觉材料、制作或叙事方法，适合作为专业参考。",
+      "status": "success",
+      "trendKeywords": [
+        "叙事",
+        "空间",
+        "构图"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.dazeddigital.com/fashion/article/71583/1/matieres-fecales-holiday-2026-campaign-pigs-one-percent?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=pigs-in-blankets-matieres-fecales-holiday-campaign-has-some-porky-guests",
+        "snapshotHash": "2278b56e5e86812386a3148e18bd9c06b2014398e0fd59bf6d9460ee2f794835",
+        "facts": [
+          {
+            "statement": "广告旨在呈现完美家庭表象背后的贪婪和权力腐败。",
+            "quote": "the greed and corruption of power"
+          },
+          {
+            "statement": "猪被设定为贪婪和腐败的视觉象征。",
+            "quote": "a visual manifestation of the one per cent’s greed"
+          }
+        ],
+        "visualMethod": "借熟悉的家庭空间和具象动物符号制造反差，将社会批评嵌入时装广告叙事。",
+        "application": "可先列出主题的日常场景与象征物，再设计一组静物或人物画面；这是编辑建议。",
+        "visualTags": [
+          "叙事",
+          "空间",
+          "构图"
+        ],
+        "limitation": "品牌对广告意图的描述属于创作者自述，报道未交代完整拍摄方案。",
+        "assessment": {
+          "contentKind": "artwork",
+          "methodEvidence": "specific",
+          "rationale": "正文明确描述材料、制作方式或视觉叙事的具体关系。"
+        },
+        "event": {
+          "key": "matieres-fecales-one-percent-holiday-2026",
+          "label": "Matières Fécales 节日广告"
+        }
+      }
     }
   ],
   "failures": [],
-  "generatedAt": "2026-12-22T01:23:00.000Z",
+  "generatedAt": "2026-12-24T01:27:04.734960+00:00",
   "promptVersion": "visual-daily-v1"
 }
