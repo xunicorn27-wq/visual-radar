@@ -24740,9 +24740,302 @@
           "label": "Matières Fécales 节日广告"
         }
       }
+    },
+    {
+      "analyzedAt": "2026-12-26T01:21:55.342443+00:00",
+      "chineseSummary": "摄影师在新回忆录访谈中谈及自己长期拍摄上流社交场景，并认为照片也暴露了自己的焦虑。",
+      "chineseTitle": "摄影师 Jessica Craig-Martin：观看也是自我暴露",
+      "contentHash": "sha1:5e11538a99f6e3f73b4f6bec566a3c4775804ef6",
+      "itemId": "visual-interview-magazine-7ggwr8",
+      "model": "codex-agent",
+      "primaryTopic": "photography",
+      "promptVersion": "visual-daily-v1",
+      "score": 81,
+      "scoreBreakdown": {
+        "informationSpecificity": 13,
+        "novelty": 16,
+        "professionalRelevance": 17,
+        "sourceQuality": 8,
+        "timeliness": 3,
+        "visualInspiration": 24
+      },
+      "selectionRationale": "原文提供可核对的具体视觉或材料方法，适合作为专业参考。",
+      "status": "success",
+      "trendKeywords": [
+        "叙事",
+        "构图"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.interviewmagazine.com/art/jessica-craig-martin-on-art-brats-bad-jobs-and-good-gossip",
+        "snapshotHash": "7f92350d13f733b19288bd144031b2f90106db0b0c5c8e7452f203d49916e5b5",
+        "facts": [
+          {
+            "statement": "她将自己的照片视为对自身焦虑的暴露。",
+            "quote": "my own anxieties"
+          },
+          {
+            "statement": "她描述自己的影像发生于欲望与失望之间。",
+            "quote": "between desire and disappointment"
+          }
+        ],
+        "visualMethod": "编辑分析：摄影者的观察位置和情绪可以成为叙事的组成部分；访谈侧重作者观点，并未提供完整拍摄流程。",
+        "application": "建议拍摄社交场景时记录边缘细节，再以个人视角编辑一组图像。",
+        "visualTags": [
+          "叙事",
+          "构图"
+        ],
+        "limitation": "访谈为作者自述，不能推断每张照片的具体拍摄方法。",
+        "assessment": {
+          "contentKind": "artwork",
+          "methodEvidence": "specific",
+          "rationale": "原文记录了可核对的具体创作或空间方法。"
+        },
+        "event": {
+          "key": "craig-martin-memoir-2026",
+          "label": "Jessica Craig-Martin 回忆录访谈"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2026-12-26T01:21:55.342443+00:00",
+      "chineseSummary": "一处洛杉矶住宅的修复借助原始蓝图与工匠经验，重新显露被橱柜遮住的天窗，以及木、石与砖的组合。",
+      "chineseTitle": "重见天窗：John Lautner 住宅修复中的光与材料",
+      "contentHash": "sha1:865acc83492fb46e53df4c8425e0cbcffafc831d",
+      "itemId": "visual-wallpaper-3edy96",
+      "model": "codex-agent",
+      "primaryTopic": "exhibition",
+      "promptVersion": "visual-daily-v1",
+      "score": 84,
+      "scoreBreakdown": {
+        "informationSpecificity": 14,
+        "novelty": 15,
+        "professionalRelevance": 17,
+        "sourceQuality": 8,
+        "timeliness": 5,
+        "visualInspiration": 25
+      },
+      "selectionRationale": "原文提供可核对的具体视觉或材料方法，适合作为专业参考。",
+      "status": "success",
+      "trendKeywords": [
+        "空间",
+        "材质",
+        "布光"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.wallpaper.com/architecture/residential/john-lautner-renovation-usa",
+        "snapshotHash": "403ca27759aa96e947872589550e4cff57a5cb66390a38f934191be786b36363",
+        "facts": [
+          {
+            "statement": "团队发现厨房天窗此前被预制橱柜遮住。",
+            "quote": "a kitchen skylight that had been hidden"
+          },
+          {
+            "statement": "修复重新显现定制木作、天窗和木石砖组合。",
+            "quote": "custom millwork, strategically placed skylights"
+          }
+        ],
+        "visualMethod": "编辑分析：以档案核对空间细节，再通过恢复采光和材料关系呈现建筑层次。",
+        "application": "建议为室内拍摄制作光线与材质清单，比较天光遮挡前后的空间阅读。",
+        "visualTags": [
+          "空间",
+          "材质",
+          "布光"
+        ],
+        "limitation": "原文介绍住宅修复；具体尺寸、施工安全与拍摄效果未独立核验。",
+        "assessment": {
+          "contentKind": "production_case",
+          "methodEvidence": "specific",
+          "rationale": "原文记录了可核对的具体创作或空间方法。"
+        },
+        "event": {
+          "key": "lautner-weinstein-house-restoration",
+          "label": "Weinstein 住宅修复"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2026-12-26T01:21:55.342443+00:00",
+      "chineseSummary": "艺术家将化石用作铸造模具，也把锡浇在粗麻布上形成抽象地貌般的壁雕。",
+      "chineseTitle": "Madeline Coven：让自然材料留下不规则痕迹",
+      "contentHash": "sha1:972914583ca76120e305603719c6c9ac6defcf19",
+      "itemId": "visual-wallpaper-1jcjncw",
+      "model": "codex-agent",
+      "primaryTopic": "creator",
+      "promptVersion": "visual-daily-v1",
+      "score": 86,
+      "scoreBreakdown": {
+        "informationSpecificity": 14,
+        "novelty": 16,
+        "professionalRelevance": 17,
+        "sourceQuality": 8,
+        "timeliness": 5,
+        "visualInspiration": 26
+      },
+      "selectionRationale": "原文提供可核对的具体视觉或材料方法，适合作为专业参考。",
+      "status": "success",
+      "trendKeywords": [
+        "材质",
+        "工艺",
+        "布光"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.wallpaper.com/design-interiors/madeline-covens-emerging-designer-profile",
+        "snapshotHash": "8e7d2443247126216735791ddb9e14182683a2e1627c8ab61d8f468bdf317598",
+        "facts": [
+          {
+            "statement": "化石软体动物和植物成为金属铸件的模具。",
+            "quote": "Fossilised molluscs and plants become moulds"
+          },
+          {
+            "statement": "她将锡浇在粗麻布上，形成抽象壁雕。",
+            "quote": "pouring pewter over burlap"
+          }
+        ],
+        "visualMethod": "编辑分析：利用模具和材料流动保留纹理与偶然性，使表面成为叙事主体。",
+        "application": "建议用安全的替代材料和布料制作纹理样本，以侧光记录表面变化。",
+        "visualTags": [
+          "材质",
+          "工艺",
+          "布光"
+        ],
+        "limitation": "原文未提供完整配方或可复现工艺参数。",
+        "assessment": {
+          "contentKind": "production_case",
+          "methodEvidence": "specific",
+          "rationale": "原文记录了可核对的具体创作或空间方法。"
+        },
+        "event": {
+          "key": "madeline-coven-material-practice",
+          "label": "Madeline Coven 材料实践"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2026-12-26T01:21:55.342443+00:00",
+      "chineseSummary": "Serendipity 艺术节展览中，一件改造游戏作品移除人类角色，另一件作品用文字提示唤起观众记忆中的图像。",
+      "chineseTitle": "果阿艺术节：以缺席画面反思战争影像",
+      "contentHash": "sha1:f30ea3b99ceef398183255815589ea44a4b28ba5",
+      "itemId": "visual-dazed-mlyw5p",
+      "model": "codex-agent",
+      "primaryTopic": "exhibition",
+      "promptVersion": "visual-daily-v1",
+      "score": 89,
+      "scoreBreakdown": {
+        "informationSpecificity": 15,
+        "novelty": 17,
+        "professionalRelevance": 19,
+        "sourceQuality": 8,
+        "timeliness": 3,
+        "visualInspiration": 27
+      },
+      "selectionRationale": "原文提供可核对的具体视觉或材料方法，适合作为专业参考。",
+      "status": "success",
+      "trendKeywords": [
+        "叙事",
+        "空间",
+        "动态影像"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.dazeddigital.com/art-photography/article/71582/1/serendipity-arts-festival-india-goa-science-museum-gaming-warfare-photography?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=serendipity-highlights-from-india-s-monumental-arts-festival",
+        "snapshotHash": "65e83a553c9e986a5a5c63b2a517567a758e0fe85d5d066cc875f42f9eab7d7f",
+        "facts": [
+          {
+            "statement": "Kent Sheely 的作品移除了游戏中的人类化身。",
+            "quote": "all human avatars have been removed"
+          },
+          {
+            "statement": "Amitesh Grover 的作品不展示照片，而以提示唤起记忆。",
+            "quote": "Withholding the photographs"
+          }
+        ],
+        "visualMethod": "编辑分析：通过删去人物或图像，让观众意识到观看习惯和自身记忆参与了叙事。",
+        "application": "建议在编辑项目中试做文字提示与画面留白的对照版本，检验观众如何补全叙事。",
+        "visualTags": [
+          "叙事",
+          "空间",
+          "动态影像"
+        ],
+        "limitation": "为媒体报道对展览作品的描述；未独立体验现场。",
+        "assessment": {
+          "contentKind": "artwork",
+          "methodEvidence": "specific",
+          "rationale": "原文记录了可核对的具体创作或空间方法。"
+        },
+        "event": {
+          "key": "serendipity-joystick-pleasure-power-2026",
+          "label": "Joystick, Pleasure, and Power 展览"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2026-12-26T01:21:55.342443+00:00",
+      "chineseSummary": "设计师 Joel Muggleton 将橡胶和金属网用于家具与灯具，利用流滴、厚薄及短操作时间形成不同表情。",
+      "chineseTitle": "LS Gomma：橡胶流痕与金属网的张力",
+      "contentHash": "sha1:f894e00ca2a8e1470ebbe1ec03fd4b181b6f5657",
+      "itemId": "visual-wallpaper-1ifguv8",
+      "model": "codex-agent",
+      "primaryTopic": "creator",
+      "promptVersion": "visual-daily-v1",
+      "score": 89,
+      "scoreBreakdown": {
+        "informationSpecificity": 15,
+        "novelty": 16,
+        "professionalRelevance": 18,
+        "sourceQuality": 8,
+        "timeliness": 5,
+        "visualInspiration": 27
+      },
+      "selectionRationale": "原文提供可核对的具体视觉或材料方法，适合作为专业参考。",
+      "status": "success",
+      "trendKeywords": [
+        "材质",
+        "工艺",
+        "构图"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.wallpaper.com/design-interiors/ls-gomma-joel-muggleton-designer-profile",
+        "snapshotHash": "6a0429c99739fd155bc92158097e4f788f563e59bc053724320fee1f2600a21a",
+        "facts": [
+          {
+            "statement": "橡胶与金属网是工作室的主要材料。",
+            "quote": "Rubber and metal mesh are the key ingredients"
+          },
+          {
+            "statement": "橡胶约有十五分钟可操作时间。",
+            "quote": "around 15 minutes"
+          }
+        ],
+        "visualMethod": "编辑分析：刚性网架与可流动材料的对照，使制作痕迹成为形式的一部分。",
+        "application": "建议用安全材料做薄涂与厚滴样本，比较透光性与轮廓。",
+        "visualTags": [
+          "材质",
+          "工艺",
+          "构图"
+        ],
+        "limitation": "原文没有公开材料配方，不能据此复现或推断其耐久性。",
+        "assessment": {
+          "contentKind": "production_case",
+          "methodEvidence": "specific",
+          "rationale": "原文记录了可核对的具体创作或空间方法。"
+        },
+        "event": {
+          "key": "ls-gomma-rubber-mesh-practice",
+          "label": "LS Gomma 材料实践"
+        }
+      }
     }
   ],
   "failures": [],
-  "generatedAt": "2026-12-24T01:27:04.734960+00:00",
+  "generatedAt": "2026-12-26T01:21:55.342443+00:00",
   "promptVersion": "visual-daily-v1"
 }
