@@ -1,3 +1,4 @@
+import { editionTheme, type IssueTheme } from "../shared/visualRadarTheme";
 import fs from "node:fs";
 import path from "node:path";
 import { singaporeIssueDate } from "../shared/visualRadarQuality";
@@ -10,6 +11,7 @@ import type {
 } from "./visualRadarDailySelector";
 
 export interface VisualRadarIssue {
+  theme?: IssueTheme;
   eventGroups?: EventGroup[];
   featuredStoryIds: string[];
   generatedAt: string;
@@ -31,6 +33,7 @@ export interface VisualRadarIssue {
 }
 
 export interface VisualRadarIssueSummary {
+  theme?: IssueTheme;
   generatedAt: string;
   id: string;
   issueDate: string;
@@ -203,7 +206,9 @@ function resolveFeaturedStoryIds(
 export function summarizeVisualRadarIssue(
   issue: VisualRadarIssue
 ): VisualRadarIssueSummary {
+  const theme = editionTheme(issue);
   return {
+    ...(theme ? { theme } : {}),
     generatedAt: issue.generatedAt,
     id: issue.id,
     issueDate: issue.issueDate,

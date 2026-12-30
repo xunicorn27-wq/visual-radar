@@ -7,6 +7,8 @@ import { evidenceHash, validateAssessment, validateEvent } from "./visualRadarEv
 import { importVisualRadarAgentOutput } from "./visualRadarAgentOutput";
 import { createVisualRadarIssueStore } from "./visualRadarIssue";
 import { generateVisualRadarIssueFromArtifacts } from "./visualRadarWorkflow";
+import { buildWeComMarkdownContent } from "./weComPublisher";
+import { readVisualRadarAnalysisArtifact, writeVisualRadarAnalysisArtifact } from "./visualRadarAnalysisStore";
 import { inspectIssueQuality } from "./visualRadarQualityService";
 
 const now = "2026-10-27T02:00:00Z";
@@ -24,6 +26,33 @@ const current = { analyses: [], failures: [], generatedAt: now, promptVersion: "
 const runImport = (value = output) => importVisualRadarAgentOutput({ batch, output: value, current, loadSnapshot: () => snapshot });
 
 describe("editorial-v2 contract and persistence", () => {
+  it("binds the introduction to this import and its published stories without changing the group message", () => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), "radar-theme-"));
+    const file = path.join(dir, "analysis.json");
+    const store = createVisualRadarIssueStore(path.join(dir, "issues.json"));
+    const issueTheme = {
+      title: "一束日光的两种走向",
+      intro: "同一束日光先穿过透光布，再由反射板改变方向。试着比较两种材料下的阴影边缘，看看光线如何影响立体感。",
+      storyIds: [item.id],
+    };
+    const themed = { ...output, issueTheme: { ...issueTheme, internal: "omit" } };
+    writeVisualRadarAnalysisArtifact(file, runImport(themed).artifact);
+    const analysisArtifact = readVisualRadarAnalysisArtifact(file);
+    const issue = generateVisualRadarIssueFromArtifacts({ issueStore: store, analysisArtifact,
+      itemsArtifact: { schemaVersion: "1", generatedAt: now, failures: [], items: [item] }, now });
+    expect(store.getIssue(issue.id)?.theme).toEqual(issueTheme);
+    const message = buildWeComMarkdownContent(issue, "https://example.com");
+    expect(message).toBe(buildWeComMarkdownContent({ ...issue, theme: undefined }, "https://example.com"));
+    expect(message).toContain(item.sourceUrl);
+
+    const unknown = { ...output, issueTheme: { ...issueTheme, storyIds: ["missing"] } };
+    const noTheme = runImport(unknown).artifact;
+    expect(noTheme.issueTheme).toBeUndefined();
+    const fallback = generateVisualRadarIssueFromArtifacts({ issueStore: store, analysisArtifact: noTheme,
+      itemsArtifact: { schemaVersion: "1", generatedAt: now, failures: [], items: [item] }, now });
+    expect(fallback.theme?.intro).toBe(editorial.visualMethod);
+    expect(fallback.featuredStoryIds).toEqual(issue.featuredStoryIds);
+  });
   it("requires structured judgments, validates developments and projects away unknown fields", () => {
     const result = runImport();
     expect(result.artifact.analyses[0].editorial?.assessment).toEqual(editorial.assessment);

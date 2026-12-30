@@ -273,7 +273,11 @@
   font-weight: 500;
 }
 
+.vr-theme-label { background: var(--vr-accent); color: #161710; font-weight: 600; margin-right: 10px; padding: 2px 6px; }
+.vr-issue-intro .vr-theme-intro { max-width: 49em; margin-top: 12px; font-size: 15px; line-height: 1.8; color: #44443f; overflow-wrap: anywhere; }
 .vr-issue-intro h1 {
+  text-wrap: balance;
+  overflow-wrap: anywhere;
   font-size: clamp(24px, 3vw, 36px);
   font-weight: 650;
   line-height: 1.3;
@@ -826,6 +830,7 @@ body:has(.vr-image-dialog[open], .vr-note-dialog[open]) { overflow: hidden; }
 .vr-saved-note strong { font-size: 11px; color: #626752; font-weight: 500; }
 .vr-saved-note p { margin-top: 6px; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 14px; line-height: 1.8; color: #333; }
 .vr-creative-hint { margin: 14px 0; padding: 12px 14px; border-left: 2px solid #72833d; background: #f3f5ed; color: #39402b; }
+.vr-creative-hint mark { color: inherit; background: #e4f293; }
 .vr-creative-hint strong { display: block; font-size: 11px; font-weight: 500; letter-spacing: .04em; }
 .vr-creative-hint p { margin: 6px 0 0; font-size: 14px; line-height: 1.8; overflow-wrap: anywhere; }
 .vr-archive-quality { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; font-size: 11px; color: #56633a; }
@@ -884,6 +889,8 @@ body:has(.vr-image-dialog[open], .vr-note-dialog[open]) { overflow: hidden; }
   .vr-edition-note { text-align: left; font-size: 12px; }
   .vr-edition-note br { display: none; }
   .vr-edition-note span { margin-left: 12px; }
+  .vr-issue-intro:has(.vr-theme-intro) .vr-edition-actions { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; }
+  .vr-issue-intro .vr-theme-intro { font-size: 14px; line-height: 1.75; }
   .vr-edition-actions { justify-items: start; }
 }
 
@@ -903,7 +910,7 @@ body:has(.vr-image-dialog[open], .vr-note-dialog[open]) { overflow: hidden; }
   .vr-issue-intro { padding: 18px 0 20px; }
   .vr-issue-intro h1 { font-size: 25px; }
   .vr-edition-note { font-size: 11px; }
-  .vr-edition-note span { margin-left: 6px; }
+  .vr-edition-note span { margin-left: 0; }
   .vr-story-lead h2 { font-size: 27px; }
   .vr-story h3 { font-size: 23px; }
   .vr-story-list { grid-template-columns: 1fr; gap: 20px; }

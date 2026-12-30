@@ -25,15 +25,39 @@ export function normalizeArchiveTopic(value: string | null): VisualCultureTopic 
   return value && Object.hasOwn(ARCHIVE_TOPICS, value) ? value as VisualCultureTopic : "all";
 }
 
+function searchTerms(query: string) {
+  return query.normalize("NFKC").trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
+}
+
+function methodText(story: VisualRadarArchiveStory) {
+  return story.verified && story.visualMethod ? story.visualMethod.replace(/^编辑分析[：:]\s*/, "").trim() : "";
+}
+
+export function methodMatch(story: VisualRadarArchiveStory, query: string) {
+  const text = methodText(story);
+  if (!text || !query.trim()) return null;
+  const terms = searchTerms(query);
+  const matches = (sentence: string) => {
+    const normalized = sentence.normalize("NFKC").toLocaleLowerCase();
+    return terms.some(term => normalized.includes(term));
+  };
+  if (!matches(text)) return null;
+  const sentences = (text.match(/[^。！？]+[。！？]*/gu) || []).filter(matches);
+  const excerpt = sentences.length === 1 ? sentences[0] : text;
+  // React renders each part as text. A captured literal match sits at each odd index.
+  const literals = terms.sort((a, b) => b.length - a.length).map(term => term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+  return excerpt.split(new RegExp("(" + literals.join("|") + ")", "iu"));
+}
+
 export function filterArchiveStories(
   stories: readonly VisualRadarArchiveStory[], query: string, topic: VisualCultureTopic | "all",
   extraText: (story: VisualRadarArchiveStory) => string = () => "",
 ) {
-  const terms = query.normalize("NFKC").trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
+  const terms = searchTerms(query);
   return stories.filter((story) => {
     if (topic !== "all" && topic !== story.topic) return false;
     const text = [story.title, story.originalTitle, story.summary, story.source,
-      story.issueDate, ARCHIVE_TOPICS[story.topic], ...story.keywords, story.application || "", extraText(story)]
+      story.issueDate, ARCHIVE_TOPICS[story.topic], ...story.keywords, methodText(story), story.application || "", extraText(story)]
       .join(" ").normalize("NFKC").toLocaleLowerCase();
     return terms.every((term) => text.includes(term));
   });
@@ -62,6 +86,7 @@ export function archiveStoryFromSelection({ item, analysis }: VisualRadarSelecte
     originalTitle: item.title, source: item.sourceAccount || "Visual Radar",
     topic: analysis.primaryTopic, keywords: [...new Set([...(analysis.editorial?.visualTags || []), ...analysis.trendKeywords])], thumbnailUrl: item.thumbnailUrl || null,
     visualMethods: analysis.editorial?.status === "verified" ? analysis.editorial.visualTags : [],
+    visualMethod: analysis.editorial?.status === "verified" ? analysis.editorial.visualMethod : "",
     verified: analysis.editorial?.status === "verified", featured,
     application: analysis.editorial?.status === "verified" ? analysis.editorial.application : "",
     revisionAt: analysis.analyzedAt,

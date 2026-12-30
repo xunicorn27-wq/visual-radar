@@ -14,7 +14,7 @@ describe("archive index", () => {
     expect(result.issues.map((issue) => issue.issueDate)).toEqual(issues.map((issue) => issue.issueDate).sort().reverse());
     for (const story of result.stories) {
       expect(issues.find((issue) => issue.id === story.issueId)?.stories.some((entry) => entry.item.id === story.id)).toBe(true);
-      expect(Object.keys(story).sort()).toEqual(["id", "issueId", "issueDate", "title", "summary", "originalTitle", "source", "topic", "keywords", "thumbnailUrl", "visualMethods", "verified", "featured", "application", "revisionAt"].sort());
+      expect(Object.keys(story).sort()).toEqual(["id", "issueId", "issueDate", "title", "summary", "originalTitle", "source", "topic", "keywords", "thumbnailUrl", "visualMethods", "visualMethod", "verified", "featured", "application", "revisionAt"].sort());
     }
     expect(JSON.stringify(issues)).toBe(before);
   });
@@ -27,6 +27,7 @@ describe("archive index", () => {
       expect(story.featured).toBe(issue.featuredStoryIds.includes(story.id));
       expect(story.verified).toBe(analysis.editorial?.status === "verified");
       expect(story.revisionAt).toBe(analysis.analyzedAt);
+      expect(story.visualMethod).toBe(story.verified ? analysis.editorial!.visualMethod : "");
       if (!story.verified) { expect(story.visualMethods).toEqual([]); expect(story.application).toBe(""); }
       else { expect(story.visualMethods).toEqual(analysis.editorial!.visualTags); expect(story.application).toBe(analysis.editorial!.application); }
     }

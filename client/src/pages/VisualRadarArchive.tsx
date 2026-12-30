@@ -7,9 +7,10 @@ import { VisualRadarMasthead } from "../components/visual-radar/VisualRadarMasth
 import {
   getVisualRadarArchive,
   type VisualRadarArchive as ArchiveData,
+  type VisualRadarArchiveStory,
   visualRadarStaticMode,
 } from "../lib/api";
-import { ARCHIVE_TOPICS, filterArchiveStories, normalizeArchiveTopic, normalizeArchiveMonth, normalizeArchiveSort, sortArchiveStories, VISUAL_METHODS, normalizeVisualMethod, filterArchiveFacets, creativeHint } from "../lib/visualRadarArchive";
+import { ARCHIVE_TOPICS, filterArchiveStories, normalizeArchiveTopic, normalizeArchiveMonth, normalizeArchiveSort, sortArchiveStories, VISUAL_METHODS, normalizeVisualMethod, filterArchiveFacets, creativeHint, methodMatch } from "../lib/visualRadarArchive";
 import { LibraryBackup } from "../components/visual-radar/LibraryBackup";
 import { visualStoryAnchor } from "../components/visual-radar/VisualStory";
 import { StoryActions } from "../components/visual-radar/StoryActions";
@@ -145,7 +146,7 @@ function ArchiveBrowser({ savedOnly = false }: { savedOnly?: boolean }) {
         <div className="vr-archive-controls">
           <label className="vr-archive-search">
             <Search aria-hidden="true" />
-            <input type="search" aria-label={savedOnly ? "搜索收藏与备注" : "搜索往期内容"} placeholder={savedOnly ? "搜索收藏内容或我的备注……" : "搜索创作者、品牌、布光、材质……"}
+            <input type="search" aria-label={savedOnly ? "搜索收藏与备注" : "搜索往期内容"} placeholder={savedOnly ? "搜索收藏、拍法或备注" : "搜索作品或拍法，如「近景 木纹」"}
               value={query} onChange={(event) => updateSearch(event.target.value, topic)} />
           </label>
           <div className="vr-archive-topics" role="group" aria-label="内容分类">
@@ -199,7 +200,7 @@ function ArchiveBrowser({ savedOnly = false }: { savedOnly?: boolean }) {
                       <h2>{story.title}</h2>
                       <p className="vr-archive-excerpt">{story.summary}</p>
                       <div className="vr-archive-quality"><span>{story.verified ? "有原文证据" : "解读待核验"}</span>{story.featured && <span>编辑精选</span>}</div>
-                      {story.verified && story.application && <div className="vr-creative-hint"><strong>可以借鉴 · 编辑建议</strong><p>{creativeHint(story.application)}</p></div>}
+                      <ArchiveHint story={story} query={query} />
                       <div className="vr-archive-card-footer"><span>{story.source}</span><ArrowUpRight aria-hidden="true" /></div>
                     </Link>
                     {savedOnly && entryByKey.get(libraryStoryKey(story))?.contentUpdatedAt && <p className="vr-revision-notice">文章信息已更新 · 个人备注保留</p>}
@@ -218,12 +219,12 @@ function ArchiveBrowser({ savedOnly = false }: { savedOnly?: boolean }) {
             <div className="vr-archive-grid">
               {editions.map((issue) => (
                 <article className="vr-archive-card" key={issue.id} tabIndex={-1} id={archiveCardAnchor(issue.id)}>
-                  <Link href={`/issues/${issue.id}`} className="vr-archive-card-link" aria-label={`打开 ${issue.issueDate} 摄影推送`}
+                  <Link href={`/issues/${issue.id}`} className="vr-archive-card-link" aria-label={`打开 ${issue.issueDate} ${issue.themeTitle || issue.coverTitle}`}
                     state={{ visualRadarReturn: returnContext(archiveCardAnchor(issue.id)) }}
                     onClick={() => rememberPosition(archiveCardAnchor(issue.id))}>
                     <ArchiveImage src={issue.coverImage} label="摄影推送" />
                     <div className="vr-archive-card-meta"><span>{issue.issueDate}</span><span>{issue.id === archive?.issues[0]?.id ? "最新一期" : `NO. ${String((archive?.issues.length || 0) - (archive?.issues.findIndex((item) => item.id === issue.id) || 0)).padStart(2, "0")}`}</span></div>
-                    <h2>{issue.coverTitle}</h2>
+                    <h2>{issue.themeTitle || issue.coverTitle}</h2>
                     <p className="vr-archive-topic-line">{issue.topics.slice(0, 4).map((key) => ARCHIVE_TOPICS[key]).join(" / ")}</p>
                     <div className="vr-archive-card-footer"><span>{issue.storyCount} 篇报道</span><span>阅读本期 <ArrowUpRight aria-hidden="true" /></span></div>
                   </Link>
@@ -235,6 +236,18 @@ function ArchiveBrowser({ savedOnly = false }: { savedOnly?: boolean }) {
       </section>
     </main>
   );
+}
+
+function ArchiveHint({ story, query }: { story: VisualRadarArchiveStory; query: string }) {
+  if (!story.verified) return null;
+  const match = methodMatch(story, query);
+  if (match) return <div className="vr-creative-hint">
+    <strong>视觉方法 · 编辑分析</strong>
+    <p>{match.map((part, i) => i % 2 ? <mark key={i}>{part}</mark> : part)}</p>
+  </div>;
+  return story.application
+    ? <div className="vr-creative-hint"><strong>可以借鉴 · 编辑建议</strong><p>{creativeHint(story.application)}</p></div>
+    : null;
 }
 
 function ArchiveImage({ src, label }: { src: string | null; label: string }) {

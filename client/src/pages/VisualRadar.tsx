@@ -23,6 +23,7 @@ import {
   visualRadarStaticMode,
 } from "../lib/api";
 import { VisualRadarIssueContent } from "./VisualRadarIssue";
+import { editionTheme } from "../../../shared/visualRadarTheme";
 import { usePageMeta } from "../lib/usePageMeta";
 
 interface VisualRadarPageLoaders {
@@ -114,7 +115,9 @@ export default function VisualRadar() {
   const [registry, setRegistry] = useState<IntelSourceRegistrySnapshot | null>(null);
   const [status, setStatus] = useState<string | null>(null);
   const [retry, setRetry] = useState(0);
-  usePageMeta(issueDetail ? `${issueDetail.issue.issueDate} 摄影推送` : "摄影推送", "Visual Radar 摄影、造型与创作的每日观察。");
+  const theme = issueDetail && editionTheme(issueDetail.issue);
+  usePageMeta(issueDetail ? `${issueDetail.issue.issueDate} ${theme?.title || "摄影推送"}` : "摄影推送",
+    theme?.intro || "Visual Radar 摄影、造型与创作的每日观察。");
 
   useEffect(() => {
     let active = true;

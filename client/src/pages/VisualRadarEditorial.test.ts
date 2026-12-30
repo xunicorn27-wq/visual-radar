@@ -7,6 +7,7 @@ import { describe, expect, it } from "vitest";
 import type { VisualRadarIssue } from "../lib/api";
 import { visualStoryAnchor, VisualStory } from "../components/visual-radar/VisualStory";
 import { VisualRadarIssueContent } from "./VisualRadarIssue";
+import pastThemes from "../../../shared/visualRadarPastThemes.json";
 import { buildVisualRadarIssueLayout } from "../lib/visualRadarIssueLayout";
 
 const issues = JSON.parse(fs.readFileSync(
@@ -16,6 +17,17 @@ const issues = JSON.parse(fs.readFileSync(
 const render = (element: ReactNode) => renderToStaticMarkup(createElement(Router, { ssrPath: "/", children: element }));
 
 describe("editorial issue navigation", () => {
+  it("shows each retrospective introduction only with the original stories, without modifying published snapshots", () => {
+    const before = JSON.stringify(issues);
+    for (const [id, theme] of Object.entries(pastThemes)) {
+      const issue = issues.find(entry => entry.id === id)!;
+      const html = render(createElement(VisualRadarIssueContent, { issue }));
+      expect(html).toContain(theme.title);
+      expect(html).toContain(theme.intro);
+      expect(html).toContain("本期主题");
+    }
+    expect(JSON.stringify(issues)).toBe(before);
+  });
   it("does not backfill new-policy featured slots or replace a text-only feature with a reference", () => {
     const issue = structuredClone(issues[0]);
     issue.metadata.selectionPolicy = "editorial-v2";

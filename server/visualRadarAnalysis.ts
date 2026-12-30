@@ -49,6 +49,7 @@ export interface VisualRadarAnalysisFailure {
 }
 
 export interface VisualRadarAnalysisArtifact {
+  issueTheme?: import("../shared/visualRadarTheme").IssueTheme;
   analyses: VisualRadarAnalysis[];
   failures: VisualRadarAnalysisFailure[];
   generatedAt: string;

@@ -80,6 +80,7 @@ export interface VisualRadarSelectedStory {
 }
 
 export interface VisualRadarIssue {
+  theme?: import("../../../shared/visualRadarTheme").IssueTheme;
   eventGroups?: EventGroup[];
   featuredStoryIds: string[];
   generatedAt: string;

@@ -1,12 +1,15 @@
 import fs from "node:fs";
 import path from "node:path";
+import type { IssueTheme } from "../shared/visualRadarTheme";
 
 export function finalizePagesBuild({
   distDir,
   issueIds,
+  themes,
 }: {
   distDir: string;
   issueIds: string[];
+  themes?: ReadonlyMap<string, IssueTheme | undefined>;
 }) {
   const resolvedDistDir = path.resolve(distDir);
   const seen = new Set<string>();
@@ -22,6 +25,8 @@ export function finalizePagesBuild({
   }
 
   const html = fs.readFileSync(resolveWithin(resolvedDistDir, "index.html"), "utf-8");
+  const latest = themes?.get(issueIds[0]);
+  if (latest) fs.writeFileSync(resolveWithin(resolvedDistDir, "index.html"), withPageMeta(html, latest.title, latest.intro), "utf8");
   const issuesDir = resolveWithin(resolvedDistDir, "issues");
   fs.rmSync(issuesDir, { force: true, recursive: true });
   fs.mkdirSync(issuesDir, { recursive: true });
@@ -34,14 +39,14 @@ export function finalizePagesBuild({
   for (const issueId of issueIds) {
     const routeDir = resolveWithin(issuesDir, issueId);
     fs.mkdirSync(routeDir, { recursive: true });
-    fs.writeFileSync(resolveWithin(routeDir, "index.html"), withPageMeta(html, `${issueId} 摄影推送`, `${issueId} 的摄影、造型与创作观察，阅读本期精选与完整报道。`), "utf-8");
+    fs.writeFileSync(resolveWithin(routeDir, "index.html"), withPageMeta(html, `${issueId} ${themes?.get(issueId)?.title || "摄影推送"}`, themes?.get(issueId)?.intro || `${issueId} 的摄影、造型与创作观察，阅读本期精选与完整报道。`), "utf-8");
   }
 }
 
 function withPageMeta(html: string, title: string, description: string) {
   const escape = (text: string) => text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-  return html.replace(/<title>[^<]*<\/title>/, `<title>${escape(title)} · Visual Radar</title>`)
-    .replace(/<meta name="description" content="[^"]*"\s*\/?>/, `<meta name="description" content="${escape(description)}" />`);
+  return html.replace(/<title>[^<]*<\/title>/, () => `<title>${escape(title)} · Visual Radar</title>`)
+    .replace(/<meta name="description" content="[^"]*"\s*\/?>/, () => `<meta name="description" content="${escape(description)}" />`);
 }
 
 function isCalendarDateId(issueId: string) {
@@ -71,9 +76,10 @@ if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(import.met
       path.join(projectRoot, ".pages-public", "public-data", "issues", "index.json"),
       "utf-8"
     )
-  ) as Array<{ id: string }>;
+  ) as Array<{ id: string; theme?: IssueTheme }>;
   finalizePagesBuild({
     distDir: path.join(projectRoot, "dist", "public"),
     issueIds: summaries.map((issue) => issue.id),
+    themes: new Map(summaries.map(issue => [issue.id, issue.theme])),
   });
 }

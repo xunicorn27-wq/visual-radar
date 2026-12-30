@@ -17,6 +17,7 @@ export function readVisualRadarAnalysisArtifact(
     VisualRadarAnalysisArtifact
   >;
   return {
+    ...(payload.issueTheme ? { issueTheme: payload.issueTheme } : {}),
     analyses: Array.isArray(payload.analyses) ? payload.analyses : [],
     failures: Array.isArray(payload.failures) ? payload.failures : [],
     generatedAt:

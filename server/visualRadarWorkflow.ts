@@ -1,3 +1,4 @@
+import { selectIssueTheme } from "./visualRadarTheme";
 import type { OpenAiVisualRadarProvider } from "./openAiVisualRadarProvider";
 import {
   VISUAL_ANALYSIS_PROMPT_VERSION,
@@ -157,6 +158,8 @@ export function generateVisualRadarIssueFromArtifacts({
   });
   issue.metadata.selectionPolicy = SELECTION_POLICY;
   issue.eventGroups = selection.eventGroups;
+  const theme = selectIssueTheme(issue, analysisArtifact);
+  if (theme) issue.theme = theme;
   assertPublishableQuality(buildVisualRadarQualityChecklist({ issue, history: existingIssues, health: updateSourceHealth(null, itemsArtifact), now }));
   return issueStore.saveIssue(issue);
 }

@@ -6,6 +6,7 @@ import {
   type VisualRadarAnalysisArtifact,
   type VisualRadarScoreBreakdown,
 } from "./visualRadarAnalysis";
+import { parseAgentTheme } from "./visualRadarTheme";
 import { mergeVisualRadarAnalysisArtifact } from "./visualRadarAnalysisStore";
 import { validateEditorial, type EvidenceSnapshot } from "./visualRadarEvidence";
 import { classifyFreshness, QUALITY_VERSION, SELECTION_POLICY, type SourceEvidence } from "../shared/visualRadarQuality";
@@ -22,6 +23,7 @@ const VISUAL_TOPICS = new Set([
 ]);
 
 export interface VisualRadarAgentOutput {
+  issueTheme?: import("../shared/visualRadarTheme").IssueTheme;
   analyses: Array<
     RawVisualRadarAnalysis & {
       contentHash: string;
@@ -88,13 +90,16 @@ export function importVisualRadarAgentOutput({
     return normalized;
   });
 
+  const artifact = mergeVisualRadarAnalysisArtifact(current, {
+    analyses,
+    failures: [],
+    generatedAt: parsedOutput.generatedAt,
+    promptVersion: parsedOutput.promptVersion,
+  });
+  const theme = parseAgentTheme(isRecord(output) ? output.issueTheme : undefined, analyses);
+  if (theme) artifact.issueTheme = theme;
   return {
-    artifact: mergeVisualRadarAnalysisArtifact(current, {
-      analyses,
-      failures: [],
-      generatedAt: parsedOutput.generatedAt,
-      promptVersion: parsedOutput.promptVersion,
-    }),
+    artifact,
     summary: {
       imported: analyses.length,
       submitted: parsedOutput.analyses.length,

@@ -53,6 +53,20 @@ describe("browser-only collection", () => {
     expect(() => parseLibraryBackup(" ".repeat(BACKUP_LIMIT + 1))).toThrow();
     expect(parseLibraryBackup(libraryBackup([]))).toEqual([]);
   });
+  it("syncs searchable methods into old collections without losing them to a same-revision backup", () => {
+    const { store, storage } = setup();
+    const old = { ...story, verified: true, revisionAt: "2026-10-26T01:00:00Z" };
+    store.saveNote(old, "拍摄参考");
+    const backup = parseLibraryBackup(libraryBackup(store.getSnapshot().entries));
+    const updated = { ...old, visualMethod: "观察木纹的近景。" };
+    store.syncStories([updated]);
+    expect(store.restore(store.previewRestore(backup))).toBe(true);
+    const entries = createLibraryStore(() => storage).getSnapshot().entries;
+    expect(entries[0]).toMatchObject({ story: updated, note: "拍摄参考", saved: true });
+    expect(parseLibraryBackup(libraryBackup(entries))[0].story.visualMethod).toBe(updated.visualMethod);
+    store.syncStories([{ ...old, revisionAt: "2026-10-27T00:00:00Z", verified: false }]);
+    expect(store.getSnapshot().entries[0].story.visualMethod).toBeUndefined();
+  });
   it("previews without writing, merges duplicates and defaults to preserving local conflicts", () => {
     const local = setup(), backup = setup();
     local.store.saveNote(story, "本机备注");
@@ -103,7 +117,7 @@ describe("browser-only collection", () => {
   it("rejects malformed backup entries and strips unknown fields", () => {
     const { store } = setup(); store.setSaved(story, true);
     const entry = store.getSnapshot().entries[0];
-    for (const broken of [{ ...entry, note: "x".repeat(NOTE_LIMIT + 1) }, { ...entry, story: { ...story, verified: "yes" } }, { ...entry, story: { ...story, visualMethods: ["fake"] } }, { ...entry, story: { ...story, revisionAt: "invalid" } }]) {
+    for (const broken of [{ ...entry, note: "x".repeat(NOTE_LIMIT + 1) }, { ...entry, story: { ...story, verified: "yes" } }, { ...entry, story: { ...story, visualMethods: ["fake"] } }, { ...entry, story: { ...story, visualMethod: ["fake"] } }, { ...entry, story: { ...story, revisionAt: "invalid" } }]) {
       expect(() => parseLibraryBackup(JSON.stringify({ format: "visual-radar-library", version: 1, entries: [broken] }))).toThrow();
     }
     expect(() => parseLibrary(JSON.stringify({ version: 1, entries: [entry, entry] }))).toThrow();

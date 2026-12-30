@@ -37,6 +37,7 @@ import {
 import { createSendVisualRadarIssueHandler } from "./weComRoute";
 import { buildVisualRadarArchive } from "./visualRadarArchive";
 import { prepareCandidateEvidence } from "./visualRadarEvidence";
+import { openEvidenceCooldown } from "./visualRadarEvidenceCooldown";
 import { recordSourceHealth } from "./visualRadarSourceHealth";
 import { publishWithRecord } from "./visualRadarPublishingService";
 import { checkpoint, stableHash, readRun } from "./visualRadarRunStore";
@@ -103,24 +104,43 @@ app.post("/api/visual-radar/analyze", requireCronSecret, async (_req, res) => {
   }
 });
 
+let preparing = false;
 app.post("/api/visual-radar/agent/prepare", requireCronSecret, async (_req, res) => {
+  if (preparing) {
+    res.status(409).json({ error: "已有批次正在准备" });
+    return;
+  }
+  preparing = true;
   try {
+    const hadCollection = fs.existsSync(files.items);
     const itemsArtifact = readVisualRadarArtifact(files.items);
+    const now = new Date().toISOString();
+    const cooldown = openEvidenceCooldown(files, now);
     const batch = prepareVisualRadarAgentBatch({
+      now,
+      isCooling: cooldown.isCooling,
       analysisArtifact: readVisualRadarAnalysisArtifact(files.analysis),
       itemsArtifact,
       previousIssues: createVisualRadarIssueStore(files.issues).listIssues(),
     });
-    batch.candidates = await prepareCandidateEvidence(batch.candidates, files.evidence);
+    batch.candidates = await prepareCandidateEvidence(batch.candidates, files.evidence, undefined, now);
+    if (hadCollection !== fs.existsSync(files.items)
+      || (hadCollection && stableHash(readVisualRadarArtifact(files.items)) !== stableHash(itemsArtifact))) {
+      res.status(409).json({ error: "采集结果已更新，请重新准备批次" });
+      return;
+    }
     const enriched = new Map(batch.candidates.map((item) => [item.id, item]));
     const enrichedArtifact = { ...itemsArtifact, items: itemsArtifact.items.map((item) => enriched.get(item.id) || item) };
     writeVisualRadarArtifact(files.items, enrichedArtifact);
     checkpoint(files.runs, singaporeIssueDate(batch.generatedAt), "collected", stableHash(enrichedArtifact));
     writeVisualRadarAgentBatch(files.agentBatch, batch);
     checkpoint(files.runs, singaporeIssueDate(batch.generatedAt), "prepared", stableHash(batch));
+    cooldown.record(batch.candidates);
     res.json(batch);
   } catch (error) {
     res.status(500).json({ error: "Agent 任务生成失败", detail: readError(error) });
+  } finally {
+    preparing = false;
   }
 });
 

@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import type { VisualRadarArchiveStory } from "./api";
 import { buildVisualRadarReadUrl } from "./api";
-import { filterArchiveStories, normalizeArchiveTopic, normalizeArchiveMonth, normalizeArchiveSort, sortArchiveStories, filterArchiveFacets, normalizeVisualMethod, creativeHint } from "./visualRadarArchive";
+import { filterArchiveStories, normalizeArchiveTopic, normalizeArchiveMonth, normalizeArchiveSort, sortArchiveStories, filterArchiveFacets, normalizeVisualMethod, creativeHint, methodMatch } from "./visualRadarArchive";
 
 const stories: VisualRadarArchiveStory[] = [
   { id: "a", issueId: "2026-10-23", issueDate: "2026-10-23", title: "创意肖像", originalTitle: "Portrait light", summary: "柔和光线", source: "Profoto", topic: "photography", keywords: ["布光"], thumbnailUrl: null },
@@ -25,6 +25,24 @@ describe("archive search", () => {
     expect(creativeHint(enriched[0].application)).toBe("试试逆光。");
     expect(creativeHint()).toBe("");
     expect(creativeHint("长".repeat(100))).toHaveLength(83);
+  });
+  it("matches verified method prose across sentences, titles and private notes only when supplied", () => {
+    const wood = { ...stories[0], verified: true, visualMethod: "编辑分析：用侧光呈现木纹。用近景突出表面。" };
+    const lighting = { ...stories[1], verified: true, visualMethod: "分析主光色温。调整阴影。" };
+    const archive = [wood, lighting, { ...wood, verified: false }, ...stories];
+    expect(filterArchiveStories(archive, "近景　木纹", "all")).toEqual([wood]);
+    expect(filterArchiveStories(archive, "色温 主光", "all")).toEqual([lighting]);
+    expect(filterArchiveStories(archive, "色温 肖像", "all")).toEqual([]);
+    expect(filterArchiveStories(archive, "色温", "photography")).toEqual([]);
+    expect(filterArchiveStories(archive, "近景 ＰＲＯＦＯＴＯ", "photography")).toEqual([wood]);
+    expect(filterArchiveStories(archive, "自用 近景", "all", () => "自用")).toEqual([wood]);
+    expect(methodMatch(wood, "木纹 近景")).toEqual(["用侧光呈现", "木纹", "。用", "近景", "突出表面。"]);
+    expect(methodMatch(lighting, "主光")).toEqual(["分析", "主光", "色温。"]);
+    expect(methodMatch({ ...wood, visualMethod: "近景，保留木纹。" }, "木纹")).toEqual(["近景，保留", "木纹", "。"]);
+    expect(methodMatch(wood, "肖像")).toBeNull();
+    expect(methodMatch(wood, "")).toBeNull();
+    expect(methodMatch({ ...wood, verified: false }, "木纹")).toBeNull();
+    expect(methodMatch({ ...wood, visualMethod: "拍摄 [1.5] 档。" }, "[1.5]")).toEqual(["拍摄 ", "[1.5]", " 档。"]);
   });
   it("matches Chinese, original titles, sources, tags, dates and normalized case", () => {
     for (const query of ["肖像", "portrait", "ＰＲＯＦＯＴＯ", "摄影", "2026-10-23"]) {

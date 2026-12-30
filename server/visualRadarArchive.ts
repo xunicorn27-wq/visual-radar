@@ -1,3 +1,4 @@
+import { editionTheme } from "../shared/visualRadarTheme";
 import type { VisualCultureTopic } from "./visualCultureSources";
 import type { VisualRadarIssue } from "./visualRadarIssue";
 import type { VisualMethod } from "../shared/visualRadarQuality";
@@ -15,6 +16,7 @@ export interface VisualRadarArchiveStory {
   thumbnailUrl: string | null;
   // Optional for compatibility with existing browser collections and backups.
   visualMethods?: VisualMethod[];
+  visualMethod?: string;
   verified?: boolean;
   featured?: boolean;
   application?: string;
@@ -25,6 +27,7 @@ export interface VisualRadarArchiveEdition {
   id: string;
   issueDate: string;
   storyCount: number;
+  themeTitle?: string;
   coverTitle: string;
   coverImage: string | null;
   topics: VisualCultureTopic[];
@@ -49,6 +52,7 @@ export function buildVisualRadarArchive(issues: readonly VisualRadarIssue[]): Vi
         id: issue.id,
         issueDate: issue.issueDate,
         storyCount: issue.stories.length,
+        themeTitle: editionTheme(issue)?.title,
         coverTitle: cover?.analysis.chineseTitle || cover?.item.title || issue.title,
         coverImage: cover?.item.thumbnailUrl || null,
         topics: [...new Set(issue.stories.map((story) => story.analysis.primaryTopic))],
@@ -66,6 +70,7 @@ export function buildVisualRadarArchive(issues: readonly VisualRadarIssue[]): Vi
       keywords: [...new Set([...(analysis.editorial?.visualTags || []), ...analysis.trendKeywords])],
       thumbnailUrl: item.thumbnailUrl || null,
       visualMethods: analysis.editorial?.status === "verified" ? analysis.editorial.visualTags : [],
+      visualMethod: analysis.editorial?.status === "verified" ? analysis.editorial.visualMethod : "",
       verified: analysis.editorial?.status === "verified",
       featured: issue.featuredStoryIds.includes(item.id),
       application: analysis.editorial?.status === "verified" ? analysis.editorial.application : "",

@@ -36,6 +36,7 @@ function validStory(value: unknown): value is VisualRadarArchiveStory {
     && Array.isArray(story.keywords) && story.keywords.every((keyword) => typeof keyword === "string")
     && (story.thumbnailUrl === null || (typeof story.thumbnailUrl === "string" && story.thumbnailUrl.startsWith("https://")))
     && (story.visualMethods === undefined || (Array.isArray(story.visualMethods) && story.visualMethods.every((tag) => VISUAL_METHODS.includes(tag))))
+    && (story.visualMethod === undefined || typeof story.visualMethod === "string")
     && (story.verified === undefined || typeof story.verified === "boolean")
     && (story.featured === undefined || typeof story.featured === "boolean")
     && (story.application === undefined || typeof story.application === "string")
@@ -43,8 +44,9 @@ function validStory(value: unknown): value is VisualRadarArchiveStory {
 }
 
 function cleanStory(story: VisualRadarArchiveStory): VisualRadarArchiveStory {
-  const { id, issueId, issueDate, title, summary, originalTitle, source, topic, keywords, thumbnailUrl, visualMethods, verified, featured, application, revisionAt } = story;
-  return { id, issueId, issueDate, title, summary, originalTitle, source, topic, keywords, thumbnailUrl, visualMethods, verified, featured, application, revisionAt };
+  const { id, issueId, issueDate, title, summary, originalTitle, source, topic, keywords, thumbnailUrl, visualMethods, visualMethod, verified, featured, application, revisionAt } = story;
+  return { id, issueId, issueDate, title, summary, originalTitle, source, topic, keywords, thumbnailUrl, visualMethods,
+    visualMethod: verified ? visualMethod : undefined, verified, featured, application, revisionAt };
 }
 
 export function parseLibrary(raw: string | null): LibraryEntry[] {
@@ -78,7 +80,12 @@ export function parseLibraryBackup(raw: string) {
 
 function newestStory(local: VisualRadarArchiveStory, incoming: VisualRadarArchiveStory) {
   if (local.revisionAt && (!incoming.revisionAt || Date.parse(local.revisionAt) > Date.parse(incoming.revisionAt))) return local;
-  return cleanStory(incoming);
+  const story = cleanStory(incoming);
+  // A v1 backup may predate method search even for the same article revision.
+  if (story.verified && story.visualMethod === undefined && story.revisionAt && story.revisionAt === local.revisionAt) {
+    story.visualMethod = local.visualMethod;
+  }
+  return story;
 }
 
 export function mergeLibraryBackup(local: readonly LibraryEntry[], incoming: readonly LibraryEntry[], choice: NoteConflictChoice) {

@@ -13,6 +13,7 @@ import {
 } from "../lib/api";
 import { buildVisualRadarIssueLayout } from "../lib/visualRadarIssueLayout";
 import { readReaderReturn } from "../lib/readerNavigation";
+import { editionTheme } from "../../../shared/visualRadarTheme";
 import { usePageMeta } from "../lib/usePageMeta";
 import { EventSources } from "../components/visual-radar/EventSources";
 import { ShareLink } from "../components/visual-radar/ShareLink";
@@ -25,7 +26,8 @@ export default function VisualRadarIssue() {
   const [retry, setRetry] = useState(0);
   const historyState = useHistoryState();
   const returnTo = readReaderReturn(historyState?.visualRadarReturn);
-  usePageMeta(params?.issueId ? `${params.issueId} 摄影推送` : "摄影推送", detail ? `本期 ${detail.issue.stats.storyCount} 篇摄影、造型与创作观察。` : "Visual Radar 摄影推送，阅读本期精选与完整报道。");
+  const theme = detail && detail.issue.id === params?.issueId ? editionTheme(detail.issue) : undefined;
+  usePageMeta(params?.issueId ? `${params.issueId} ${theme?.title || "摄影推送"}` : "摄影推送", theme?.intro || (detail ? `本期 ${detail.issue.stats.storyCount} 篇摄影、造型与创作观察。` : "Visual Radar 摄影推送，阅读本期精选与完整报道。"));
 
   useEffect(() => {
     if (!params?.issueId) return;
@@ -73,6 +75,7 @@ export default function VisualRadarIssue() {
 }
 
 export function VisualRadarIssueContent({ issue }: { issue: VisualRadarIssueData }) {
+  const theme = editionTheme(issue);
   const layout = useMemo(() => buildVisualRadarIssueLayout(issue), [issue]);
   const content = useRef<HTMLDivElement>(null);
   useEffect(() => {
@@ -100,10 +103,11 @@ export function VisualRadarIssueContent({ issue }: { issue: VisualRadarIssueData
       <ReaderTools content={content} issueId={issue.id} />
       <section className="vr-issue-intro">
         <div>
-          <p className="vr-date">{formatChineseDate(issue.issueDate)}</p>
-          <h1 id="main-content" tabIndex={-1}>摄影推送</h1>
+          <p className="vr-date">{theme && <span className="vr-theme-label">本期主题</span>}{formatChineseDate(issue.issueDate)}</p>
+          <h1 id="main-content" tabIndex={-1}>{theme?.title || "摄影推送"}</h1>
+          {theme && <p className="vr-theme-intro">{theme.intro}</p>}
         </div>
-        <div className="vr-edition-actions"><p className="vr-edition-note">摄影、造型与创作的每日观察。<br />
+        <div className="vr-edition-actions"><p className="vr-edition-note">{!theme && <>摄影、造型与创作的每日观察。<br /></>}
           <span>{issue.stats.storyCount} 篇报道 · 约 {layout.readingMinutes} 分钟</span>
         </p><ShareLink issueId={issue.id} /></div>
       </section>
