@@ -25033,9 +25033,369 @@
           "label": "LS Gomma 材料实践"
         }
       }
+    },
+    {
+      "analyzedAt": "2026-12-30T08:22:32.314Z",
+      "chineseSummary": "M+ 介绍林天苗的装置《Braiding》。正面是一张由线结组成的脸，绕到背后，白棉线垂下，编成辫子，沿地面逐渐变细。尽头的黑白录像里，艺术家仍在编线。",
+      "chineseTitle": "林天苗的自画像，背面藏着一条长辫",
+      "contentHash": "sha1:8f8e0d520f124b9531bcf552bf18eef034979208",
+      "itemId": "visual-mplus-k9e520",
+      "model": "codex-agent",
+      "primaryTopic": "exhibition",
+      "promptVersion": "visual-daily-v1",
+      "score": 93,
+      "scoreBreakdown": {
+        "informationSpecificity": 15,
+        "novelty": 17,
+        "professionalRelevance": 20,
+        "sourceQuality": 10,
+        "timeliness": 3,
+        "visualInspiration": 28
+      },
+      "selectionRationale": "同一根线从平面上的点变成空间里的路径，最后变成一个持续的动作。三个视角都有明确的实物依据。",
+      "status": "success",
+      "trendKeywords": [
+        "纤维装置",
+        "自画像",
+        "空间叙事"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.mplus.org.hk/en/magazine/lin-tianmiao-braiding-installation-gender",
+        "snapshotHash": "fce98f9872dc10619e19dde7ba9b51cff6203037e688f62fc0d4006374a9bfe9",
+        "facts": [
+          {
+            "statement": "悬空的自画像由密集的线结构成。",
+            "quote": "composed of an endless number of knots"
+          },
+          {
+            "statement": "粗辫沿地面蜿蜒延伸。",
+            "quote": "a thick braid that winds across the floor"
+          },
+          {
+            "statement": "录像里林天苗在编三根棉线。",
+            "quote": "Lin weaving three cotton threads"
+          }
+        ],
+        "visualMethod": "正面先让人认出一张脸，侧面才揭示线结背后的劳动。地上的辫子把人带到屏幕前，让静止的肖像获得了时间。",
+        "application": "拍装置时可先固定机位拍正面，再沿侧边移动到背面。最后把实物线条和录像中的手势剪在一起，试着不用旁白交代两者的关系。",
+        "visualTags": [
+          "空间",
+          "材质",
+          "动态影像"
+        ],
+        "limitation": "动线是依据馆方描述提出的观看建议，文章未规定参观顺序。",
+        "assessment": {
+          "contentKind": "artwork",
+          "methodEvidence": "specific",
+          "rationale": "同一根线从平面上的点变成空间里的路径，最后变成一个持续的动作。三个视角都有明确的实物依据。"
+        },
+        "event": {
+          "key": "mplus-lin-tianmiao-braiding",
+          "label": "M+ 解读林天苗的 Braiding"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2026-12-30T08:22:32.314Z",
+      "chineseSummary": "Farrow 在 i-D 访谈中谈到，她花数月拆解数百幅图像，剪开、扫描、用油画棒覆盖，再拼回去。陶瓷上的风景由此成形，新近的玻璃作品则借用了电影与旧杂志里的女性形象。",
+      "chineseTitle": "Lucia Farrow 用油画棒改写照片，再把拼贴带到陶瓷上",
+      "contentHash": "sha1:04c18530fb9d027503545b44fda16cbcff53a8f3",
+      "itemId": "visual-id-magazine-1yoyy1o",
+      "model": "codex-agent",
+      "primaryTopic": "creator",
+      "promptVersion": "visual-daily-v1",
+      "score": 89,
+      "scoreBreakdown": {
+        "informationSpecificity": 14,
+        "novelty": 17,
+        "professionalRelevance": 19,
+        "sourceQuality": 9,
+        "timeliness": 3,
+        "visualInspiration": 27
+      },
+      "selectionRationale": "艺术家说明了图像加工的顺序，也交代了更换人物素材后，她与被表现者的距离如何变化。",
+      "status": "success",
+      "trendKeywords": [
+        "摄影拼贴",
+        "油画棒",
+        "陶瓷图像"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://i-d.co/article/lucia-farrow-exhibition-interview/",
+        "snapshotHash": "f919e8bedbe993c044f24192990b35a1779fb17cb3cc105d81b77b392f642816",
+        "facts": [
+          {
+            "statement": "她剪开并扫描图像，用油画棒覆盖后重新拼合。",
+            "quote": "cut up, scanned, painted over with oil pastels, and pieced back together"
+          },
+          {
+            "statement": "拼成的风景出现在陶瓷上。",
+            "quote": "landscapes that end up on the ceramics"
+          }
+        ],
+        "visualMethod": "摄影细节和手绘痕迹各自保留了一部分人物信息。观察接缝落在脸部还是背景，可以看出哪些地方仍像肖像，哪些地方开始像风景。",
+        "application": "用同一张自摄肖像做两版纸样，一版只涂背景，一版让笔触穿过轮廓。把两版围在弧形器物上，转动拍摄，比较人物在哪个角度变得难辨。",
+        "visualTags": [
+          "构图",
+          "材质",
+          "工艺"
+        ],
+        "limitation": "访谈没有说明图像转到陶瓷上的技术，纸样仅用于预览构图。",
+        "assessment": {
+          "contentKind": "artwork",
+          "methodEvidence": "specific",
+          "rationale": "艺术家说明了图像加工的顺序，也交代了更换人物素材后，她与被表现者的距离如何变化。"
+        },
+        "event": {
+          "key": "lucia-farrow-make-room-la-2026",
+          "label": "Lucia Farrow 在 Make Room LA 的个展"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2026-12-30T08:22:32.314Z",
+      "chineseSummary": "摄影师花了三年拍摄美容店橱窗里的褪色海报。她让原件留在窗上，在完整面孔与下巴、手腕等局部之间切换。国际摄影中心（ICP）的单墙项目介绍了这本摄影书《Blue Women》。",
+      "chineseTitle": "橱窗海报晒成蓝色之后，Brea Souders 重拍了它们",
+      "contentHash": "sha1:3729663627ad7ec5054e757c2cb7b56a13f664d7",
+      "itemId": "visual-icp-ht37d7",
+      "model": "codex-agent",
+      "primaryTopic": "photography",
+      "promptVersion": "visual-daily-v1",
+      "score": 87,
+      "scoreBreakdown": {
+        "informationSpecificity": 15,
+        "novelty": 16,
+        "professionalRelevance": 19,
+        "sourceQuality": 10,
+        "timeliness": 0,
+        "visualInspiration": 27
+      },
+      "selectionRationale": "原地翻拍、局部取景与组照编排共同揭示了商业图像在日晒后的变化。",
+      "status": "success",
+      "trendKeywords": [
+        "橱窗摄影",
+        "自然褪色",
+        "摄影书编排"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.icp.org/exhibitions/book-wall-brea-souders-blue-women",
+        "snapshotHash": "f6517a29ba55418f0cb172ea8058d4ef681a8e208c53de69fdc6ddfe1059269b",
+        "facts": [
+          {
+            "statement": "海报在阳光下逐渐褪成不同深浅的蓝色。",
+            "quote": "sun-bleached over time to varying shades of blue"
+          },
+          {
+            "statement": "艺术家在现场翻拍，原件继续留在原处变化。",
+            "quote": "photographs in situ, leaving the originals to continue changing"
+          },
+          {
+            "statement": "组照在全脸与局部之间切换。",
+            "quote": "whole faces and isolated fragments"
+          }
+        ],
+        "visualMethod": "蓝色让分散的店面有了共同色调。把整张脸与一小块印刷网点并排，读者会从辨认人物转向观察纸面怎样变旧。",
+        "application": "试着为一张橱窗海报拍下街景、全幅和褪色最明显的细节。隔一个月在相同时段重拍，用两排照片比较日晒留下的差异。",
+        "visualTags": [
+          "色彩",
+          "构图",
+          "叙事"
+        ],
+        "limitation": "作为摄影书编辑案例收录，未确认当前展陈是否仍在持续。",
+        "assessment": {
+          "contentKind": "artwork",
+          "methodEvidence": "specific",
+          "rationale": "原地翻拍、局部取景与组照编排共同揭示了商业图像在日晒后的变化。"
+        },
+        "event": {
+          "key": "icp-book-on-the-wall-blue-women",
+          "label": "ICP 单墙展览与 Brea Souders《Blue Women》"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2026-12-30T08:22:32.314Z",
+      "chineseSummary": "哥伦比亚工作室 CarmWorks 多用橡木和雪松手工制作家具。设计师以日式烧杉技法炭化木材表面，再用天然油收尾。他把火焰侵蚀木头的痕迹也留在作品里。",
+      "chineseTitle": "CarmWorks 的黑色家具，近看能读出火留下的纹理",
+      "contentHash": "sha1:6ae45e5f86f72b4385eb0594f21ed9db37fe740b",
+      "itemId": "visual-wallpaper-1jvv4f9",
+      "model": "codex-agent",
+      "primaryTopic": "creator",
+      "promptVersion": "visual-daily-v1",
+      "score": 82,
+      "scoreBreakdown": {
+        "informationSpecificity": 14,
+        "novelty": 14,
+        "professionalRelevance": 17,
+        "sourceQuality": 8,
+        "timeliness": 5,
+        "visualInspiration": 24
+      },
+      "selectionRationale": "从木种到表面处理都有具体说明，适合研究黑色物件如何同时呈现体积和细节。",
+      "status": "success",
+      "trendKeywords": [
+        "炭化木",
+        "黑色静物",
+        "材质摄影"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.wallpaper.com/design-interiors/carmworks-camilo-andres-rodriguez-emerging-designer-profile",
+        "snapshotHash": "5596e7279993f9f9c2897c2221dd3ac8e7a44dc61efc36eba123cd2e24b1ba24",
+        "facts": [
+          {
+            "statement": "工作室常用橡木与雪松。",
+            "quote": "mostly oak and cedar"
+          },
+          {
+            "statement": "木材表面经烧杉技法炭化后，再以天然油处理。",
+            "quote": "yakisugi charring methods to carbonise the surface before finishing with natural oils"
+          }
+        ],
+        "visualMethod": "黑色把注意力引向轮廓，木纹和缺口则需要靠局部明暗来分辨。把远景和近景配成一组，能同时交代严整的造型和不规则的表面。",
+        "application": "用一件现成的深色木器固定机位和曝光，先拍正面柔光，再把光移到侧后方。比较哪张照片既能保住边缘，又能分辨纹理。",
+        "visualTags": [
+          "材质",
+          "布光",
+          "工艺"
+        ],
+        "limitation": "侧光是静物拍摄建议，原文没有披露配图的灯位。",
+        "assessment": {
+          "contentKind": "production_case",
+          "methodEvidence": "specific",
+          "rationale": "从木种到表面处理都有具体说明，适合研究黑色物件如何同时呈现体积和细节。"
+        },
+        "event": {
+          "key": "carmworks-charred-wood-2026",
+          "label": "CarmWorks 的炭化木家具与雕塑"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2026-12-30T08:22:32.314Z",
+      "chineseSummary": "Concéntrico 邀请建筑师为洛格罗尼奥的公共地点设计构筑物。策展人 Javier Peña Ibáñez 希望居民重新观察身边的环境。下一届计划于 2028 年春季举办。",
+      "chineseTitle": "把街角当展场，洛格罗尼奥建筑节将改为两年一届",
+      "contentHash": "sha1:1be7e8b9e50ce028d872fd88aca5f69df13539a1",
+      "itemId": "visual-wallpaper-1fbbv2x",
+      "model": "codex-agent",
+      "primaryTopic": "exhibition",
+      "promptVersion": "visual-daily-v1",
+      "score": 73,
+      "scoreBreakdown": {
+        "informationSpecificity": 12,
+        "novelty": 12,
+        "professionalRelevance": 16,
+        "sourceQuality": 8,
+        "timeliness": 5,
+        "visualInspiration": 20
+      },
+      "selectionRationale": "采访说明了公共地点的委托机制和策展目标，但对单件作品的空间尺度与搭建方式着墨有限。",
+      "status": "success",
+      "trendKeywords": [
+        "公共空间",
+        "建筑策展",
+        "城市观察"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.wallpaper.com/architecture/curator-javier-pena-ibanez-spain",
+        "snapshotHash": "2ae7d28e7118fcbc57442ebc09e268ae72b5a8cdcba694be6739113485ba282e",
+        "facts": [
+          {
+            "statement": "建筑师受邀为市内公共地点设计构筑物。",
+            "quote": "design a structure for a public spot in Logroño"
+          },
+          {
+            "statement": "主办方公布两年一届的计划，下一届拟于 2028 年春季举办。",
+            "quote": "new two-year format for the festival, whose next edition will take place in spring 2028"
+          }
+        ],
+        "visualMethod": "以日常经过的街角为参照，观众能把构筑物和自己熟悉的路线放在一起比较。记录空间时，路人的停步和绕行也值得入镜。",
+        "application": "选一处有临时装置的广场，从同一方向拍摄入口、装置和离开路径，再画出行人的实际路线，检验构图是否交代清楚绕行的原因。",
+        "visualTags": [
+          "空间",
+          "构图"
+        ],
+        "limitation": "2028 年是计划时间，文中未提供客流变化的测量结果。",
+        "assessment": {
+          "contentKind": "announcement",
+          "methodEvidence": "general",
+          "rationale": "采访说明了公共地点的委托机制和策展目标，但对单件作品的空间尺度与搭建方式着墨有限。"
+        },
+        "event": {
+          "key": "logrono-concentrico-biennial-2028",
+          "label": "洛格罗尼奥 Concéntrico 建筑节转向两年一届"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2026-12-30T08:22:32.314Z",
+      "chineseSummary": "Runway 的 Act-One 演示以演员的视频和声音为输入，将表情迁移到不同比例的角色脸上。厂商还展示了一人分饰多角的对白制作思路。",
+      "chineseTitle": "工具参考｜Runway 用一名演员的表演拆出多角对话",
+      "contentHash": "sha1:9fae387f4d0e10f433997119d56a59fa0507af22",
+      "itemId": "visual-runway-qp9yog",
+      "model": "codex-agent",
+      "primaryTopic": "tool",
+      "promptVersion": "visual-daily-v1",
+      "score": 72,
+      "scoreBreakdown": {
+        "informationSpecificity": 12,
+        "novelty": 13,
+        "professionalRelevance": 17,
+        "sourceQuality": 8,
+        "timeliness": 0,
+        "visualInspiration": 22
+      },
+      "selectionRationale": "厂商交代了表演输入与角色参考图的分工，适合设计试拍。不同角度下的稳定性尚缺独立测试。",
+      "status": "success",
+      "trendKeywords": [
+        "表情迁移",
+        "角色参考",
+        "对白预演"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://runwayml.com/research/introducing-act-one",
+        "snapshotHash": "f077cea085236188a15c4f903a1c3e66c9c07c5358e2bd759284d16f6880a3cf",
+        "facts": [
+          {
+            "statement": "模型以表演视频和声音为输入。",
+            "quote": "video and voice performances as inputs"
+          },
+          {
+            "statement": "厂商描述了同一位演员演绎剧本中多个角色的方式。",
+            "quote": "one actor reading and performing different characters from a script"
+          }
+        ],
+        "visualMethod": "同一个人分别表演对话双方，能在更换角色外形之前先处理接话时机。剪辑时，听者的停顿和视线也能成为对话节奏的一部分。",
+        "application": "用自摄表演和两张原创角色图试做一句问答。固定台词，改变回答前的停顿，逐帧比较眨眼、视线和口型是否保留。",
+        "visualTags": [
+          "动态影像",
+          "叙事"
+        ],
+        "limitation": "原文未注明发布日期。这里只解读厂商示例，未实测当前版本或可用性。",
+        "assessment": {
+          "contentKind": "vendor_case",
+          "methodEvidence": "specific",
+          "rationale": "厂商交代了表演输入与角色参考图的分工，适合设计试拍。不同角度下的稳定性尚缺独立测试。"
+        },
+        "event": {
+          "key": "runway-act-one-performance-transfer",
+          "label": "Runway Act-One 表演迁移演示"
+        }
+      }
     }
   ],
   "failures": [],
-  "generatedAt": "2026-12-26T01:21:55.342443+00:00",
+  "generatedAt": "2026-12-30T08:22:32.314Z",
   "promptVersion": "visual-daily-v1"
 }
