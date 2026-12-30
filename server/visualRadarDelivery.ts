@@ -46,7 +46,7 @@ export async function sendIssueOnce(options: {
     }
     if (record && ["sending", "unknown", "rejected"].includes(record.status)) throw new DeliveryBlocked("发送结果需人工核对；先确认群消息，再显式解除重试限制");
     if (!record && issue.issueDate < singaporeIssueDate(now())) throw new DeliveryBlocked("历史日报没有发送凭据，可能已发送；必须人工核对后才能重试");
-    if (Date.parse(now()) < Date.parse(`${issue.issueDate}T01:30:00Z`)) throw new DeliveryBlocked("尚未到达新加坡时间 09:30 的发送窗口");
+    if (Date.parse(now()) < Date.parse(`${issue.issueDate}T01:30:00Z`)) throw new DeliveryBlocked("尚未到达中国时间 09:30 的发送窗口");
     await options.verify();
     // Persist intent before the first network write. A crash after this point is never auto-retried.
     record = { version: 1, issueId: issue.id, issueHash: hash, status: "sending", attempts: (record?.attempts || 0) + 1,

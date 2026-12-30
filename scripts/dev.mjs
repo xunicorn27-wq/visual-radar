@@ -1,7 +1,7 @@
 import { spawn } from "node:child_process";
 
 const children = [
-  spawn("node_modules/.bin/tsx", ["server/index.ts"], { stdio: "inherit", env: process.env }),
+  spawn(process.execPath, ["--import", "tsx", "server/index.ts"], { stdio: "inherit", env: process.env }),
   spawn("node_modules/.bin/vite", ["--host", "--port", "3100"], { stdio: "inherit", env: process.env }),
 ];
 

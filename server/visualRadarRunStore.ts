@@ -29,7 +29,7 @@ export function checkedIssueId(id: string) {
 }
 export interface RunRecord {
   version: 1; issueId: string;
-  checkpoints: Partial<Record<"collected" | "prepared" | "imported" | "generated" | "validated" | "deployed", { at: string; fingerprint: string }>>;
+  checkpoints: Partial<Record<"health" | "collected" | "prepared" | "imported" | "generated" | "validated" | "deployed", { at: string; fingerprint: string }>>;
 }
 export function readRun(dir: string, id: string): RunRecord {
   const file = path.join(dir, `${checkedIssueId(id)}.json`);
@@ -40,7 +40,7 @@ export function readRun(dir: string, id: string): RunRecord {
 }
 export function checkpoint(dir: string, id: string, stage: keyof RunRecord["checkpoints"], fingerprint: string, now = new Date().toISOString()) {
   const record = readRun(dir, id);
-  const stages = ["collected", "prepared", "imported", "generated", "validated", "deployed"] as const;
+  const stages = ["health", "collected", "prepared", "imported", "generated", "validated", "deployed"] as const;
   if (record.checkpoints[stage]?.fingerprint !== fingerprint) {
     for (const later of stages.slice(stages.indexOf(stage) + 1)) delete record.checkpoints[later];
   }

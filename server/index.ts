@@ -213,6 +213,7 @@ async function collectAndStore() {
   const artifact = await collectVisualRadarItems();
   writeVisualRadarArtifact(files.items, artifact);
   const health = recordSourceHealth(files.sourceHealth, artifact);
+  checkpoint(files.runs, singaporeIssueDate(artifact.generatedAt), "health", stableHash(health));
   checkpoint(files.runs, singaporeIssueDate(artifact.generatedAt), "collected", stableHash(artifact));
   return { ...artifact, health: health.summary };
 }
