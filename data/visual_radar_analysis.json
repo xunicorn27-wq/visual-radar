@@ -25393,9 +25393,302 @@
           "label": "Runway Act-One 表演迁移演示"
         }
       }
+    },
+    {
+      "analyzedAt": "2027-01-01T01:23:03.117Z",
+      "chineseSummary": "摄影师回到利马，与当代年轻人重构记忆中的场景，让真实回忆与想象交织成一天的成长叙事。",
+      "chineseTitle": "Hans Neumann 用摆拍重组利马少年记忆",
+      "contentHash": "sha1:a7bb22565343a6d57d0b5228994a42a84caafeeb",
+      "itemId": "visual-interview-magazine-1hfi3dz",
+      "model": "codex-agent",
+      "primaryTopic": "photography",
+      "promptVersion": "visual-daily-v1",
+      "score": 83,
+      "scoreBreakdown": {
+        "informationSpecificity": 14,
+        "novelty": 16,
+        "professionalRelevance": 17,
+        "sourceQuality": 8,
+        "timeliness": 3,
+        "visualInspiration": 25
+      },
+      "selectionRationale": "正文提供可核对的创作方法，适合视觉实践参考。",
+      "status": "success",
+      "trendKeywords": [
+        "叙事",
+        "构图"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.interviewmagazine.com/art/hans-neumann-went-back-to-lima-to-restage-his-teenage-years",
+        "snapshotHash": "710f5057ed04466032c441b0b78cebeedc95234cb77dc7a3675aa2cbbb8c86d4",
+        "facts": [
+          {
+            "statement": "照片中的年轻人是如今的利马人，并非摄影师的旧友。",
+            "quote": "not my old friends"
+          },
+          {
+            "statement": "场景混合真实片段、多段记忆与想象。",
+            "quote": "others mix several memories"
+          }
+        ],
+        "visualMethod": "摄影师以分时段的摆拍和局部动作串起记忆，同时保留重构而非纪实的性质。",
+        "application": "可试着围绕同一天的几个时段，邀请人物用自己的动作回应场景，再用细节镜头连接叙事。",
+        "visualTags": [
+          "叙事",
+          "构图"
+        ],
+        "limitation": "依据文章正文，未独立核验作品制作全过程。",
+        "assessment": {
+          "contentKind": "artwork",
+          "methodEvidence": "specific",
+          "rationale": "正文描述了具体作品及其视觉处理方法。"
+        },
+        "event": {
+          "key": "hans-neumann-still-moving-lima",
+          "label": "Still Moving 利马记忆"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2027-01-01T01:23:03.117Z",
+      "chineseSummary": "画家在纽约展览中以轮廓、姿态和重复的人体形象探讨个体与集体的关系。",
+      "chineseTitle": "Chidy Wayne 用简化人体构建集体肖像",
+      "contentHash": "sha1:d0d6ec58558905a81e32f12a64e8e59b91dd9818",
+      "itemId": "visual-wallpaper-1oy9hg9",
+      "model": "codex-agent",
+      "primaryTopic": "exhibition",
+      "promptVersion": "visual-daily-v1",
+      "score": 85,
+      "scoreBreakdown": {
+        "informationSpecificity": 14,
+        "novelty": 16,
+        "professionalRelevance": 17,
+        "sourceQuality": 8,
+        "timeliness": 5,
+        "visualInspiration": 25
+      },
+      "selectionRationale": "正文提供可核对的创作方法，适合视觉实践参考。",
+      "status": "success",
+      "trendKeywords": [
+        "构图",
+        "叙事"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.wallpaper.com/art/exhibitions-shows/chidy-wayne-explores-the-anatomy-of-identity-and-inheritance-in-his-latest-new-york-exhibition",
+        "snapshotHash": "eea67a1015be7398f39cb0d8df36948c6ee15fe73d10226006b719c3e5741963",
+        "facts": [
+          {
+            "statement": "画面通过轮廓、姿态和比例浓缩身体的复杂性。",
+            "quote": "contour, posture and proportion"
+          },
+          {
+            "statement": "部分画作让重叠轮廓难以区分个体边界。",
+            "quote": "overlapping silhouettes"
+          }
+        ],
+        "visualMethod": "重复姿态与重叠轮廓让群像兼具节奏和难以分割的整体感。",
+        "application": "可用同一姿势拍摄多个人物，比较并置与部分重叠对群体关系的影响。",
+        "visualTags": [
+          "构图",
+          "叙事"
+        ],
+        "limitation": "依据文章正文，未独立核验作品制作全过程。",
+        "assessment": {
+          "contentKind": "artwork",
+          "methodEvidence": "specific",
+          "rationale": "正文描述了具体作品及其视觉处理方法。"
+        },
+        "event": {
+          "key": "chidy-wayne-monomyths-2026",
+          "label": "Chidy Wayne Monomyths"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2027-01-01T01:23:03.117Z",
+      "chineseSummary": "设计师的 Spring Chair 01 把外露弹簧、金属框架与柔软填充面料放在同一件座椅中。",
+      "chineseTitle": "Jean-Baptiste Durand 将机械结构带入家具",
+      "contentHash": "sha1:24be9782327900121d7af2fe14885ea838ba382a",
+      "itemId": "visual-wallpaper-1u1hw9e",
+      "model": "codex-agent",
+      "primaryTopic": "creator",
+      "promptVersion": "visual-daily-v1",
+      "score": 85,
+      "scoreBreakdown": {
+        "informationSpecificity": 14,
+        "novelty": 16,
+        "professionalRelevance": 17,
+        "sourceQuality": 8,
+        "timeliness": 5,
+        "visualInspiration": 25
+      },
+      "selectionRationale": "正文提供可核对的创作方法，适合视觉实践参考。",
+      "status": "success",
+      "trendKeywords": [
+        "材质",
+        "构图"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.wallpaper.com/design-interiors/jean-baptiste-durand-emerging-designer-profile",
+        "snapshotHash": "31b84b13f3e9bef0a82122633849a969d00248d61692261ba8a7a4345e78ee72",
+        "facts": [
+          {
+            "statement": "座椅结合金属框架、外露弹簧和柔软填充面料。",
+            "quote": "metal frame and exposed springs"
+          },
+          {
+            "statement": "作品借鉴户外服装和赛车的技术语言。",
+            "quote": "outdoor clothing and motorsport"
+          }
+        ],
+        "visualMethod": "机械结构与柔软织物之间的材质反差，让功能构件成为可见的视觉重点。",
+        "application": "可拍摄同一结构的全景与接缝近景，比较硬质框架和软质面料的比例。",
+        "visualTags": [
+          "材质",
+          "构图"
+        ],
+        "limitation": "依据文章正文，未独立核验作品制作全过程。",
+        "assessment": {
+          "contentKind": "artwork",
+          "methodEvidence": "specific",
+          "rationale": "正文描述了具体作品及其视觉处理方法。"
+        },
+        "event": {
+          "key": "jean-baptiste-durand-spring-chair-01",
+          "label": "Spring Chair 01"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2027-01-01T01:23:03.117Z",
+      "chineseSummary": "《Dream Police》通过拍摄人物与卧室，观察私人空间如何呈现居住者的生活。",
+      "chineseTitle": "Audrey Ryland 用卧室物件组织人物肖像",
+      "contentHash": "sha1:42cd9944d5aa13f27dcd8e048e0e56914b752a0a",
+      "itemId": "visual-dazed-zh5zj3",
+      "model": "codex-agent",
+      "primaryTopic": "photography",
+      "promptVersion": "visual-daily-v1",
+      "score": 83,
+      "scoreBreakdown": {
+        "informationSpecificity": 14,
+        "novelty": 16,
+        "professionalRelevance": 17,
+        "sourceQuality": 8,
+        "timeliness": 3,
+        "visualInspiration": 25
+      },
+      "selectionRationale": "正文提供可核对的创作方法，适合视觉实践参考。",
+      "status": "success",
+      "trendKeywords": [
+        "空间",
+        "叙事"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.dazeddigital.com/art-photography/article/71540/1/photos-audrey-ryland-strangers-bedrooms-american-south-georgia-virginia?utm_source=Link&utm_medium=Link&utm_campaign=RSSFeed&utm_term=intimate-photos-of-strangers-bedrooms-in-the-american-south",
+        "snapshotHash": "3595a507ffd40296feb6ac7c9ff5e3d11aa45bc4a425ea67c5c2d60be9c5425d",
+        "facts": [
+          {
+            "statement": "摄影师拍摄各年龄人物及其卧室。",
+            "quote": "people of all ages in their bedrooms"
+          },
+          {
+            "statement": "人物与物件的故事决定其在画面中的位置。",
+            "quote": "where she places people in the frame"
+          }
+        ],
+        "visualMethod": "先访谈并了解房间物件，再在真实环境中与人物共同安排画面，把空间细节用于人物叙事。",
+        "application": "可在征得同意后先询问人物关于三件物品的故事，再尝试两种人物与物件的构图。",
+        "visualTags": [
+          "空间",
+          "叙事"
+        ],
+        "limitation": "依据文章正文，未独立核验作品制作全过程。",
+        "assessment": {
+          "contentKind": "artwork",
+          "methodEvidence": "specific",
+          "rationale": "正文描述了具体作品及其视觉处理方法。"
+        },
+        "event": {
+          "key": "audrey-ryland-dream-police-bedroom-series",
+          "label": "Dream Police"
+        }
+      }
+    },
+    {
+      "analyzedAt": "2027-01-01T01:23:03.117Z",
+      "chineseSummary": "Face Value 系列借鉴模糊肖像的观感，以披肩、深色拼片与薄纱探索遮蔽和显露。",
+      "chineseTitle": "Julie Kegels 将光晕转化为服装轮廓",
+      "contentHash": "sha1:3f3db0ccf0a41b3ccb6631d9161834e3ba9669f1",
+      "itemId": "visual-another-magazine-n70a3s",
+      "model": "codex-agent",
+      "primaryTopic": "styling",
+      "promptVersion": "visual-daily-v1",
+      "score": 85,
+      "scoreBreakdown": {
+        "informationSpecificity": 14,
+        "novelty": 16,
+        "professionalRelevance": 17,
+        "sourceQuality": 8,
+        "timeliness": 5,
+        "visualInspiration": 25
+      },
+      "selectionRationale": "正文提供可核对的创作方法，适合视觉实践参考。",
+      "status": "success",
+      "trendKeywords": [
+        "材质",
+        "动态影像"
+      ],
+      "editorial": {
+        "version": "evidence-v1",
+        "status": "verified",
+        "sourceUrl": "https://www.anothermag.com/fashion-beauty/17708/another-loves-julie-kegels-lvmh-prize-nominee",
+        "snapshotHash": "aaf1e0e7b7d2891315e4a4f24b57cd278b93e17e23c04b26249388cd80a803f7",
+        "facts": [
+          {
+            "statement": "摄影肖像的柔焦效果成为系列情绪板的一部分。",
+            "quote": "softly blurred photographic portraits"
+          },
+          {
+            "statement": "衬衫一体式披肩随行走在身后飘动。",
+            "quote": "integrated capes"
+          }
+        ],
+        "visualMethod": "系列把影像中的模糊边缘转译为随身体移动的服装层次。",
+        "application": "可用半透明面料和背后延伸的布片做造型测试，比较静止和行走时的轮廓。",
+        "visualTags": [
+          "材质",
+          "动态影像"
+        ],
+        "limitation": "依据文章正文，未独立核验作品制作全过程。",
+        "assessment": {
+          "contentKind": "artwork",
+          "methodEvidence": "specific",
+          "rationale": "正文描述了具体作品及其视觉处理方法。"
+        },
+        "event": {
+          "key": "julie-kegels-face-value-aw2026",
+          "label": "Face Value 2026 秋冬"
+        }
+      }
     }
   ],
   "failures": [],
-  "generatedAt": "2026-12-30T08:22:32.314Z",
-  "promptVersion": "visual-daily-v1"
+  "generatedAt": "2027-01-01T01:23:03.117Z",
+  "promptVersion": "visual-daily-v1",
+  "issueTheme": {
+    "title": "用空间与动作重构私人记忆",
+    "intro": "从重新摆拍的少年时光到卧室中的人物肖像，观察创作者如何借助空间、物件和细小动作组织记忆，再思考哪些细节值得保留。",
+    "storyIds": [
+      "visual-interview-magazine-1hfi3dz",
+      "visual-dazed-zh5zj3"
+    ]
+  }
 }
